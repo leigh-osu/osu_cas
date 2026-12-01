@@ -3,7 +3,7 @@ _core:
 langcode: en
 uuid: 475b9738-ffdd-4b06-8382-418601ac3322
 name: 'Landscape Plants'
-mail: admin@example.com
+mail: noreply@mail.drupal.oregonstate.edu
 slogan: ''
 page:
   403: ''
