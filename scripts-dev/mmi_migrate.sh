@@ -581,6 +581,9 @@ section_11() {
   # into it (groups, redirects, empty fields) and delete the duplicate. Runs
   # last so every migration_lookup on mmi_profiles has already resolved.
   drush scr scripts-dev/mmi_merge_duplicate_profiles.php apply || exit 1
+  # A group owner who was also a D7 member gets two membership rows (uid 1
+  # in seven groups) and every group list shows the group twice; fold them.
+  drush scr scripts-dev/mmi_dedupe_group_memberships.php apply || exit 1
   drush php:eval '
     $db = \Drupal::database();
     $missing = $db->query("SELECT COUNT(*) FROM {block_content_field_data} b LEFT JOIN {inline_block_usage} u ON u.block_content_id = b.id WHERE b.reusable = 0 AND u.block_content_id IS NULL AND b.info LIKE :i", [":i" => "Migrated mmi d7 paragraph%"])->fetchField();
