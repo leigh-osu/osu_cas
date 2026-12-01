@@ -7,8 +7,13 @@
  * The MMI profile migration creates a fresh osu_profile node per D7 MMI
  * user. People who already have an agsci profile end up with two. For each
  * such pair the agsci node is the keeper:
- *  - fields the keeper has empty are filled from the MMI node (the keeper's
- *    own values are never overwritten);
+ *  - the MMI node's field values win: they fill the keeper's empty fields
+ *    and replace the keeper's value where the two differ. Exceptions: the
+ *    organization list is combined (MMI's terms are added), and the identity
+ *    fields (linked account, ONID) are only ever filled, never replaced.
+ *    Profiles of site administrators and architects are excluded from this:
+ *    theirs are still merged, but only empty fields are filled. The same
+ *    goes for a keeper a person has edited since the D10 site went live;
  *  - the keeper is assigned to the MMI domain as well;
  *  - the MMI node's group relationships move to the keeper (in place, so the
  *    placement map and membership type survive);
@@ -34,6 +39,15 @@ $etm = \Drupal::entityTypeManager();
 $nodes = $etm->getStorage('node');
 $mmi_domain = 'mmi_oregonstate_edu';
 $skip_fields = ['field_domain_access', 'field_domain_source', 'field_domain_all_affiliates', 'field_group_private'];
+// Merged, not replaced: the keeper keeps its other departments.
+$union_fields = ['field_osu_organizations'];
+// Who the profile describes; an existing value is never replaced.
+$identity_fields = ['field_profile_user', 'field_profile_dm_onid'];
+// Accounts with these roles keep their own profile values (fill only).
+$protected_roles = ['administrator', 'architect'];
+// A keeper edited by a person since launch also keeps its values. Revisions
+// by uid 0/1 and the scripted ONID backfill of 2026-11-06 are not edits.
+$launch = strtotime('2026-08-23');
 $profile_maps = ['migrate_map_mmi_profiles', 'migrate_map_mmi_profile_faculty', 'migrate_map_mmi_profile_person', 'migrate_map_mmi_profile_student', 'migrate_map_mmi_profile_employee'];
 
 $mmi_nids = $db->query("SELECT destid1 FROM {migrate_map_mmi_profiles} WHERE destid1 IS NOT NULL")->fetchCol();
@@ -106,8 +120,23 @@ foreach ($nodes->loadMultiple($mmi_nids) as $mmi) {
   $from = (int) $mmi->id();
   $to = (int) $keeper->id();
 
-  // Fields: fill the keeper's gaps only.
+  // Fields: the MMI value wins, unless the person is an admin or architect.
+  $protected = FALSE;
+  foreach ([$keeper, $mmi] as $profile) {
+    $account = $profile->get('field_profile_user')->entity;
+    if ($account && array_intersect($protected_roles, $account->getRoles())) {
+      $protected = TRUE;
+    }
+  }
+  $why = $protected ? 'admin/architect' : '';
+  $edits = (int) $db->query("SELECT COUNT(*) FROM {node_revision} WHERE nid = :n AND revision_timestamp >= :t AND revision_uid > 1 AND (revision_log IS NULL OR revision_log NOT LIKE :log)", [':n' => $to, ':t' => $launch, ':log' => 'Digital Measures ONID%'])->fetchField();
+  if ($edits) {
+    $protected = TRUE;
+    $why = trim($why . ', edited since launch', ', ');
+  }
   $filled = [];
+  $replaced = [];
+  $added = [];
   $kept = [];
   foreach ($mmi->getFieldDefinitions() as $name => $definition) {
     if (!str_starts_with($name, 'field_') || in_array($name, $skip_fields, TRUE) || !$keeper->hasField($name) || $mmi->get($name)->isEmpty()) {
@@ -118,7 +147,22 @@ foreach ($nodes->loadMultiple($mmi_nids) as $mmi) {
       $filled[] = substr($name, 6);
     }
     elseif ($keeper->get($name)->getValue() != $mmi->get($name)->getValue()) {
-      $kept[] = substr($name, 6);
+      if ($protected || in_array($name, $identity_fields, TRUE)) {
+        $kept[] = substr($name, 6);
+      }
+      elseif (in_array($name, $union_fields, TRUE)) {
+        $have = array_column($keeper->get($name)->getValue(), 'target_id');
+        foreach ($mmi->get($name)->getValue() as $item) {
+          if (!in_array($item['target_id'], $have)) {
+            $keeper->get($name)->appendItem($item);
+            $added[substr($name, 6)] = TRUE;
+          }
+        }
+      }
+      else {
+        $keeper->set($name, $mmi->get($name)->getValue());
+        $replaced[] = substr($name, 6);
+      }
     }
   }
   $domains = array_column($keeper->get('field_domain_access')->getValue(), 'target_id');
@@ -138,7 +182,16 @@ foreach ($nodes->loadMultiple($mmi_nids) as $mmi) {
 
   $merged++;
   print "$from -> $to {$mmi->label()} [$how] groups " . count($rels) . ', aliases ' . count($aliases) . ', redirects ' . count($redirect_ids) . ", refs $ref_count" . ($add_domain ? ', +mmi domain' : '') . "\n";
+  if ($protected) {
+    print "    $why: fill only\n";
+  }
   print '    filled: ' . ($filled ? implode(', ', $filled) : '-') . "\n";
+  if ($replaced) {
+    print '    replaced with MMI value: ' . implode(', ', $replaced) . "\n";
+  }
+  if ($added) {
+    print '    MMI values added: ' . implode(', ', array_keys($added)) . "\n";
+  }
   if ($kept) {
     print '    kept agsci value (MMI differs): ' . implode(', ', $kept) . "\n";
   }
@@ -146,6 +199,7 @@ foreach ($nodes->loadMultiple($mmi_nids) as $mmi) {
     continue;
   }
 
+  $old_title = $keeper->label();
   $keeper->setNewRevision(FALSE);
   $keeper->setSyncing(TRUE);
   $keeper->save();
@@ -171,10 +225,11 @@ foreach ($nodes->loadMultiple($mmi_nids) as $mmi) {
     }
   }
 
-  // Old MMI URLs keep working as redirects; the pathauto "-0" duplicate of
-  // the keeper's own alias is simply dropped with the node.
+  // Old MMI URLs (/people/...) keep working as redirects. The MMI node's
+  // /directory/people/ alias is D10 pathauto output that was never public,
+  // and the keeper may take that very path, so it is dropped with the node.
   foreach ($aliases as $alias) {
-    if (preg_match('#^/directory/people/.*-\d+$#', $alias)) {
+    if (str_starts_with($alias, '/directory/people/')) {
       continue;
     }
     $source = ltrim($alias, '/');
@@ -196,6 +251,14 @@ foreach ($nodes->loadMultiple($mmi_nids) as $mmi) {
   }
 
   $mmi->delete();
+
+  // A replaced name retitles the keeper (the title is generated from the
+  // name fields). Its alias was regenerated while the MMI node still held
+  // the plain one, so it got a "-0" suffix; regenerate now that it is free.
+  if ($keeper->label() !== $old_title) {
+    \Drupal::service('pathauto.generator')->updateEntityAlias($keeper, 'update');
+    print "    retitled: $old_title -> {$keeper->label()}\n";
+  }
 }
 
 foreach ($unmatched as $line) {
