@@ -19811,16 +19811,16 @@
         },
         {
             "name": "leigh-osu/manzanita",
-            "version": "v1.2.4",
+            "version": "v1.2.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/leigh-osu/manzanita.git",
-                "reference": "d1eeaf36200e9661fa5f484a703691de0285ae2c"
+                "reference": "e5ab859967b70ff3bfa43ffd790ef8d5855a84f3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/leigh-osu/manzanita/zipball/d1eeaf36200e9661fa5f484a703691de0285ae2c",
-                "reference": "d1eeaf36200e9661fa5f484a703691de0285ae2c",
+                "url": "https://api.github.com/repos/leigh-osu/manzanita/zipball/e5ab859967b70ff3bfa43ffd790ef8d5855a84f3",
+                "reference": "e5ab859967b70ff3bfa43ffd790ef8d5855a84f3",
                 "shasum": ""
             },
             "type": "drupal-custom-theme",
@@ -19835,10 +19835,10 @@
             ],
             "description": "Drupal Theme for OSU College of Agricultural Sciences",
             "support": {
-                "source": "https://github.com/leigh-osu/manzanita/tree/v1.2.4",
+                "source": "https://github.com/leigh-osu/manzanita/tree/v1.2.5",
                 "issues": "https://github.com/leigh-osu/manzanita/issues"
             },
-            "time": "2026-11-20T01:18:34+00:00"
+            "time": "2026-12-02T00:25:34+00:00"
         },
         {
             "name": "leigh-osu/osu_cas_multisite",
@@ -20018,16 +20018,16 @@
         },
         {
             "name": "leigh-osu/osu_migrations_mmi",
-            "version": "v0.11.0",
+            "version": "v0.11.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/leigh-osu/osu_migrations_mmi.git",
-                "reference": "0f87f9dfe538dc5b45f9a752cc8e6d3d44c619ec"
+                "reference": "6bfe138f61ee989c795bdf831b3d441255fd4ce5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/leigh-osu/osu_migrations_mmi/zipball/0f87f9dfe538dc5b45f9a752cc8e6d3d44c619ec",
-                "reference": "0f87f9dfe538dc5b45f9a752cc8e6d3d44c619ec",
+                "url": "https://api.github.com/repos/leigh-osu/osu_migrations_mmi/zipball/6bfe138f61ee989c795bdf831b3d441255fd4ce5",
+                "reference": "6bfe138f61ee989c795bdf831b3d441255fd4ce5",
                 "shasum": ""
             },
             "require": {
@@ -20036,10 +20036,10 @@
             "type": "drupal-custom-module",
             "description": "Marine Mammal Institute D7 to D10 migration for OSU CAS (second input into the live install)",
             "support": {
-                "source": "https://github.com/leigh-osu/osu_migrations_mmi/tree/v0.11.0",
+                "source": "https://github.com/leigh-osu/osu_migrations_mmi/tree/v0.11.1",
                 "issues": "https://github.com/leigh-osu/osu_migrations_mmi/issues"
             },
-            "time": "2026-11-23T01:44:40+00:00"
+            "time": "2026-12-02T00:08:05+00:00"
         },
         {
             "name": "leongersen/nouislider",
@@ -34127,5 +34127,5 @@
     "platform-overrides": {
         "php": "8.3"
     },
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
