@@ -585,6 +585,9 @@ section_11() {
   # D7 "1 col" boxes were half the page wide; the converter makes them a
   # third. Resize their column to 50% (25/50/25, 50/25/25 or 25/25/50).
   drush scr scripts-dev/mmi_one_col_width.php apply || exit 1
+  # D7 group nodes hold install-default contact details (map placeholder,
+  # Corvallis address, main switchboard); the D10 footer prints them.
+  drush scr scripts-dev/mmi_group_footer_defaults.php apply || exit 1
   # People who already have an agsci profile: fold the migrated MMI profile
   # into it (groups, redirects, empty fields) and delete the duplicate. Runs
   # last so every migration_lookup on mmi_profiles has already resolved.
