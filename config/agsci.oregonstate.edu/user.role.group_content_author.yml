@@ -24,14 +24,18 @@ dependencies:
     - dropzonejs
     - editoria11y
     - exclude_node_title
+    - file
     - filter
+    - group
     - layout_builder
+    - layout_builder_component_attributes
     - media
     - media_bulk_upload
     - node
     - path
     - section_library
     - system
+    - toc_js_per_node
 _core:
   default_config_hash: L67VKmT9j20ULl8MfadQBjXH8zZh5Wf7GJpriDuDx_0
 id: group_content_author
@@ -40,10 +44,15 @@ weight: -7
 is_admin: null
 permissions:
   - 'access block library'
+  - 'access content overview'
   - 'access contextual links'
+  - 'access files overview'
+  - 'access group overview'
   - 'access media overview'
   - 'access site reports'
+  - 'add section library templates'
   - 'administer nodes'
+  - 'administer toc_js per node'
   - 'configure editable basic_group group layout overrides'
   - 'configure editable page node layout overrides'
   - 'create and edit custom blocks'
@@ -71,6 +80,7 @@ permissions:
   - 'delete own kaltura media'
   - 'delete own local_video media'
   - 'delete own remote_video media'
+  - 'delete section library templates'
   - 'dropzone upload files'
   - 'edit any basic block content'
   - 'edit any cas_career content'
@@ -85,9 +95,11 @@ permissions:
   - 'edit own kaltura media'
   - 'edit own local_video media'
   - 'edit own remote_video media'
+  - 'edit section library templates'
   - 'exclude any node title'
   - 'import template from section library'
   - 'manage editoria11y results'
+  - 'manage layout builder component attributes'
   - 'mark as hidden in editoria11y'
   - 'mark as ok in editoria11y'
   - 'revert any basic block content revisions'
@@ -100,6 +112,10 @@ permissions:
   - 'use bulk_image bulk upload form'
   - 'use text format full_html'
   - 'view all media revisions'
+  - 'view any basic block content history'
+  - 'view any osu_accordion block content history'
+  - 'view any osu_card block content history'
+  - 'view any osu_menu_bar_item block content history'
   - 'view cas_career revisions'
   - 'view editoria11y checker'
   - 'view media'
