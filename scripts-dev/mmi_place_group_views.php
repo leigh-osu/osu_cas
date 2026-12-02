@@ -119,6 +119,58 @@ foreach ($nids as $nid) {
     print "  updated: $nid ({$node->label()})\n";
   }
 }
+// ---- Home page: the news list D7 placed by context ------------------------
+// D7's front_page context put mmi_news block_2 (three teasers of the main
+// group's news, with a "more" link) in the main_first theme region, which
+// rendered below the page content. It was never a paragraph, so no
+// placeholder exists; append the teaser list as the page's last section.
+$home = Node::load(400003);
+if ($home && $home->hasField('layout_builder__layout')) {
+  $layout = $home->get('layout_builder__layout');
+  $has_news = FALSE;
+  foreach ($layout->getSections() as $section) {
+    foreach ($section->getComponents() as $component) {
+      if (str_starts_with($component->get('configuration')['id'] ?? '', 'views_block:news_items_by_group-')) {
+        $has_news = TRUE;
+      }
+    }
+  }
+  if (!$has_news) {
+    // A plain one-column container row, as the migrated 1-col paragraphs use.
+    $section = \Drupal\layout_builder\Section::fromArray([
+      'layout_id' => 'bootstrap_layout_builder:blb_col_1',
+      'layout_settings' => [
+        'label' => 'News',
+        'container_wrapper_classes' => '',
+        'container_wrapper_attributes' => [],
+        'container_wrapper' => ['bootstrap_styles' => [
+          'padding' => ['class' => '_none'],
+          'padding_left' => ['class' => '_none'],
+          'padding_top' => ['class' => 'pt-5'],
+          'padding_right' => ['class' => '_none'],
+          'padding_bottom' => ['class' => 'pb-5'],
+          'margin' => ['class' => '_none'],
+        ]],
+        'container_wrapper_bg_color_class' => '',
+        'container_wrapper_bg_media' => NULL,
+        'container' => 'container',
+        'section_classes' => '',
+        'section_attributes' => [],
+        'regions_classes' => ['blb_region_col_1' => ''],
+        'regions_attributes' => ['blb_region_col_1' => []],
+        'breakpoints' => [],
+        'layout_regions_classes' => [],
+      ],
+      'components' => [],
+    ]);
+    $section->appendComponent(new SectionComponent(\Drupal::service('uuid')->generate(), 'blb_region_col_1', $views_block('news_items_by_group-teasers')));
+    $layout->appendSection($section);
+    $home->save();
+    $placed++;
+    print "  home page (400003): news teaser list appended\n";
+  }
+}
+
 // ---- Expeditions: editorial closure ---------------------------------------
 $exp_node = Node::load(400169);
 if ($exp_node && $exp_node->hasField('layout_builder__layout')) {
