@@ -577,6 +577,14 @@ section_11() {
   # Pasted Office <style> boilerplate in a block body recolours every link
   # on its page (blue-whale-skeleton); strip it.
   drush scr scripts-dev/mmi_strip_pasted_styles.php apply || exit 1
+  # One button look across MMI content: the dark CAS button.
+  drush scr scripts-dev/mmi_dark_buttons.php apply || exit 1
+  # Links that still use a D7 node number (node/141) point at nid + 400000
+  # now; rewrite them to the migrated page's alias.
+  drush scr scripts-dev/mmi_fix_node_links.php apply || exit 1
+  # D7 "1 col" boxes were half the page wide; the converter makes them a
+  # third. Resize their column to 50% (25/50/25, 50/25/25 or 25/25/50).
+  drush scr scripts-dev/mmi_one_col_width.php apply || exit 1
   # People who already have an agsci profile: fold the migrated MMI profile
   # into it (groups, redirects, empty fields) and delete the duplicate. Runs
   # last so every migration_lookup on mmi_profiles has already resolved.
