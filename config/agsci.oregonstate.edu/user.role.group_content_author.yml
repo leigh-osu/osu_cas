@@ -34,7 +34,6 @@ dependencies:
     - path
     - section_library
     - system
-    - toc_js_per_node
 _core:
   default_config_hash: L67VKmT9j20ULl8MfadQBjXH8zZh5Wf7GJpriDuDx_0
 id: group_content_author
@@ -50,7 +49,6 @@ permissions:
   - 'access media overview'
   - 'access site reports'
   - 'administer nodes'
-  - 'administer toc_js per node'
   - 'configure editable basic_group group layout overrides'
   - 'configure editable page node layout overrides'
   - 'create and edit custom blocks'
