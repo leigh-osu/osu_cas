@@ -4,14 +4,25 @@
  *
  * Usage: drush scr scripts-dev/inline_images_to_files.php            (dry run)
  *        drush scr scripts-dev/inline_images_to_files.php -- --apply (write)
+ *        ... -- --ids=node:283286,node:283296 [--apply]  (only these entities)
  *
  * Walks every longtext *_value column on node/block_content/paragraph field
  * tables, decodes each data:image/...;base64 payload into a managed file under
  * public://inline-images/<entity_type>/<id>/, records file usage against the
  * entity (module "editor", like the editor module does for uploaded images),
  * rewrites the src and saves the entity. Older revisions are left as they are.
+ *
+ * With --ids the payload may also lack the "data:" prefix
+ * (src="image/jpeg;base64,..."): those never displayed, so they are only
+ * converted for entities named explicitly.
  */
 $apply = in_array('--apply', $extra ?? [], TRUE);
+$only = [];
+foreach ($extra ?? [] as $arg) {
+  if (str_starts_with($arg, '--ids=')) { $only = array_filter(explode(',', substr($arg, 6))); }
+}
+$needle = $only ? ';base64,' : 'data:image';
+$prefix = $only ? '(?:data:)?' : 'data:';
 $db = \Drupal::database();
 $etm = \Drupal::entityTypeManager();
 $fs = \Drupal::service('file_system');
@@ -23,18 +34,19 @@ fputcsv($log, ['entity_type', 'id', 'field', 'images', 'bytes_before', 'bytes_af
 $tot = ['entities' => 0, 'images' => 0, 'before' => 0, 'after' => 0, 'failed' => 0];
 foreach ($cols as $col) {
   [$entity_type, $field] = explode('__', $col->t, 2);
-  $ids = $db->query("SELECT DISTINCT entity_id FROM {{$col->t}} WHERE deleted = 0 AND {$col->c} LIKE '%data:image%'")->fetchCol();
+  $ids = $db->query("SELECT DISTINCT entity_id FROM {{$col->t}} WHERE deleted = 0 AND {$col->c} LIKE :pat", [':pat' => $only ? '%image/%;base64,%' : '%data:image%'])->fetchCol();
   foreach ($ids as $id) {
+    if ($only && !in_array("$entity_type:$id", $only, TRUE)) { continue; }
     $entity = $etm->getStorage($entity_type)->load($id);
     if (!$entity || !$entity->hasField($field)) { continue; }
     $items = $entity->get($field)->getValue();
     $changed = FALSE; $images = 0; $before = 0; $after = 0; $files = [];
     foreach ($items as $delta => &$item) {
       $html = $item['value'] ?? '';
-      if (strpos($html, 'data:image') === FALSE) { continue; }
+      if (strpos($html, $needle) === FALSE) { continue; }
       $before += strlen($html);
       $n = 0;
-      $html = preg_replace_callback('#(src=["\'])data:image/([a-z0-9.+-]+);base64,([^"\']+)(["\'])#i', function ($m) use ($entity_type, $id, $field, $delta, $fs, $usage, $urlGen, $apply, &$n, &$files, &$tot) {
+      $html = preg_replace_callback('#(src=["\'])' . $prefix . 'image/([a-z0-9.+-]+);base64,([^"\']+)(["\'])#i', function ($m) use ($entity_type, $id, $field, $delta, $fs, $usage, $urlGen, $apply, &$n, &$files, &$tot) {
         $ext = strtolower($m[2]) === 'jpeg' ? 'jpg' : preg_replace('/[^a-z0-9]/', '', strtolower($m[2]));
         $data = base64_decode($m[3], TRUE);
         if ($data === FALSE) { $tot['failed']++; return $m[0]; }
