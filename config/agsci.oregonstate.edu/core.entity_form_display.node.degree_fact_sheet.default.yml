@@ -56,6 +56,7 @@ dependencies:
     - image.style.thumbnail
     - node.type.degree_fact_sheet
   module:
+    - entitygroupfield
     - field_group
     - file
     - image
@@ -177,6 +178,16 @@ content:
     weight: 184
     region: content
     settings: {  }
+    third_party_settings: {  }
+  entitygroupfield:
+    type: entitygroupfield_select_widget
+    weight: -50
+    region: content
+    settings:
+      help_text: 'Select a Group for this content.'
+      label: 'Group name'
+      multiple: true
+      required: false
     third_party_settings: {  }
   field_dfs_aaea_fellows:
     type: number
@@ -608,5 +619,4 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-hidden:
-  entitygroupfield: true
+hidden: {  }
