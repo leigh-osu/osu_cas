@@ -72,3 +72,18 @@ if (in_array($ah_env, ['dev', 'stage'], TRUE)) {
     $config["domain.record.$osu_cas_record_id"]['hostname'] = $osu_cas_env_hostname;
   }
 }
+
+// Domains present on prod but not yet cut over answer on their pre-launch
+// hostname, X.prod.oregonstate.edu, so they can be tested there while the
+// real hostname still points at the old site. At cutover, remove the domain
+// from this list (and deploy before moving the hostname).
+//   mmi_oregonstate_edu: MMI migration, uploaded 2026-12; mmi.oregonstate.edu
+//   still serves the D7 site.
+if ($ah_env === 'prod') {
+  $osu_cas_prelaunch_records = [
+    'mmi_oregonstate_edu' => 'mmi.prod.oregonstate.edu',
+  ];
+  foreach ($osu_cas_prelaunch_records as $osu_cas_record_id => $osu_cas_hostname) {
+    $config["domain.record.$osu_cas_record_id"]['hostname'] = $osu_cas_hostname;
+  }
+}
