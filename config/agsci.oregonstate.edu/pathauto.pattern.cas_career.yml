@@ -1,0 +1,23 @@
+uuid: f10a41dd-a7de-4b2e-95c1-2a7e119f21c8
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.cas_career
+  module:
+    - node
+id: cas_career
+label: 'Career opportunities'
+type: 'canonical_entities:node'
+pattern: '/cas-careers/[node:title]'
+selection_criteria:
+  17c054c9-8531-48ee-8b29-1267ea6755b3:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      cas_career: cas_career
+selection_logic: and
+weight: -5
+relationships: {  }

@@ -1,0 +1,23 @@
+uuid: 7ded543c-c65f-495f-bb9a-6706d81e24f9
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.weather_monthly_data
+  module:
+    - node
+id: weather_monthly_data
+label: 'Monthly weather data'
+type: 'canonical_entities:node'
+pattern: '/weather/[node:field_mw_location]/monthly/[node:field_mw_date:date:custom:Y-m-d]'
+selection_criteria:
+  f4a4d19d-80a4-4992-970b-d27933fe0bc1:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      weather_monthly_data: weather_monthly_data
+selection_logic: and
+weight: -5
+relationships: {  }

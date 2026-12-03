@@ -1,0 +1,23 @@
+uuid: 01488467-3ea0-4424-95e5-9e279a58bdb8
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.weather_daily_data
+  module:
+    - node
+id: weather_daily_data
+label: 'Daily weather data'
+type: 'canonical_entities:node'
+pattern: '/weather/[node:field_dw_location]/[node:field_dw_date:date:custom:Y-m-d]'
+selection_criteria:
+  1b8dfe92-debf-4577-8f9b-91ff4029805c:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      weather_daily_data: weather_daily_data
+selection_logic: and
+weight: -5
+relationships: {  }

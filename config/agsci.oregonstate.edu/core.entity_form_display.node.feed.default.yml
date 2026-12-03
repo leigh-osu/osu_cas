@@ -11,6 +11,7 @@ dependencies:
     - field.field.node.feed.field_feed_url
     - node.type.feed
   module:
+    - entitygroupfield
     - link
     - path
 _core:
@@ -25,6 +26,16 @@ content:
     weight: 10
     region: content
     settings: {  }
+    third_party_settings: {  }
+  entitygroupfield:
+    type: entitygroupfield_select_widget
+    weight: -50
+    region: content
+    settings:
+      help_text: 'Select a Group for this content.'
+      label: 'Group name'
+      multiple: true
+      required: false
     third_party_settings: {  }
   field_feed_items:
     type: number
@@ -91,7 +102,6 @@ content:
     settings: {  }
     third_party_settings: {  }
 hidden:
-  entitygroupfield: true
   field_domain_access: true
   field_domain_all_affiliates: true
   field_domain_source: true

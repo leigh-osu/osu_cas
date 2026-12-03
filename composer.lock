@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "9c87ae73abb85736290796fcf439a142",
+    "content-hash": "73dbee1988ed283fe3140462f5da86c9",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -20284,16 +20284,16 @@
         },
         {
             "name": "leigh-osu/osu_cas_multisite",
-            "version": "v1.39.0",
+            "version": "v1.40.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/leigh-osu/osu_cas_multisite.git",
-                "reference": "2e30d2b2790a4546e116194556b5a4d4b67b02b0"
+                "reference": "db6e741a845f5c0ba0194a673078e16b7f0f27a8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/leigh-osu/osu_cas_multisite/zipball/2e30d2b2790a4546e116194556b5a4d4b67b02b0",
-                "reference": "2e30d2b2790a4546e116194556b5a4d4b67b02b0",
+                "url": "https://api.github.com/repos/leigh-osu/osu_cas_multisite/zipball/db6e741a845f5c0ba0194a673078e16b7f0f27a8",
+                "reference": "db6e741a845f5c0ba0194a673078e16b7f0f27a8",
                 "shasum": ""
             },
             "require": {
@@ -20302,10 +20302,10 @@
             "type": "drupal-custom-module",
             "description": "Shared helpers and theming for the OSU CAS multisite platform; the osu_cas_multisite_degrees submodule carries the degree fact sheet rendering.",
             "support": {
-                "source": "https://github.com/leigh-osu/osu_cas_multisite/tree/v1.39.0",
+                "source": "https://github.com/leigh-osu/osu_cas_multisite/tree/v1.40.0",
                 "issues": "https://github.com/leigh-osu/osu_cas_multisite/issues"
             },
-            "time": "2026-11-19T22:28:37+00:00"
+            "time": "2026-12-03T03:50:55+00:00"
         },
         {
             "name": "leigh-osu/osu_cas_site_sync",

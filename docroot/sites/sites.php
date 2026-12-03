@@ -175,6 +175,9 @@ $sites['marineresearch.prod.oregonstate.edu'] = 'agsci.oregonstate.edu';
 $sites['osuseafoodlab.prod.oregonstate.edu'] = 'agsci.oregonstate.edu';
 $sites['ourwillamette.prod.oregonstate.edu'] = 'agsci.oregonstate.edu';
 $sites['owri.prod.oregonstate.edu'] = 'agsci.oregonstate.edu';
+// MMI is tested here until mmi.oregonstate.edu is cut over; see
+// settings.acquia-domains.php.
+$sites['mmi.prod.oregonstate.edu'] = 'agsci.oregonstate.edu';
 $sites['plantbreeding.prod.oregonstate.edu'] = 'agsci.oregonstate.edu';
 $sites['prod.infews.org'] = 'agsci.oregonstate.edu';
 $sites['prod.nichemeatprocessing.org'] = 'agsci.oregonstate.edu';
