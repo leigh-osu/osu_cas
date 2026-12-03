@@ -1,0 +1,23 @@
+uuid: 398a5745-df58-465a-8edb-033a862047bd
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.funding_opportunities
+  module:
+    - node
+id: funding_opportunities
+label: 'Funding opportunities'
+type: 'canonical_entities:node'
+pattern: '/research/fo/[node:title]'
+selection_criteria:
+  d4f8cf66-59f7-452b-81a8-2ea731d6b383:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      funding_opportunities: funding_opportunities
+selection_logic: and
+weight: -5
+relationships: {  }
