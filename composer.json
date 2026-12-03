@@ -147,6 +147,10 @@
         },
         {
             "type": "vcs",
+            "url": "https://github.com/leigh-osu/osu_progress.git"
+        },
+        {
+            "type": "vcs",
             "url": "https://github.com/leigh-osu/osu_migrations_cas.git"
         },
         {
@@ -881,6 +885,7 @@
         "leigh-osu/osu_digital_measures": "^1.0",
         "leigh-osu/osu_endophyte": "^2.1",
         "leigh-osu/osu_landscapeplants": "^1.0",
+        "leigh-osu/osu_progress": "^1.0",
         "leigh-osu/osu_migrations_cas": "^1.0",
         "leigh-osu/osu_migrations_mmi": "^0.11",
         "leongersen/nouislider": "15.5.1",
