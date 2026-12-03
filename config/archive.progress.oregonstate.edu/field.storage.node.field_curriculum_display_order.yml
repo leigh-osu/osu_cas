@@ -1,0 +1,20 @@
+uuid: 373af820-9de4-4b75-b2d6-094cc34b165f
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_curriculum_display_order
+field_name: field_curriculum_display_order
+entity_type: node
+type: integer
+settings:
+  unsigned: false
+  size: normal
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

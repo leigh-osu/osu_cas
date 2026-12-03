@@ -1,0 +1,24 @@
+uuid: 7a0506fc-ec3f-4414-9ded-77aac5d96e47
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.oap_sections
+  module:
+    - text
+id: node.oap_sections.body
+field_name: body
+entity_type: node
+bundle: oap_sections
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

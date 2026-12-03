@@ -1,0 +1,14 @@
+uuid: dff22c39-a34e-45b9-a0e5-9e1f4bd510b3
+langcode: en
+status: true
+dependencies: {  }
+name: 'Full HTML'
+format: full_html
+weight: 1
+filters:
+  filter_htmlcorrector:
+    id: filter_htmlcorrector
+    provider: filter
+    status: true
+    weight: 10
+    settings: {  }

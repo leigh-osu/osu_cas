@@ -1,0 +1,11 @@
+uuid: 52db9e86-64ea-4b2e-89e0-19a5aab9b2ae
+langcode: en
+status: true
+dependencies: {  }
+name: 'OAP Article'
+type: article
+description: 'A feature story in an issue.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

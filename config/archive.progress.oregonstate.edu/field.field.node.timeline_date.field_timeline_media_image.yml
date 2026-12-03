@@ -1,0 +1,38 @@
+uuid: c59fdcc1-1097-452c-8525-44e66065144f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_timeline_media_image
+    - node.type.timeline_date
+  module:
+    - image
+id: node.timeline_date.field_timeline_media_image
+field_name: field_timeline_media_image
+entity_type: node
+bundle: timeline_date
+label: 'Media Image'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: issue
+  file_extensions: 'png gif jpg jpeg webp'
+  max_filesize: ''
+  max_resolution: ''
+  min_resolution: ''
+  alt_field: true
+  alt_field_required: false
+  title_field: true
+  title_field_required: false
+  default_image:
+    uuid: null
+    alt: ''
+    title: ''
+    width: null
+    height: null
+field_type: image

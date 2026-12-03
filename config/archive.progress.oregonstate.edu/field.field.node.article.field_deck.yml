@@ -1,0 +1,22 @@
+uuid: 22edf7f6-4bfe-4211-9416-dea4c7eb170f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_deck
+    - node.type.article
+  module:
+    - text
+id: node.article.field_deck
+field_name: field_deck
+entity_type: node
+bundle: article
+label: Deck
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

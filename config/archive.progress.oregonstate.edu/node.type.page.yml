@@ -1,0 +1,11 @@
+uuid: 53eca464-3e9c-432c-8ea2-22adca811767
+langcode: en
+status: true
+dependencies: {  }
+name: 'Basic page'
+type: page
+description: 'Static content such as About Us.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

@@ -1,0 +1,35 @@
+uuid: cbc3a51b-aca4-4949-a5ba-861b2784a093
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.food_curriculum.field_curriculum_category
+    - field.field.node.food_curriculum.field_curriculum_display_order
+    - field.field.node.food_curriculum.field_curriculum_file
+    - node.type.food_curriculum
+  module:
+    - file
+    - options
+id: node.food_curriculum.default
+targetEntityType: node
+bundle: food_curriculum
+mode: default
+content:
+  field_curriculum_category:
+    type: list_default
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_curriculum_file:
+    type: file_default
+    label: hidden
+    settings:
+      use_description_as_link_text: true
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  field_curriculum_display_order: true
+  links: true

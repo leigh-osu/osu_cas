@@ -1,0 +1,19 @@
+uuid: 59460f28-705c-4119-9f40-9382a67d351c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_sidebar_sub_title
+    - paragraphs.paragraphs_type.sidebar
+id: paragraph.sidebar.field_sidebar_sub_title
+field_name: field_sidebar_sub_title
+entity_type: paragraph
+bundle: sidebar
+label: 'Sub Title'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

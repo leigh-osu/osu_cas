@@ -1,0 +1,21 @@
+uuid: 15203485-25a4-407e-85d0-ad525d3e6218
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_timeline_dates
+    - node.type.timeline_date
+  module:
+    - datetime
+id: node.timeline_date.field_timeline_dates
+field_name: field_timeline_dates
+entity_type: node
+bundle: timeline_date
+label: Date
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

@@ -1,0 +1,15 @@
+uuid: 4700621a-6c17-4530-87a9-a1a054903c91
+langcode: en
+status: true
+dependencies: {  }
+name: timeline_nojs
+label: Timeline
+effects:
+  5082409e-8a46-4f9a-bdd0-3605e908c31f:
+    uuid: 5082409e-8a46-4f9a-bdd0-3605e908c31f
+    id: image_scale
+    weight: 1
+    data:
+      width: 320
+      height: null
+      upscale: false

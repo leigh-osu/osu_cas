@@ -1,0 +1,11 @@
+uuid: 7503b50c-812c-41db-a88a-528b260b0388
+langcode: en
+status: true
+dependencies: {  }
+name: 'OAP Magazine'
+type: oap_magazine
+description: 'One issue of the magazine: cover, volume and number. The root of the issue outline.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

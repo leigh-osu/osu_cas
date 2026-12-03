@@ -1,0 +1,16 @@
+uuid: b04cff8b-7688-4bff-9f62-c17d0bb6736d
+langcode: en
+status: true
+dependencies:
+  enforced:
+    module:
+      - book
+_core:
+  default_config_hash: xvVZ9piiDxh4ziNyl-YqCT5vF8nI7xyupTdQWlN-Hxk
+name: 'Book page'
+type: book
+description: '<em>Books</em> have a built-in hierarchical navigation. Use for handbooks or tutorials.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

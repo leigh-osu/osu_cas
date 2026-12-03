@@ -1,0 +1,57 @@
+uuid: f6a0b603-dcdf-4f0a-8969-0dde72b8175a
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.search_result
+    - field.field.node.oap_focus_subject.body
+    - field.field.node.oap_focus_subject.field_author
+    - field.field.node.oap_focus_subject.field_deck
+    - field.field.node.oap_focus_subject.field_issue
+    - field.field.node.oap_focus_subject.field_magazine_ref
+    - field.field.node.oap_focus_subject.field_story_header
+    - field.field.node.oap_focus_subject.field_sub_title
+    - field.field.node.oap_focus_subject.field_teaser_image
+    - field.field.node.oap_focus_subject.field_topics
+    - image.style.issue_thumbnail
+    - node.type.oap_focus_subject
+  module:
+    - image
+    - text
+id: node.oap_focus_subject.search_result
+targetEntityType: node
+bundle: oap_focus_subject
+mode: search_result
+content:
+  field_deck:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_teaser_image:
+    type: image
+    label: hidden
+    settings:
+      image_link: content
+      image_style: issue_thumbnail
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  progress_issue:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  body: true
+  field_author: true
+  field_issue: true
+  field_magazine_ref: true
+  field_story_header: true
+  field_sub_title: true
+  field_topics: true
+  links: true

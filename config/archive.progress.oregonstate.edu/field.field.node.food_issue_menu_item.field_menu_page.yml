@@ -1,0 +1,24 @@
+uuid: 3660033b-2b49-4a62-9a7f-419357e15284
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_menu_page
+    - node.type.food_issue_menu_item
+    - taxonomy.vocabulary.menu_page
+id: node.food_issue_menu_item.field_menu_page
+field_name: field_menu_page
+entity_type: node
+bundle: food_issue_menu_item
+label: 'Menu Page'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      menu_page: menu_page
+field_type: entity_reference

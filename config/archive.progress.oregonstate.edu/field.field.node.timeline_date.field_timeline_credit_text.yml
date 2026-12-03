@@ -1,0 +1,19 @@
+uuid: c267d630-2770-43a4-a059-0f788bebf876
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_timeline_credit_text
+    - node.type.timeline_date
+id: node.timeline_date.field_timeline_credit_text
+field_name: field_timeline_credit_text
+entity_type: node
+bundle: timeline_date
+label: Credit
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

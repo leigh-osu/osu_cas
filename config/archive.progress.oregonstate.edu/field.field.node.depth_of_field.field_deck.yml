@@ -1,0 +1,22 @@
+uuid: 64eb8074-d726-471c-8aaf-bf77d8f86929
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_deck
+    - node.type.depth_of_field
+  module:
+    - text
+id: node.depth_of_field.field_deck
+field_name: field_deck
+entity_type: node
+bundle: depth_of_field
+label: Deck
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

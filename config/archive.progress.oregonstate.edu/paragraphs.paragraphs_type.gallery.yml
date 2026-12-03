@@ -1,0 +1,10 @@
+uuid: b84c45cf-2247-4acb-b85d-692e22207528
+langcode: en
+status: true
+dependencies: {  }
+id: gallery
+label: 'Gallery image'
+icon_uuid: null
+icon_default: null
+description: null
+behavior_plugins: {  }

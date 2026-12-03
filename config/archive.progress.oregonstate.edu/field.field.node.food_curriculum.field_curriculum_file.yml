@@ -1,0 +1,27 @@
+uuid: 60597434-9a05-4019-ae87-3ada33b162df
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_curriculum_file
+    - node.type.food_curriculum
+  module:
+    - file
+id: node.food_curriculum.field_curriculum_file
+field_name: field_curriculum_file
+entity_type: node
+bundle: food_curriculum
+label: File
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: curriculum
+  file_extensions: 'pdf doc docx'
+  max_filesize: ''
+  description_field: false
+field_type: file

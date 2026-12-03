@@ -1,0 +1,9 @@
+uuid: 9194e55d-329d-4f9b-aaf9-20d668908806
+langcode: en
+status: true
+dependencies: {  }
+name: Sections
+vid: sections
+description: null
+weight: 0
+new_revision: false

@@ -1,0 +1,24 @@
+uuid: 5d350fe1-b721-469c-8358-dea60b5ed6f0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.food_issue_menu_item
+  module:
+    - text
+id: node.food_issue_menu_item.body
+field_name: body
+entity_type: node
+bundle: food_issue_menu_item
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

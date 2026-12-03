@@ -1,0 +1,21 @@
+uuid: 144cddd6-cc2c-438b-a87e-a233a28dfa98
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_number
+    - node.type.oap_magazine
+  module:
+    - options
+id: node.oap_magazine.field_number
+field_name: field_number
+entity_type: node
+bundle: oap_magazine
+label: Number
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_integer

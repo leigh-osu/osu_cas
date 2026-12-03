@@ -1,0 +1,34 @@
+uuid: b415b5b9-312b-43d9-ab2e-9791b915785b
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - osu_progress
+  theme:
+    - manzanita
+id: manzanita_issue_contents
+theme: manzanita
+region: sidebar
+weight: 2
+provider: null
+plugin: osu_progress_issue_contents
+settings:
+  id: osu_progress_issue_contents
+  label: 'In this issue'
+  label_display: '0'
+  provider: osu_progress
+visibility:
+  'entity_bundle:node':
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: '@node.node_route_context:node'
+    bundles:
+      article: article
+      depth_of_field: depth_of_field
+      food_curriculum: food_curriculum
+      food_issue_menu_item: food_issue_menu_item
+      oap_focus_subject: oap_focus_subject
+      oap_sections: oap_sections
+      timeline_date: timeline_date

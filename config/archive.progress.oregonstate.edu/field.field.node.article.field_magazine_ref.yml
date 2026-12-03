@@ -1,0 +1,24 @@
+uuid: b15fa7ff-06f7-4822-8811-bc9b5e35dcf8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_magazine_ref
+    - node.type.article
+    - node.type.oap_magazine
+id: node.article.field_magazine_ref
+field_name: field_magazine_ref
+entity_type: node
+bundle: article
+label: Magazine
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      oap_magazine: oap_magazine
+field_type: entity_reference

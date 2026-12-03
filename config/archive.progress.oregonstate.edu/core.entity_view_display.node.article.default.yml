@@ -1,0 +1,141 @@
+uuid: 60355f42-8e3a-4d27-b398-9731e8628937
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.article.body
+    - field.field.node.article.field_article_image
+    - field.field.node.article.field_article_url
+    - field.field.node.article.field_article_videos
+    - field.field.node.article.field_author
+    - field.field.node.article.field_deck
+    - field.field.node.article.field_gallery
+    - field.field.node.article.field_gallery_description
+    - field.field.node.article.field_issue
+    - field.field.node.article.field_keywords
+    - field.field.node.article.field_magazine_file
+    - field.field.node.article.field_magazine_ref
+    - field.field.node.article.field_release_date
+    - field.field.node.article.field_sidebar
+    - field.field.node.article.field_story_header
+    - field.field.node.article.field_story_header_include
+    - field.field.node.article.field_sub_title
+    - field.field.node.article.field_teaser_image
+    - field.field.node.article.field_topics
+    - node.type.article
+  module:
+    - entity_reference_revisions
+    - file
+    - image
+    - link
+    - text
+id: node.article.default
+targetEntityType: node
+bundle: article
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_article_url:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_author:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_deck:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_magazine_file:
+    type: file_default
+    label: hidden
+    settings:
+      use_description_as_link_text: true
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_sidebar:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_story_header:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_sub_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_topics:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  progress_children:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  progress_timeline:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  progress_videos:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 11
+    region: content
+hidden:
+  field_article_image: true
+  field_article_videos: true
+  field_gallery: true
+  field_gallery_description: true
+  field_issue: true
+  field_keywords: true
+  field_magazine_ref: true
+  field_release_date: true
+  field_story_header_include: true
+  field_teaser_image: true
+  links: true

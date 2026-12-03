@@ -1,0 +1,23 @@
+uuid: 83a589aa-c82b-44d5-a206-816770e2020e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_curriculum_display_order
+    - node.type.food_curriculum
+id: node.food_curriculum.field_curriculum_display_order
+field_name: field_curriculum_display_order
+entity_type: node
+bundle: food_curriculum
+label: 'Display Order'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

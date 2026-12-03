@@ -1,0 +1,11 @@
+uuid: b881a96d-d9b5-449a-9a4a-983288107476
+langcode: en
+status: true
+dependencies: {  }
+name: 'Food for Thought Curriculum'
+type: food_curriculum
+description: 'A downloadable classroom activity from the food issue.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

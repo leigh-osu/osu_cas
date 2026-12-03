@@ -1,0 +1,21 @@
+uuid: 05179828-89b6-40b1-b27f-f11cff33fb0f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_curriculum_category
+    - node.type.food_curriculum
+  module:
+    - options
+id: node.food_curriculum.field_curriculum_category
+field_name: field_curriculum_category
+entity_type: node
+bundle: food_curriculum
+label: Category
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

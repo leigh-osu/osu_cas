@@ -1,0 +1,23 @@
+uuid: 81eadd9b-9267-4e1e-9046-617870d99e26
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_volume
+    - node.type.oap_magazine
+id: node.oap_magazine.field_volume
+field_name: field_volume
+entity_type: node
+bundle: oap_magazine
+label: Volume
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

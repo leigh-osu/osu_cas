@@ -1,0 +1,24 @@
+uuid: 18db17b5-aeb9-4b70-8b29-78c36d9e45ab
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_topics
+    - node.type.oap_sections
+    - taxonomy.vocabulary.topics
+id: node.oap_sections.field_topics
+field_name: field_topics
+entity_type: node
+bundle: oap_sections
+label: Topics
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      topics: topics
+field_type: entity_reference

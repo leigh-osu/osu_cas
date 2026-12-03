@@ -1,0 +1,84 @@
+uuid: 005ca970-81a3-49b6-99ca-2acda2a1d207
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.timeline_date.body
+    - field.field.node.timeline_date.field_issue
+    - field.field.node.timeline_date.field_magazine_ref
+    - field.field.node.timeline_date.field_timeline_caption_text
+    - field.field.node.timeline_date.field_timeline_credit_text
+    - field.field.node.timeline_date.field_timeline_dates
+    - field.field.node.timeline_date.field_timeline_media_image
+    - field.field.node.timeline_date.field_timeline_media_link
+    - image.style.timeline_nojs
+    - node.type.timeline_date
+  module:
+    - datetime
+    - image
+    - link
+    - text
+id: node.timeline_date.default
+targetEntityType: node
+bundle: timeline_date
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_timeline_caption_text:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_timeline_credit_text:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_timeline_dates:
+    type: datetime_custom
+    label: hidden
+    settings:
+      timezone_override: ''
+      date_format: 'Y'
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_timeline_media_image:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: timeline_nojs
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_timeline_media_link:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 5
+    region: content
+hidden:
+  field_issue: true
+  field_magazine_ref: true
+  links: true

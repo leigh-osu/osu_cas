@@ -1,0 +1,42 @@
+uuid: 35fd08d6-4b55-4781-9d01-c0f5cdcbbab4
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_section_header
+field_name: field_section_header
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: Update
+      label: Update
+    -
+      value: Profile
+      label: Profile
+    -
+      value: "Editor's Note"
+      label: "Editor's Note"
+    -
+      value: 'Looking Ahead'
+      label: 'Looking Ahead'
+    -
+      value: 'Depth of Field'
+      label: 'Depth of Field'
+    -
+      value: 'Those Who Feed Us'
+      label: 'Those Who Feed Us'
+    -
+      value: 'Food for Thought Curriculum'
+      label: 'Food for Thought Curriculum'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

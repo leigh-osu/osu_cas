@@ -1,0 +1,15 @@
+uuid: fda6e23a-ad64-49b5-a0e0-cc8b8e337795
+langcode: en
+status: true
+dependencies: {  }
+name: video_thumbnail
+label: 'Video thumbnail'
+effects:
+  81601fea-959b-4761-9567-af8fbd96536a:
+    uuid: 81601fea-959b-4761-9567-af8fbd96536a
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 195
+      height: 105
+      anchor: center-center

@@ -1,0 +1,22 @@
+uuid: b89ed897-e1da-4198-a3c1-4c76225187d6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_deck
+    - node.type.food_issue_menu_item
+  module:
+    - text
+id: node.food_issue_menu_item.field_deck
+field_name: field_deck
+entity_type: node
+bundle: food_issue_menu_item
+label: Deck
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

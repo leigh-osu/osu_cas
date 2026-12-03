@@ -1,0 +1,15 @@
+uuid: a2cb96e8-e384-4a71-968b-b63a91b05634
+langcode: en
+status: true
+dependencies: {  }
+name: full_width_image
+label: 'Full-width image'
+effects:
+  c29085b2-84c2-4a28-af0b-99d3b9431902:
+    uuid: c29085b2-84c2-4a28-af0b-99d3b9431902
+    id: image_scale
+    weight: 1
+    data:
+      width: 860
+      height: 860
+      upscale: false

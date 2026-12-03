@@ -1,0 +1,21 @@
+uuid: ceece7a2-1c0b-44a0-a2a2-a8223152615c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_section_header
+    - node.type.oap_sections
+  module:
+    - options
+id: node.oap_sections.field_section_header
+field_name: field_section_header
+entity_type: node
+bundle: oap_sections
+label: 'Section Header'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

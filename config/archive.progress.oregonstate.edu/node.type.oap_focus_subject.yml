@@ -1,0 +1,11 @@
+uuid: fb23493f-9569-494c-97ed-ca13b68af5b8
+langcode: en
+status: true
+dependencies: {  }
+name: 'Focus Subjects'
+type: oap_focus_subject
+description: 'A focus-subject landing piece in an issue.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

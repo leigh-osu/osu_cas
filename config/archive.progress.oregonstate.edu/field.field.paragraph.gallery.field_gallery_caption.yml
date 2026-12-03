@@ -1,0 +1,22 @@
+uuid: 56fd5de9-dd17-4413-a9e6-cb97b4c37cb7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_gallery_caption
+    - paragraphs.paragraphs_type.gallery
+  module:
+    - text
+id: paragraph.gallery.field_gallery_caption
+field_name: field_gallery_caption
+entity_type: paragraph
+bundle: gallery
+label: Caption
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long
