@@ -1075,7 +1075,8 @@
             },
             "osu-wams/osu_groups": {
                 "Show the page title on group canonical pages": "patches/osu_groups-show-group-page-title.patch",
-                "Profiles and feeds keep their own paths instead of a group-scoped one": "patches/osu_groups-profile-paths-not-group-scoped.patch"
+                "Profiles and feeds keep their own paths instead of a group-scoped one": "patches/osu_groups-profile-paths-not-group-scoped.patch",
+                "Group content aliases start with the group's Group Path instead of /group/<id>": "patches/osu_groups-group-path-in-aliases.patch"
             },
             "osu-wams/osu_migrations": {
                 "Map larch inline text classes in accordion bodies via osu_migrations_cas": "patches/osu_migrations-accordion-inline-classes.patch",

@@ -1,0 +1,116 @@
+Build group content aliases from the group's Group Path, not its entity path.
+
+OsuGroupsBasicGroupPathautoHooks::pathautoPatternAlter() gives group-placed
+nodes that are top-level or outside a menu the pattern
+"/[node:group:url:path]/[node:title]". Almost no group has a URL alias, so
+the token resolves to the entity path and the node lands at
+/group/<id>/<title>.
+
+In D7 these aliases began with a slug stored on the group
+(field_short_name). That slug is stored again in field_group_path, which is
+required, unique and limited to lowercase letters, digits and single hyphens
+(constraints in osu_cas_multisite_groups). Use it as the first segment when
+the group has one; fall back to the old pattern when the field is missing or
+empty, so a site without the field behaves as before.
+
+The alter also runs on insert now. When the group is chosen on the node form
+the relationship is saved (and Group re-saves the node) before the node's own
+alias is generated, so without this the insert pass put a plain bundle alias
+on top of the group one and the node changed URL on its first edit.
+osu_cas_multisite_groups tidies up the duplicate row and the stray redirect
+that the two passes can leave.
+
+The part of the pattern after the group segment passes through
+hook_osu_groups_group_path_suffix_alter(&$suffix, $node), so a site can give a
+bundle its own folder under the group (osu_cas_multisite puts stories under
+/article). A bundle given a folder this way is filed there whatever its menu
+position.
+
+A node in several groups is aliased under the first group listed on it.
+
+Pages nested in a menu used to keep their selected pattern, which hangs them
+off the parent's alias; a parent filed elsewhere or aliased by hand took its
+children out of the group's folder. They are now built as
+/<group path>/<menu parent's title>/<title>, as in D7, so every group alias
+starts with the group path and stays three segments at any menu depth.
+
+Applies on top of osu_groups-profile-paths-not-group-scoped.patch.
+
+--- a/modules/osu_groups_basic_group/src/Hook/OsuGroupsBasicGroupPathautoHooks.php
++++ b/modules/osu_groups_basic_group/src/Hook/OsuGroupsBasicGroupPathautoHooks.php
+@@ -25,11 +25,17 @@
+    * Using Patch from https://www.drupal.org/project/group/issues/2774827
+    *
+    * Group content that is not in a menu or is a top-level menu item uses
+-   * the Group path. Nested menu items retain their normal selected pattern.
++   * the Group path. Nested menu items use the Group path followed by their
++   * menu parent's title, or retain their selected pattern if the group has
++   * no path.
+    */
+   #[Hook('pathauto_pattern_alter')]
+   public function pathautoPatternAlter(PathautoPatternInterface $pattern, array $context): void {
+-    if ($context['module'] === 'node' && ($context['op'] === 'update' || $context['op'] === 'bulkupdate')) {
++    // Insert is included for nodes whose group is chosen on the node form:
++    // that relationship is saved before the node's own alias is generated,
++    // and without it the insert pass lays a plain bundle alias over the group
++    // one, so the node changes URL on its first edit.
++    if ($context['module'] === 'node' && in_array($context['op'], ['insert', 'update', 'bulkupdate'], TRUE)) {
+       $node = $context['data']['node'];
+       // Bundles that carry their own site-wide pattern. A person or a feed is
+       // not owned by the group it happens to be placed in, and forcing a
+@@ -51,9 +57,53 @@
+ 
+       $menu_link = reset($menu_links);
+ 
+-      if ($menu_link === FALSE || $menu_link->getParent() === '') {
+-        $pattern->setPattern('/[node:group:url:path]/[node:title]');
++      // Prefer the group's own path segment where the site keeps one. A
++      // group rarely has a URL alias, so [node:group:url:path] resolves to
++      // the entity path and content lands at /group/<id>/<title>. The field
++      // value is a single clean folder name (lowercase letters, digits,
++      // hyphens), so it goes into the pattern as literal text.
++      //
++      // A node in several groups is filed under the first one listed on it,
++      // i.e. the group it was placed in first. That is its canonical group;
++      // later ones only share it into other listings.
++      $relationships = \Drupal::entityTypeManager()->getStorage('group_content')->loadByEntity($node);
++      ksort($relationships);
++      $group = $relationships ? reset($relationships)->getGroup() : $group_content->getGroup();
++      $group_path = '';
++      if ($group && $group->hasField('field_group_path')) {
++        $group_path = trim((string) $group->get('field_group_path')->value, " /");
+       }
++      $has_group_path = $group_path !== '' && preg_match('/^[a-z0-9]+(-[a-z0-9]+)*$/', $group_path);
++
++      // What follows the group segment. A site can put a bundle's content in
++      // a folder of its own, e.g. "/article/[node:title]" for news. A bundle
++      // given a folder is filed there wherever it sits in a menu: news is
++      // addressed by what it is, not by the page it happens to be listed
++      // under.
++      $suffix = '/[node:title]';
++      \Drupal::moduleHandler()->alter('osu_groups_group_path_suffix', $suffix, $node);
++      $has_own_folder = $suffix !== '/[node:title]';
++
++      if ($menu_link === FALSE || $menu_link->getParent() === '' || ($has_own_folder && $has_group_path)) {
++        if ($has_group_path) {
++          $pattern->setPattern('/' . $group_path . $suffix);
++        }
++        else {
++          $pattern->setPattern('/[node:group:url:path]' . $suffix);
++        }
++      }
++      elseif ($has_group_path) {
++        // Nested in a menu. The selected pattern would hang the node off its
++        // parent's alias, whatever that happens to be, so a parent filed
++        // elsewhere or aliased by hand takes its children out of the group's
++        // folder. Build it as group, immediate menu parent, title instead:
++        // every group alias starts with the group path, same-titled pages in
++        // different sections stay apart, and the alias is three segments
++        // however deep the menu goes. (The whole menu trail was tried; five
++        // levels down it filled pathauto's length limit and the page's own
++        // title was cut off.)
++        $pattern->setPattern('/' . $group_path . '/[node:menu-link:parent:title]/[node:title]');
++      }
+     }
+   }
+ 
