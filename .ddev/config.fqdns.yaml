@@ -22,6 +22,10 @@ additional_fqdns:
   - ddev.agsci.oregonstate.edu
   - ddev.anrs.oregonstate.edu
   - ddev.appliedecon.oregonstate.edu
+  # Not a Domain record -- the Progress Archive (Oregon's Agricultural
+  # Progress back issues) is its own core multisite under
+  # docroot/sites/archive.progress.oregonstate.edu, with its own database.
+  - ddev.archive.progress.oregonstate.edu
   - ddev.bee.oregonstate.edu
   - ddev.beecampus.oregonstate.edu
   - ddev.bpp.oregonstate.edu
