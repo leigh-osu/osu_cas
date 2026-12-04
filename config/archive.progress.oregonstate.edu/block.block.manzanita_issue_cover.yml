@@ -1,0 +1,20 @@
+uuid: e25c7f97-f3cf-4db9-9562-d54a269d1955
+langcode: en
+status: true
+dependencies:
+  module:
+    - osu_progress
+  theme:
+    - manzanita
+id: manzanita_issue_cover
+theme: manzanita
+region: sidebar
+weight: 0
+provider: null
+plugin: osu_progress_issue_cover
+settings:
+  id: osu_progress_issue_cover
+  label: 'Issue cover'
+  label_display: '0'
+  provider: osu_progress
+visibility: {  }

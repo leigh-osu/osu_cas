@@ -1,0 +1,26 @@
+uuid: b8d7e96b-8056-4fda-a70e-fc80ea9f6ccb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_gallery
+    - node.type.article
+    - paragraphs.paragraphs_type.gallery
+  module:
+    - entity_reference_revisions
+id: node.article.field_gallery
+field_name: field_gallery
+entity_type: node
+bundle: article
+label: Gallery
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      gallery: gallery
+field_type: entity_reference_revisions

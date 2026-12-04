@@ -1,0 +1,57 @@
+uuid: fd6d6652-e4dd-44bb-8d58-fab6c8caae9e
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.search_result
+    - field.field.node.food_issue_menu_item.body
+    - field.field.node.food_issue_menu_item.field_author
+    - field.field.node.food_issue_menu_item.field_deck
+    - field.field.node.food_issue_menu_item.field_issue
+    - field.field.node.food_issue_menu_item.field_magazine_ref
+    - field.field.node.food_issue_menu_item.field_menu_page
+    - field.field.node.food_issue_menu_item.field_story_header
+    - field.field.node.food_issue_menu_item.field_teaser_image
+    - field.field.node.food_issue_menu_item.field_topics
+    - image.style.issue_thumbnail
+    - node.type.food_issue_menu_item
+  module:
+    - image
+    - text
+id: node.food_issue_menu_item.search_result
+targetEntityType: node
+bundle: food_issue_menu_item
+mode: search_result
+content:
+  field_deck:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_teaser_image:
+    type: image
+    label: hidden
+    settings:
+      image_link: content
+      image_style: issue_thumbnail
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  progress_issue:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  body: true
+  field_author: true
+  field_issue: true
+  field_magazine_ref: true
+  field_menu_page: true
+  field_story_header: true
+  field_topics: true
+  links: true

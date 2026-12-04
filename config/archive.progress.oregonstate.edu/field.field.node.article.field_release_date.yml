@@ -1,0 +1,19 @@
+uuid: 058f4e40-c384-40c1-9279-bc5669ec333e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_release_date
+    - node.type.article
+id: node.article.field_release_date
+field_name: field_release_date
+entity_type: node
+bundle: article
+label: 'Release Date'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: timestamp

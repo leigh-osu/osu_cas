@@ -1,0 +1,24 @@
+uuid: d73a0533-e871-45fa-8047-a5c06b6380f2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_magazine_ref
+    - node.type.food_issue_menu_item
+    - node.type.oap_magazine
+id: node.food_issue_menu_item.field_magazine_ref
+field_name: field_magazine_ref
+entity_type: node
+bundle: food_issue_menu_item
+label: Magazine
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      oap_magazine: oap_magazine
+field_type: entity_reference

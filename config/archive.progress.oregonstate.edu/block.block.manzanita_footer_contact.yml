@@ -1,0 +1,25 @@
+uuid: 70a6fc41-b70c-46d5-9fbf-8fd6f15818a7
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:e7a3c1d2-5b64-4f0e-9a51-0c6f2b7d1a01'
+  module:
+    - block_content
+  theme:
+    - manzanita
+id: manzanita_footer_contact
+theme: manzanita
+region: footer
+weight: 0
+provider: null
+plugin: 'block_content:e7a3c1d2-5b64-4f0e-9a51-0c6f2b7d1a01'
+settings:
+  id: 'block_content:e7a3c1d2-5b64-4f0e-9a51-0c6f2b7d1a01'
+  label: 'Contact Info'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

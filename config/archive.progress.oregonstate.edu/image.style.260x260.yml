@@ -1,0 +1,15 @@
+uuid: 13baaee3-9519-48dc-b42c-507dd5373344
+langcode: en
+status: true
+dependencies: {  }
+name: 260x260
+label: '260x260 Article Images'
+effects:
+  2a43935f-433c-4081-9db5-2a390e9f159c:
+    uuid: 2a43935f-433c-4081-9db5-2a390e9f159c
+    id: image_scale
+    weight: 1
+    data:
+      width: 260
+      height: 260
+      upscale: false

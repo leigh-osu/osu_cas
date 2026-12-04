@@ -1,0 +1,20 @@
+uuid: 83babddf-f01c-4140-a938-1d360e9bbd67
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - manzanita
+id: manzanita_content
+theme: manzanita
+region: content
+weight: 0
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

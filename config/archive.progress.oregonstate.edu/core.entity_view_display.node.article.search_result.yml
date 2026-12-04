@@ -1,0 +1,80 @@
+uuid: f420b35c-0a36-4092-90b1-3c31f523feff
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.search_result
+    - field.field.node.article.body
+    - field.field.node.article.field_article_image
+    - field.field.node.article.field_article_url
+    - field.field.node.article.field_article_videos
+    - field.field.node.article.field_author
+    - field.field.node.article.field_deck
+    - field.field.node.article.field_gallery
+    - field.field.node.article.field_gallery_description
+    - field.field.node.article.field_issue
+    - field.field.node.article.field_keywords
+    - field.field.node.article.field_magazine_file
+    - field.field.node.article.field_magazine_ref
+    - field.field.node.article.field_release_date
+    - field.field.node.article.field_sidebar
+    - field.field.node.article.field_story_header
+    - field.field.node.article.field_story_header_include
+    - field.field.node.article.field_sub_title
+    - field.field.node.article.field_teaser_image
+    - field.field.node.article.field_topics
+    - image.style.issue_thumbnail
+    - node.type.article
+  module:
+    - image
+    - text
+id: node.article.search_result
+targetEntityType: node
+bundle: article
+mode: search_result
+content:
+  field_deck:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_teaser_image:
+    type: image
+    label: hidden
+    settings:
+      image_link: content
+      image_style: issue_thumbnail
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  progress_issue:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  body: true
+  field_article_image: true
+  field_article_url: true
+  field_article_videos: true
+  field_author: true
+  field_gallery: true
+  field_gallery_description: true
+  field_issue: true
+  field_keywords: true
+  field_magazine_file: true
+  field_magazine_ref: true
+  field_release_date: true
+  field_sidebar: true
+  field_story_header: true
+  field_story_header_include: true
+  field_sub_title: true
+  field_topics: true
+  links: true
+  progress_children: true
+  progress_timeline: true
+  progress_videos: true

@@ -1,0 +1,82 @@
+uuid: 8353c157-c1c0-4cd0-9951-dbf3ed5835b3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.oap_focus_subject.body
+    - field.field.node.oap_focus_subject.field_author
+    - field.field.node.oap_focus_subject.field_deck
+    - field.field.node.oap_focus_subject.field_issue
+    - field.field.node.oap_focus_subject.field_magazine_ref
+    - field.field.node.oap_focus_subject.field_story_header
+    - field.field.node.oap_focus_subject.field_sub_title
+    - field.field.node.oap_focus_subject.field_teaser_image
+    - field.field.node.oap_focus_subject.field_topics
+    - node.type.oap_focus_subject
+  module:
+    - image
+    - text
+id: node.oap_focus_subject.default
+targetEntityType: node
+bundle: oap_focus_subject
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_author:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_deck:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_story_header:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_sub_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_topics:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  progress_videos:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 6
+    region: content
+hidden:
+  field_issue: true
+  field_magazine_ref: true
+  field_teaser_image: true
+  links: true

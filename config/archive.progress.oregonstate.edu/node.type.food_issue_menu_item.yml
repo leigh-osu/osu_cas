@@ -1,0 +1,11 @@
+uuid: d64cb4e1-69a0-4f9c-861c-e8bd6221343b
+langcode: en
+status: true
+dependencies: {  }
+name: 'Food Issue Menu Item'
+type: food_issue_menu_item
+description: 'A dish on the Winter 2014 food issue menu.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

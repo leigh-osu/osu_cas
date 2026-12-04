@@ -1,0 +1,16 @@
+_core:
+  default_config_hash: i-_2TVi6FUEAqBgNRJkt6aaYmiw1k_LTrXzJS6wlZ4U
+allowed_types:
+  - article
+  - depth_of_field
+  - food_curriculum
+  - food_issue_menu_item
+  - multimedia_lightbox
+  - oap_focus_subject
+  - oap_magazine
+  - oap_sections
+  - timeline_date
+block:
+  navigation:
+    mode: 'book pages'
+child_type: article

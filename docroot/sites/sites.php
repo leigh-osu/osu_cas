@@ -7,6 +7,7 @@ $sites['osu-cas.ddev.site'] = 'agsci.oregonstate.edu';
 $sites['ddev.endophyte.emt.oregonstate.edu'] = 'endophyte.emt.oregonstate.edu';
 $sites['ddev.panorama.anrs.oregonstate.edu'] = 'panorama.anrs.oregonstate.edu';
 $sites['ddev.landscapeplants.oregonstate.edu'] = 'landscapeplants.oregonstate.edu';
+$sites['ddev.archive.progress.oregonstate.edu'] = 'archive.progress.oregonstate.edu';
 $sites['osucasdev.prod.acquia-sites.com'] = 'agsci.oregonstate.edu';
 $sites['osucasstage.prod.acquia-sites.com'] = 'agsci.oregonstate.edu';
 $sites['osucasprod.prod.acquia-sites.com'] = 'agsci.oregonstate.edu';
@@ -57,6 +58,7 @@ $sites['tradeoffs.oregonstate.edu'] = 'agsci.oregonstate.edu';
 $sites['endophyte.emt.oregonstate.edu'] = 'endophyte.emt.oregonstate.edu';
 $sites['panorama.anrs.oregonstate.edu'] = 'panorama.anrs.oregonstate.edu';
 $sites['landscapeplants.oregonstate.edu'] = 'landscapeplants.oregonstate.edu';
+$sites['archive.progress.oregonstate.edu'] = 'archive.progress.oregonstate.edu';
 
 
 // Dev URIs
@@ -75,6 +77,7 @@ $sites['emt.dev.oregonstate.edu'] = 'agsci.oregonstate.edu';
 $sites['endophyte.dev.oregonstate.edu'] = 'endophyte.emt.oregonstate.edu';
 $sites['panorama.dev.oregonstate.edu'] = 'panorama.anrs.oregonstate.edu';
 $sites['landscapeplants.dev.oregonstate.edu'] = 'landscapeplants.oregonstate.edu';
+$sites['archive.progress.dev.oregonstate.edu'] = 'archive.progress.oregonstate.edu';
 $sites['entomology.dev.oregonstate.edu'] = 'agsci.oregonstate.edu';
 $sites['fic.dev.oregonstate.edu'] = 'agsci.oregonstate.edu';
 $sites['foodsci.dev.oregonstate.edu'] = 'agsci.oregonstate.edu';
@@ -118,6 +121,7 @@ $sites['emt.stage.oregonstate.edu'] = 'agsci.oregonstate.edu';
 $sites['endophyte.stage.oregonstate.edu'] = 'endophyte.emt.oregonstate.edu';
 $sites['panorama.stage.oregonstate.edu'] = 'panorama.anrs.oregonstate.edu';
 $sites['landscapeplants.stage.oregonstate.edu'] = 'landscapeplants.oregonstate.edu';
+$sites['archive.progress.stage.oregonstate.edu'] = 'archive.progress.oregonstate.edu';
 $sites['entomology.stage.oregonstate.edu'] = 'agsci.oregonstate.edu';
 $sites['fic.stage.oregonstate.edu'] = 'agsci.oregonstate.edu';
 $sites['foodsci.stage.oregonstate.edu'] = 'agsci.oregonstate.edu';

@@ -1,0 +1,15 @@
+uuid: 168a10fa-bd13-4b75-ab51-74bc75bf0d6f
+langcode: en
+status: true
+dependencies: {  }
+name: issue_thumbnail
+label: 'Issue thumbnail'
+effects:
+  9605ec6a-3f8b-4048-ae53-79ea6d638bbf:
+    uuid: 9605ec6a-3f8b-4048-ae53-79ea6d638bbf
+    id: image_scale
+    weight: 1
+    data:
+      width: 109
+      height: 73
+      upscale: false

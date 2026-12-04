@@ -1,0 +1,43 @@
+uuid: 5b3e5889-c4ec-4fff-8279-a40bd4d3d667
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.oap_magazine.field_cover_image
+    - field.field.node.oap_magazine.field_current_issue
+    - field.field.node.oap_magazine.field_issue
+    - field.field.node.oap_magazine.field_number
+    - field.field.node.oap_magazine.field_volume
+    - node.type.oap_magazine
+id: node.oap_magazine.default
+targetEntityType: node
+bundle: oap_magazine
+mode: default
+content:
+  progress_carousel:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  progress_depth_of_field:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  progress_stories:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  progress_videos:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden:
+  field_cover_image: true
+  field_current_issue: true
+  field_issue: true
+  field_number: true
+  field_volume: true
+  links: true

@@ -1,0 +1,21 @@
+uuid: 0ad274a6-8af4-4792-b2e4-63d1d1027e27
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_story_header_include
+    - node.type.article
+id: node.article.field_story_header_include
+field_name: field_story_header_include
+entity_type: node
+bundle: article
+label: 'Include story header'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

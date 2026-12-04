@@ -1,0 +1,34 @@
+uuid: 99084046-2039-4dcc-a013-69019223e43b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.sidebar.field_sidebar_body
+    - field.field.paragraph.sidebar.field_sidebar_sub_title
+    - paragraphs.paragraphs_type.sidebar
+  module:
+    - text
+id: paragraph.sidebar.default
+targetEntityType: paragraph
+bundle: sidebar
+mode: default
+content:
+  field_sidebar_body:
+    type: text_textarea
+    weight: 2
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_sidebar_sub_title:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

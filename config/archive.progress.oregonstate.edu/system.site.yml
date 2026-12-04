@@ -1,0 +1,15 @@
+_core:
+  default_config_hash: HlN7eAN2N4JIHsYv56V4E7sqC9bS609KwvGFjyD_mgk
+langcode: en
+uuid: 8bdc10c8-f215-4ca7-9d96-bb8c78eff7e9
+name: 'Progress Archive'
+mail: noreply@mail.drupal.oregonstate.edu
+slogan: ''
+page:
+  403: ''
+  404: /node/2881
+  front: /back-issues
+admin_compact_mode: false
+weight_select_max: 100
+default_langcode: en
+mail_notification: null

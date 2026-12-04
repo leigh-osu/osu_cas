@@ -1,0 +1,39 @@
+uuid: b1bfc2f1-89e4-4885-aa45-978e6863c516
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_curriculum_category
+field_name: field_curriculum_category
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: 'Agricultural Sciences'
+      label: 'Agricultural Sciences'
+    -
+      value: Art
+      label: Art
+    -
+      value: 'Food Science'
+      label: 'Food Science'
+    -
+      value: 'General Science'
+      label: 'General Science'
+    -
+      value: 'Language Arts'
+      label: 'Language Arts'
+    -
+      value: 'Reading Comp'
+      label: 'Reading Comp'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

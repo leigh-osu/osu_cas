@@ -1,0 +1,25 @@
+uuid: 6432118d-3c9d-4b02-a76e-6b6484345c40
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:e7a3c1d2-5b64-4f0e-9a51-0c6f2b7d1a02'
+  module:
+    - block_content
+  theme:
+    - manzanita
+id: manzanita_subscribe
+theme: manzanita
+region: sidebar
+weight: 1
+provider: null
+plugin: 'block_content:e7a3c1d2-5b64-4f0e-9a51-0c6f2b7d1a02'
+settings:
+  id: 'block_content:e7a3c1d2-5b64-4f0e-9a51-0c6f2b7d1a02'
+  label: Subscribe
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

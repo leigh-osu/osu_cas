@@ -1,0 +1,15 @@
+uuid: 193adecc-f3da-4166-bdbc-ff298dab5d9f
+langcode: en
+status: true
+dependencies: {  }
+name: 900x900
+label: 900x900
+effects:
+  551f51c4-0ca8-4c1d-8cee-fca287c95831:
+    uuid: 551f51c4-0ca8-4c1d-8cee-fca287c95831
+    id: image_scale
+    weight: 1
+    data:
+      width: 900
+      height: 900
+      upscale: false

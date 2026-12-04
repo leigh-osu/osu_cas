@@ -1,0 +1,24 @@
+uuid: 42200de1-81d6-47c7-a635-5b6479645395
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_author
+    - node.type.oap_sections
+    - taxonomy.vocabulary.authors
+id: node.oap_sections.field_author
+field_name: field_author
+entity_type: node
+bundle: oap_sections
+label: Author
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      authors: authors
+field_type: entity_reference

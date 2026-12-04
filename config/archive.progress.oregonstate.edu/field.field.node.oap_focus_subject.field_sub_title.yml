@@ -1,0 +1,19 @@
+uuid: 73f0d4e7-480b-4a84-8063-bb166e81bd32
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sub_title
+    - node.type.oap_focus_subject
+id: node.oap_focus_subject.field_sub_title
+field_name: field_sub_title
+entity_type: node
+bundle: oap_focus_subject
+label: 'Sub Title'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

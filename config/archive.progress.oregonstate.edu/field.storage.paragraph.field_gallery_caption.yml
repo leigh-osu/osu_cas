@@ -1,0 +1,19 @@
+uuid: cf6c4e0c-79ae-44a3-b923-c0f6b62b9aca
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+    - text
+id: paragraph.field_gallery_caption
+field_name: field_gallery_caption
+entity_type: paragraph
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

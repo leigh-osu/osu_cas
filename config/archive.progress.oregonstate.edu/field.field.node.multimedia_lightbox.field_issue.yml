@@ -1,0 +1,24 @@
+uuid: 69dbfbb0-a6a0-46bd-b0be-3c2a95f1dfe9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_issue
+    - node.type.multimedia_lightbox
+    - taxonomy.vocabulary.issue
+id: node.multimedia_lightbox.field_issue
+field_name: field_issue
+entity_type: node
+bundle: multimedia_lightbox
+label: Issue
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      issue: issue
+field_type: entity_reference

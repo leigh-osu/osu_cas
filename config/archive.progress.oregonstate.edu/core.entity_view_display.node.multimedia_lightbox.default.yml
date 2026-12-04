@@ -1,0 +1,39 @@
+uuid: 3c151041-ec43-4535-b18a-37a942f20791
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.multimedia_lightbox.field_issue
+    - field.field.node.multimedia_lightbox.field_multimedia_deck
+    - field.field.node.multimedia_lightbox.field_youtube_video
+    - node.type.multimedia_lightbox
+  module:
+    - link
+id: node.multimedia_lightbox.default
+targetEntityType: node
+bundle: multimedia_lightbox
+mode: default
+content:
+  field_multimedia_deck:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_youtube_video:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  field_issue: true
+  links: true

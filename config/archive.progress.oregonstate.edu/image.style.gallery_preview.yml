@@ -1,0 +1,15 @@
+uuid: 3daacd32-5cb5-423d-ae58-5f529a2e62dd
+langcode: en
+status: true
+dependencies: {  }
+name: gallery_preview
+label: 'Gallery preview'
+effects:
+  cd8cbcb5-0afd-460e-9eb7-ef2e47cf6a29:
+    uuid: cd8cbcb5-0afd-460e-9eb7-ef2e47cf6a29
+    id: image_scale
+    weight: 1
+    data:
+      width: 260
+      height: null
+      upscale: false

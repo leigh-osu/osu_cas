@@ -1,0 +1,24 @@
+uuid: 5a8905bf-5816-4f84-bdfe-7fada945ac7c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.oap_focus_subject
+  module:
+    - text
+id: node.oap_focus_subject.body
+field_name: body
+entity_type: node
+bundle: oap_focus_subject
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

@@ -1,0 +1,38 @@
+uuid: 203ce162-2455-42fe-b03e-61cafcc8a429
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_teaser_image
+    - node.type.oap_focus_subject
+  module:
+    - image
+id: node.oap_focus_subject.field_teaser_image
+field_name: field_teaser_image
+entity_type: node
+bundle: oap_focus_subject
+label: 'Teaser Image'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: issue
+  file_extensions: 'png gif jpg jpeg webp'
+  max_filesize: ''
+  max_resolution: ''
+  min_resolution: ''
+  alt_field: true
+  alt_field_required: false
+  title_field: true
+  title_field_required: false
+  default_image:
+    uuid: null
+    alt: ''
+    title: ''
+    width: null
+    height: null
+field_type: image

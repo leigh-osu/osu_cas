@@ -1,0 +1,10 @@
+uuid: 7314688e-970c-47d0-9e47-8903736c99e0
+langcode: en
+status: true
+dependencies: {  }
+id: sidebar
+label: Sidebar
+icon_uuid: null
+icon_default: null
+description: null
+behavior_plugins: {  }

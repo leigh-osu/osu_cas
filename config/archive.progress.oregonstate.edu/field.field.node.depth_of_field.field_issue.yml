@@ -1,0 +1,24 @@
+uuid: 56969a43-6d0b-4be4-89b6-4da0537d3f88
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_issue
+    - node.type.depth_of_field
+    - taxonomy.vocabulary.issue
+id: node.depth_of_field.field_issue
+field_name: field_issue
+entity_type: node
+bundle: depth_of_field
+label: Issue
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      issue: issue
+field_type: entity_reference

@@ -1,0 +1,11 @@
+uuid: 37fec8e0-4515-4717-a63a-9392996f9d5b
+langcode: en
+status: true
+dependencies: {  }
+name: 'Depth of Field'
+type: depth_of_field
+description: 'The full-page photograph that closes an issue.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

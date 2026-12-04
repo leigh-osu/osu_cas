@@ -1,0 +1,9 @@
+uuid: decb5d0b-17ef-44c7-8573-40b60328d36a
+langcode: en
+status: true
+dependencies: {  }
+name: 'Menu Page'
+vid: menu_page
+description: null
+weight: 0
+new_revision: false

@@ -1,0 +1,31 @@
+uuid: 814a0967-462e-4d50-9e4d-acbfa5ee49b7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.sidebar.field_sidebar_body
+    - field.field.paragraph.sidebar.field_sidebar_sub_title
+    - paragraphs.paragraphs_type.sidebar
+  module:
+    - text
+id: paragraph.sidebar.default
+targetEntityType: paragraph
+bundle: sidebar
+mode: default
+content:
+  field_sidebar_body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_sidebar_sub_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

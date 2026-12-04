@@ -1,0 +1,58 @@
+uuid: f0a67fd9-0263-41a5-b73a-6a99ba28d0d2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.depth_of_field.field_deck
+    - field.field.node.depth_of_field.field_depth_description
+    - field.field.node.depth_of_field.field_depth_photo
+    - field.field.node.depth_of_field.field_depth_thumbnail
+    - field.field.node.depth_of_field.field_issue
+    - field.field.node.depth_of_field.field_photo_credit
+    - image.style.900x900
+    - node.type.depth_of_field
+  module:
+    - image
+    - text
+id: node.depth_of_field.default
+targetEntityType: node
+bundle: depth_of_field
+mode: default
+content:
+  field_deck:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_depth_description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_depth_photo:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: 900x900
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_photo_credit:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  field_depth_thumbnail: true
+  field_issue: true
+  links: true

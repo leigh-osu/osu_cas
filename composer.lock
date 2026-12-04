@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "73dbee1988ed283fe3140462f5da86c9",
+    "content-hash": "858cc4851c713e6e7bd377fd7c3df1bc",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -20482,6 +20482,34 @@
                 "issues": "https://github.com/leigh-osu/osu_migrations_mmi/issues"
             },
             "time": "2026-12-02T00:08:05+00:00"
+        },
+        {
+            "name": "leigh-osu/osu_progress",
+            "version": "v1.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/leigh-osu/osu_progress.git",
+                "reference": "4ab0e4f187bd1813ec78dc54035e1b84b85dca34"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/leigh-osu/osu_progress/zipball/4ab0e4f187bd1813ec78dc54035e1b84b85dca34",
+                "reference": "4ab0e4f187bd1813ec78dc54035e1b84b85dca34",
+                "shasum": ""
+            },
+            "require": {
+                "drupal/core": "^10 || ^11"
+            },
+            "type": "drupal-custom-module",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "description": "Progress Archive site behaviour and styling (Oregon's Agricultural Progress back issues), and the one-time D7 oap-archive migrations.",
+            "support": {
+                "source": "https://github.com/leigh-osu/osu_progress/tree/v1.1.0",
+                "issues": "https://github.com/leigh-osu/osu_progress/issues"
+            },
+            "time": "2026-12-03T23:51:22+00:00"
         },
         {
             "name": "leongersen/nouislider",

@@ -1,0 +1,21 @@
+uuid: 83d9bf32-8652-42f7-a62b-312543a33dbd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_current_issue
+    - node.type.oap_magazine
+  module:
+    - options
+id: node.oap_magazine.field_current_issue
+field_name: field_current_issue
+entity_type: node
+bundle: oap_magazine
+label: 'Current Issue'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

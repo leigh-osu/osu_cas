@@ -1,0 +1,22 @@
+uuid: 5aa3fea5-bae9-48d3-ae3d-5b54c1b300fa
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_sidebar_body
+    - paragraphs.paragraphs_type.sidebar
+  module:
+    - text
+id: paragraph.sidebar.field_sidebar_body
+field_name: field_sidebar_body
+entity_type: paragraph
+bundle: sidebar
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

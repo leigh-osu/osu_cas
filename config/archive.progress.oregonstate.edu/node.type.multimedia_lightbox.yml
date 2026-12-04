@@ -1,0 +1,11 @@
+uuid: 7d044769-70d3-47eb-8920-b6699d9d233b
+langcode: en
+status: true
+dependencies: {  }
+name: 'Multimedia Lightbox'
+type: multimedia_lightbox
+description: 'A video shown in a lightbox on an issue.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

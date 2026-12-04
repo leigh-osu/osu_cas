@@ -1,0 +1,24 @@
+uuid: 308d0e01-f942-41e4-a744-1c1e4b6335c9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_author
+    - node.type.food_issue_menu_item
+    - taxonomy.vocabulary.authors
+id: node.food_issue_menu_item.field_author
+field_name: field_author
+entity_type: node
+bundle: food_issue_menu_item
+label: Author
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      authors: authors
+field_type: entity_reference

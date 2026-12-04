@@ -1,0 +1,91 @@
+uuid: 97d59e35-e8e1-4bdb-83bb-7f9d4591f52e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.oap_sections.body
+    - field.field.node.oap_sections.field_article_image
+    - field.field.node.oap_sections.field_author
+    - field.field.node.oap_sections.field_deck
+    - field.field.node.oap_sections.field_issue
+    - field.field.node.oap_sections.field_magazine_ref
+    - field.field.node.oap_sections.field_section_header
+    - field.field.node.oap_sections.field_story_header
+    - field.field.node.oap_sections.field_sub_title
+    - field.field.node.oap_sections.field_teaser_image
+    - field.field.node.oap_sections.field_topics
+    - node.type.oap_sections
+  module:
+    - image
+    - text
+id: node.oap_sections.default
+targetEntityType: node
+bundle: oap_sections
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_author:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_deck:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_story_header:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_sub_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_topics:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  progress_curriculum:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  progress_videos:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 6
+    region: content
+hidden:
+  field_article_image: true
+  field_issue: true
+  field_magazine_ref: true
+  field_section_header: true
+  field_teaser_image: true
+  links: true
