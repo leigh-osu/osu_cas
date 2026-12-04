@@ -50,6 +50,8 @@ case "${1:-import}" in
     drush php:script scripts-dev/progress_build_display.php 2>&1 | grep -v -i deprecat | grep -v "^$"
     drush php:script scripts-dev/progress_post_migrate.php 2>&1 | grep -v -i deprecat
     drush php:script scripts-dev/progress_build_search.php 2>&1 | grep -v -i deprecat | grep -v "^$"
+    drush php:script scripts-dev/progress_enable_cas.php 2>&1 | grep -v -i deprecat | grep -v "^$"
+    drush php:script scripts-dev/progress_roles.php 2>&1 | grep -v -i deprecat | grep -v "^$"
     drush cache:rebuild 2>&1 | grep -v -i deprecat
     ;;
   import)
