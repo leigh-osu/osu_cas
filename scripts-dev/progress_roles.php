@@ -23,8 +23,10 @@ if (!Role::load('administrator')) {
   print "role administrator created\n";
 }
 
-// D7 administrators, less ext_dpla and cws_dpla (not migrated).
-$d7_administrators = ['mayjorb', 'zimmermk', 'hilltant', 'simmonse', 'alexajen', 'leighr'];
+// D7 administrators, less ext_dpla and cws_dpla (not migrated), plus
+// griffisa (architect on D7; made an administrator at Roger's request,
+// 2026-12-03).
+$d7_administrators = ['mayjorb', 'zimmermk', 'hilltant', 'simmonse', 'alexajen', 'leighr', 'griffisa'];
 foreach ($d7_administrators as $name) {
   $accounts = \Drupal::entityTypeManager()->getStorage('user')->loadByProperties(['name' => $name]);
   $account = reset($accounts);
