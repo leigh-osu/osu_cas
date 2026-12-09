@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "5030e30ed41c6f89118f3343b1c7e1c0",
+    "content-hash": "ccd381dd56b98ac671d402f3f34c0d7f",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -20622,6 +20622,62 @@
                 "issues": "https://github.com/leigh-osu/osu_progress/issues"
             },
             "time": "2026-12-03T23:51:22+00:00"
+        },
+        {
+            "name": "leigh-osu/osu_varietytrials",
+            "version": "v1.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/leigh-osu/osu_varietytrials.git",
+                "reference": "2bf8ce608b626462e0ed13173e14425ee79fd5f7"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/leigh-osu/osu_varietytrials/zipball/2bf8ce608b626462e0ed13173e14425ee79fd5f7",
+                "reference": "2bf8ce608b626462e0ed13173e14425ee79fd5f7",
+                "shasum": ""
+            },
+            "require": {
+                "drupal/core": "^10 || ^11"
+            },
+            "type": "drupal-custom-module",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "description": "Organic Variety Trial Reports (varietytrials.eorganic.info) site behaviour, and the one-time D7 eorg-variety7 migrations.",
+            "support": {
+                "source": "https://github.com/leigh-osu/osu_varietytrials/tree/v1.0.0",
+                "issues": "https://github.com/leigh-osu/osu_varietytrials/issues"
+            },
+            "time": "2026-12-09T01:08:53+00:00"
+        },
+        {
+            "name": "leigh-osu/varietytrials",
+            "version": "v1.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/leigh-osu/varietytrials.git",
+                "reference": "7e7d21a8ac97b548d2459088ebea194cb4204863"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/leigh-osu/varietytrials/zipball/7e7d21a8ac97b548d2459088ebea194cb4204863",
+                "reference": "7e7d21a8ac97b548d2459088ebea194cb4204863",
+                "shasum": ""
+            },
+            "require": {
+                "drupal/core": "^10 || ^11"
+            },
+            "type": "drupal-custom-theme",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "description": "Theme for Organic Variety Trial Reports (varietytrials.eorganic.info), carried over from the D7 Omega subtheme 'variety'.",
+            "support": {
+                "source": "https://github.com/leigh-osu/varietytrials/tree/v1.0.0",
+                "issues": "https://github.com/leigh-osu/varietytrials/issues"
+            },
+            "time": "2026-12-09T01:09:01+00:00"
         },
         {
             "name": "leongersen/nouislider",

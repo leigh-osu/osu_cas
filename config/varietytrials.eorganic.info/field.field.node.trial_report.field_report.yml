@@ -1,0 +1,27 @@
+uuid: 69e412c8-5c23-4b0c-820d-cdc809d71abb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_report
+    - node.type.trial_report
+  module:
+    - file
+id: node.trial_report.field_report
+field_name: field_report
+entity_type: node
+bundle: trial_report
+label: Report
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: ''
+  file_extensions: pdf
+  max_filesize: '100 MB'
+  description_field: true
+field_type: file

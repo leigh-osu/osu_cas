@@ -1,0 +1,21 @@
+uuid: 6eac64ac-252d-46f7-b8bc-ac908ef6345e
+langcode: en
+status: true
+dependencies:
+  module:
+    - search
+  theme:
+    - varietytrials
+id: varietytrials_search
+theme: varietytrials
+region: user_second
+weight: 0
+provider: null
+plugin: search_form_block
+settings:
+  id: search_form_block
+  label: Search
+  label_display: '0'
+  provider: search
+  page_id: node_search
+visibility: {  }

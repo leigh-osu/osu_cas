@@ -1,0 +1,20 @@
+uuid: 9198dc5c-a783-4c8b-8467-ab59d15a2996
+langcode: en
+status: true
+dependencies:
+  module:
+    - osu_varietytrials
+  theme:
+    - varietytrials
+id: varietytrials_footer
+theme: varietytrials
+region: footer_first
+weight: 0
+provider: null
+plugin: osu_varietytrials_footer
+settings:
+  id: osu_varietytrials_footer
+  label: Footer
+  label_display: '0'
+  provider: osu_varietytrials
+visibility: {  }

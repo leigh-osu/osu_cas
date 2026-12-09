@@ -1,0 +1,20 @@
+uuid: 66ff1007-e02f-4e94-9254-49cc6defb637
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - varietytrials
+id: varietytrials_messages
+theme: varietytrials
+region: content
+weight: -10
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {  }

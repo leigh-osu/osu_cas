@@ -1,0 +1,9 @@
+uuid: 42749e1f-0e05-4fd1-9789-744817709244
+langcode: en
+status: true
+dependencies: {  }
+name: 'Variety Trial Tags'
+vid: variety_trial_tags
+description: null
+weight: 0
+new_revision: false

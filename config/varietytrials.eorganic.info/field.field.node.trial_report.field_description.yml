@@ -1,0 +1,22 @@
+uuid: e0310ed4-d33b-4bc1-b137-e279d40dc0b9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_description
+    - node.type.trial_report
+  module:
+    - text
+id: node.trial_report.field_description
+field_name: field_description
+entity_type: node
+bundle: trial_report
+label: Description
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

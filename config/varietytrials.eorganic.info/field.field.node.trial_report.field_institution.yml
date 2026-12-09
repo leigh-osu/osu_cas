@@ -1,0 +1,25 @@
+uuid: 56514f8a-b7e7-4a8d-9025-16c38731ba64
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_institution
+    - node.type.trial_report
+    - taxonomy.vocabulary.institution
+id: node.trial_report.field_institution
+field_name: field_institution
+entity_type: node
+bundle: trial_report
+label: Institution
+description: 'Start typing to see if the institution already exists in the system, if not you can add it here.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      institution: institution
+    auto_create: true
+field_type: entity_reference

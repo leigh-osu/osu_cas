@@ -1,0 +1,20 @@
+uuid: bf815f25-bb84-4c7e-9c00-cef00503d1f5
+langcode: en
+status: true
+dependencies:
+  theme:
+    - varietytrials
+id: varietytrials_local_tasks
+theme: varietytrials
+region: content
+weight: -6
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {  }
