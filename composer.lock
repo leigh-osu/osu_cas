@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "9f1ee60744e1b0254fe75e17c3955dd6",
+    "content-hash": "539007235c6ec233906fa1fe0906146d",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -241,37 +241,49 @@
             "name": "ckeditor/fakeobjects",
             "version": "4.16.0",
             "dist": {
-                "type": "zip",
-                "url": "https://download.ckeditor.com/fakeobjects/releases/fakeobjects_4.16.0.zip"
+                "type": "path",
+                "url": "vendored/ckeditor/fakeobjects"
             },
-            "type": "drupal-library"
+            "type": "drupal-library",
+            "transport-options": {
+                "symlink": false
+            }
         },
         {
             "name": "ckeditor/indentblock",
             "version": "4.18.0",
             "dist": {
-                "type": "zip",
-                "url": "https://download.ckeditor.com/indentblock/releases/indentblock_4.18.0.zip"
+                "type": "path",
+                "url": "vendored/ckeditor/indentblock"
             },
-            "type": "drupal-library"
+            "type": "drupal-library",
+            "transport-options": {
+                "symlink": false
+            }
         },
         {
             "name": "ckeditor/link",
             "version": "4.16.0",
             "dist": {
-                "type": "zip",
-                "url": "https://download.ckeditor.com/link/releases/link_4.16.0.zip"
+                "type": "path",
+                "url": "vendored/ckeditor/link"
             },
-            "type": "drupal-library"
+            "type": "drupal-library",
+            "transport-options": {
+                "symlink": false
+            }
         },
         {
             "name": "ckeditor/liststyle",
             "version": "4.17.1",
             "dist": {
-                "type": "zip",
-                "url": "https://download.ckeditor.com/liststyle/releases/liststyle_4.17.1.zip"
+                "type": "path",
+                "url": "vendored/ckeditor/liststyle"
             },
-            "type": "ckeditor-plugin"
+            "type": "ckeditor-plugin",
+            "transport-options": {
+                "symlink": false
+            }
         },
         {
             "name": "codemirror/codemirror",
