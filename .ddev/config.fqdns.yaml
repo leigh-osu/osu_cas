@@ -75,6 +75,10 @@ additional_fqdns:
   - ddev.sungrant.oregonstate.edu
   - ddev.support.roots.oregonstate.edu
   - ddev.tradeoffs.oregonstate.edu
+  # Not a Domain record -- Organic Variety Trial Reports (eOrganic) is its
+  # own core multisite under docroot/sites/varietytrials.eorganic.info, with
+  # its own database.
+  - ddev.varietytrials.eorganic.info
   # Not a Domain record -- Bean IPM (Legume ipmPIPE Diagnostic Series) is its
   # own core multisite under docroot/sites/beanipm.pbgworks.org, with its own
   # database.
