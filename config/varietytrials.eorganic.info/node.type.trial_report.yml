@@ -1,0 +1,11 @@
+uuid: aa443a42-51fb-4bda-87ab-1071d71a0f21
+langcode: en
+status: true
+dependencies: {  }
+name: 'Variety Trial Report'
+type: trial_report
+description: 'A report on an organic crop variety trial: where and when it ran, the crops, and the report PDF.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

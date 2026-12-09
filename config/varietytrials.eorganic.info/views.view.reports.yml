@@ -1,0 +1,338 @@
+uuid: 53d8629c-406a-4a88-9842-7f9aae863c4f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_location
+    - field.storage.node.field_report
+    - node.type.trial_report
+    - system.menu.main
+    - taxonomy.vocabulary.variety_trial_tags
+  module:
+    - better_exposed_filters
+    - file
+    - node
+    - options
+    - taxonomy
+    - user
+id: reports
+label: Reports
+module: views
+description: 'Every trial report, filterable by crop and location. The front page.'
+tag: ''
+base_table: node_field_data
+base_field: nid
+display:
+  default:
+    id: default
+    display_title: Default
+    display_plugin: default
+    position: 0
+    display_options:
+      title: Reports
+      fields:
+        title:
+          id: title
+          table: node_field_data
+          field: title
+          entity_type: node
+          entity_field: title
+          plugin_id: field
+          label: ''
+          element_label_colon: false
+          type: string
+          settings:
+            link_to_entity: true
+        view_node:
+          id: view_node
+          table: node
+          field: view_node
+          entity_type: node
+          plugin_id: entity_link
+          label: ''
+          element_label_colon: false
+          text: 'See more'
+          output_url_as_text: false
+          absolute: false
+        field_location:
+          id: field_location
+          table: node__field_location
+          field: field_location
+          plugin_id: field
+          label: Location(s)
+          element_label_type: div
+          element_label_class: location-label
+          element_label_colon: true
+          element_wrapper_type: div
+          element_wrapper_class: location-entry
+          type: list_default
+          group_rows: true
+          multi_type: separator
+          separator: ', '
+        field_report:
+          id: field_report
+          table: node__field_report
+          field: field_report
+          plugin_id: field
+          label: ''
+          element_label_colon: false
+          type: file_default
+          settings:
+            use_description_as_link_text: true
+          group_rows: true
+          multi_type: separator
+          separator: ', '
+      pager:
+        type: none
+        options:
+          offset: 0
+      exposed_form:
+        type: bef
+        options:
+          submit_button: Filter
+          reset_button: true
+          reset_button_label: Clear
+          exposed_sorts_label: 'Sort by'
+          expose_sort_order: true
+          sort_asc_label: Asc
+          sort_desc_label: Desc
+          bef:
+            general:
+              autosubmit: true
+              autosubmit_exclude_textfield: false
+              autosubmit_textfield_delay: 500
+              autosubmit_hide: true
+              input_required: false
+              allow_secondary: false
+              secondary_label: 'Advanced options'
+              secondary_open: false
+              reset_button_always_show: true
+            filter:
+              field_tags_target_id:
+                plugin_id: default
+                advanced:
+                  sort_options: false
+                  rewrite:
+                    filter_rewrite_values: ''
+                  collapsible: false
+                  is_secondary: false
+                  no_reset: false
+              field_location_value:
+                plugin_id: default
+                advanced:
+                  sort_options: false
+                  rewrite:
+                    filter_rewrite_values: ''
+                  collapsible: false
+                  is_secondary: false
+                  no_reset: false
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: tag
+        options: {  }
+      empty:
+        area_text_custom:
+          id: area_text_custom
+          table: views
+          field: area_text_custom
+          plugin_id: text_custom
+          empty: true
+          content: 'No results'
+      sorts:
+        title:
+          id: title
+          table: node_field_data
+          field: title
+          entity_type: node
+          entity_field: title
+          plugin_id: standard
+          order: ASC
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          entity_type: node
+          entity_field: type
+          plugin_id: bundle
+          value:
+            trial_report: trial_report
+          group: 1
+        field_tags_target_id:
+          id: field_tags_target_id
+          table: node__field_tags
+          field: field_tags_target_id
+          plugin_id: taxonomy_index_tid
+          operator: or
+          value: {  }
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_tags_target_id_op
+            label: Crops
+            description: ''
+            use_operator: false
+            operator: field_tags_target_id_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: field_tags_tid
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          reduce_duplicates: true
+          vid: variety_trial_tags
+          type: select
+          hierarchy: false
+          limit: true
+          error_message: true
+        field_location_value:
+          id: field_location_value
+          table: node__field_location
+          field: field_location_value
+          plugin_id: list_field
+          operator: or
+          value: {  }
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_location_value_op
+            label: Location
+            description: ''
+            use_operator: false
+            operator: field_location_value_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: field_location_value
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          reduce_duplicates: true
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      style:
+        type: default
+        options:
+          row_class: ''
+          default_row_class: true
+      row:
+        type: fields
+        options:
+          default_field_elements: true
+          inline:
+            title: title
+            view_node: view_node
+          separator: ' &mdash; '
+          hide_empty: false
+      query:
+        type: views_query
+        options: {  }
+      css_class: 'view-reports report-page'
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:field.storage.node.field_location'
+        - 'config:field.storage.node.field_report'
+  feed:
+    id: feed
+    display_title: Feed
+    display_plugin: feed
+    position: 2
+    display_options:
+      pager:
+        type: some
+        options:
+          offset: 0
+          items_per_page: 10
+      sorts:
+        created:
+          id: created
+          table: node_field_data
+          field: created
+          entity_type: node
+          entity_field: created
+          plugin_id: date
+          order: DESC
+      style:
+        type: rss
+        options:
+          grouping: {  }
+          uses_fields: false
+          description: ''
+      row:
+        type: node_rss
+        options:
+          relationship: none
+          view_mode: default
+      defaults:
+        sorts: false
+      display_extenders: {  }
+      path: reports.xml
+      displays:
+        default: default
+        page: page
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:field.storage.node.field_location'
+        - 'config:field.storage.node.field_report'
+  page:
+    id: page
+    display_title: Page
+    display_plugin: page
+    position: 1
+    display_options:
+      display_extenders: {  }
+      path: reports
+      menu:
+        type: normal
+        title: Reports
+        description: ''
+        weight: 0
+        expanded: false
+        menu_name: main
+        parent: ''
+        context: '0'
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:field.storage.node.field_location'
+        - 'config:field.storage.node.field_report'

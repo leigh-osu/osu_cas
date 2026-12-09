@@ -1,0 +1,20 @@
+uuid: 6a7685a5-7a86-4faa-a8e4-45f7bf24fb87
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - varietytrials
+id: varietytrials_content
+theme: varietytrials
+region: content
+weight: 0
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

@@ -1,0 +1,23 @@
+uuid: 37b3bf7a-e9bb-4323-ae00-9480448fccc1
+langcode: en
+status: true
+dependencies:
+  module:
+    - file
+    - node
+id: node.field_report
+field_name: field_report
+entity_type: node
+type: file
+settings:
+  target_type: file
+  display_field: true
+  display_default: true
+  uri_scheme: public
+module: file
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

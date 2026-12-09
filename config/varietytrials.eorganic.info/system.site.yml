@@ -1,0 +1,15 @@
+_core:
+  default_config_hash: HlN7eAN2N4JIHsYv56V4E7sqC9bS609KwvGFjyD_mgk
+langcode: en
+uuid: 94fc7e8f-9132-453b-b46d-b84198a1d280
+name: 'Organic Variety Trial Reports'
+mail: noreply@mail.drupal.oregonstate.edu
+slogan: 'Collected reports from around the U.S. on organic crop performance'
+page:
+  403: ''
+  404: ''
+  front: /reports
+admin_compact_mode: false
+weight_select_max: 100
+default_langcode: en
+mail_notification: null

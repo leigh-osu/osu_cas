@@ -1,0 +1,21 @@
+uuid: 0146f0ea-ed55-4b88-8383-9763f0834371
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_location
+    - node.type.trial_report
+  module:
+    - options
+id: node.trial_report.field_location
+field_name: field_location
+entity_type: node
+bundle: trial_report
+label: Location
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,18 @@
+uuid: 77938c4a-29b9-4f7b-93a8-91b851cd4c83
+langcode: en
+status: true
+dependencies:
+  theme:
+    - varietytrials
+id: varietytrials_local_actions
+theme: varietytrials
+region: content
+weight: -4
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }
