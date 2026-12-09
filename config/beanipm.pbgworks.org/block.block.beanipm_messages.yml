@@ -1,0 +1,20 @@
+uuid: fb6be74f-a4b1-46aa-901d-fcb945196d0b
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - beanipm
+id: beanipm_messages
+theme: beanipm
+region: content
+weight: -10
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {  }

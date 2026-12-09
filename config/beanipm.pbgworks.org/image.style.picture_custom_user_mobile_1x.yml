@@ -1,0 +1,15 @@
+uuid: 6443024c-9bb7-45e1-825b-46f308afc3e4
+langcode: en
+status: true
+dependencies: {  }
+name: picture_custom_user_mobile_1x
+label: 'Picture (600 wide)'
+effects:
+  07444684-06a1-4605-9304-88af13084948:
+    uuid: 07444684-06a1-4605-9304-88af13084948
+    id: image_scale
+    weight: 0
+    data:
+      width: 600
+      height: null
+      upscale: false

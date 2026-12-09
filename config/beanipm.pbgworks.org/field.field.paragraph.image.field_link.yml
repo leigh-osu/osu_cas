@@ -1,0 +1,23 @@
+uuid: 61af6a1e-dd81-4ccd-bb87-69b1dd5d9aaf
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_link
+    - paragraphs.paragraphs_type.image
+  module:
+    - link
+id: paragraph.image.field_link
+field_name: field_link
+entity_type: paragraph
+bundle: image
+label: Link
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 17
+field_type: link

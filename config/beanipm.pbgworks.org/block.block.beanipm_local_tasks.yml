@@ -1,0 +1,20 @@
+uuid: 6b15e77d-305e-4db1-8e93-d881911c0099
+langcode: en
+status: true
+dependencies:
+  theme:
+    - beanipm
+id: beanipm_local_tasks
+theme: beanipm
+region: content
+weight: -6
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {  }

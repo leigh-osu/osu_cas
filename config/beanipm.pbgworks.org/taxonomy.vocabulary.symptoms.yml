@@ -1,0 +1,9 @@
+uuid: f4e3a4c5-648e-4628-82b4-9cd1f49e22d1
+langcode: en
+status: true
+dependencies: {  }
+name: Symptoms
+vid: symptoms
+description: null
+weight: 0
+new_revision: false

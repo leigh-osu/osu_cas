@@ -1,0 +1,294 @@
+uuid: f020d6d6-dde6-485f-88e1-f2270bee4de8
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.main
+    - taxonomy.vocabulary.management
+    - taxonomy.vocabulary.symptoms
+  module:
+    - node
+    - taxonomy
+    - user
+id: symptoms_vocab
+label: 'symptoms vocab'
+module: views
+description: 'Pages grouped by symptom (Symptoms) and by management topic (Management).'
+tag: ''
+base_table: taxonomy_term_field_data
+base_field: tid
+display:
+  default:
+    id: default
+    display_title: Default
+    display_plugin: default
+    position: 0
+    display_options:
+      title: 'Symptoms of Disease and Damage'
+      fields:
+        name:
+          id: name
+          table: taxonomy_term_field_data
+          field: name
+          relationship: none
+          entity_type: taxonomy_term
+          entity_field: name
+          plugin_id: term_name
+          label: ''
+          exclude: true
+          element_label_colon: false
+          type: string
+          settings:
+            link_to_entity: false
+          convert_spaces: false
+        title:
+          id: title
+          table: node_field_data
+          field: title
+          relationship: reverse__node__field_symptoms
+          entity_type: node
+          entity_field: title
+          plugin_id: field
+          label: ''
+          element_label_colon: false
+          type: string
+          settings:
+            link_to_entity: true
+      pager:
+        type: none
+        options:
+          offset: 0
+      exposed_form:
+        type: basic
+        options: {  }
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: tag
+        options: {  }
+      sorts:
+        name:
+          id: name
+          table: taxonomy_term_field_data
+          field: name
+          relationship: none
+          entity_type: taxonomy_term
+          entity_field: name
+          plugin_id: standard
+          order: ASC
+        nid:
+          id: nid
+          table: node_field_data
+          field: nid
+          relationship: reverse__node__field_symptoms
+          entity_type: node
+          entity_field: nid
+          plugin_id: standard
+          order: ASC
+      filters:
+        vid:
+          id: vid
+          table: taxonomy_term_field_data
+          field: vid
+          entity_type: taxonomy_term
+          entity_field: vid
+          plugin_id: bundle
+          operator: in
+          value:
+            symptoms: symptoms
+          group: 1
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          relationship: reverse__node__field_symptoms
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      style:
+        type: default
+        options:
+          grouping:
+            -
+              field: name
+              rendered: true
+              rendered_strip: true
+          row_class: ''
+          default_row_class: true
+      row:
+        type: fields
+        options:
+          default_field_elements: true
+          inline: {  }
+          separator: ''
+          hide_empty: false
+      query:
+        type: views_query
+        options: {  }
+      relationships:
+        reverse__node__field_symptoms:
+          id: reverse__node__field_symptoms
+          table: taxonomy_term_field_data
+          field: reverse__node__field_symptoms
+          relationship: none
+          admin_label: field_symptoms
+          entity_type: taxonomy_term
+          plugin_id: entity_reverse
+          required: true
+      css_class: view-symptoms-vocab
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - user.permissions
+      tags: {  }
+  page:
+    id: page
+    display_title: Page
+    display_plugin: page
+    position: 1
+    display_options:
+      display_extenders: {  }
+      path: symptoms
+      menu:
+        type: normal
+        title: Symptoms
+        description: ''
+        weight: -48
+        expanded: false
+        menu_name: main
+        parent: ''
+        context: '0'
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - user.permissions
+      tags: {  }
+  page_1:
+    id: page_1
+    display_title: Page
+    display_plugin: page
+    position: 2
+    display_options:
+      title: 'Management of Legume'
+      fields:
+        name:
+          id: name
+          table: taxonomy_term_field_data
+          field: name
+          relationship: none
+          entity_type: taxonomy_term
+          entity_field: name
+          plugin_id: term_name
+          label: ''
+          exclude: true
+          element_label_colon: false
+          type: string
+          settings:
+            link_to_entity: false
+          convert_spaces: false
+        title:
+          id: title
+          table: node_field_data
+          field: title
+          relationship: reverse__node__field_management
+          entity_type: node
+          entity_field: title
+          plugin_id: field
+          label: ''
+          element_label_colon: false
+          type: string
+          settings:
+            link_to_entity: true
+      sorts:
+        name:
+          id: name
+          table: taxonomy_term_field_data
+          field: name
+          relationship: none
+          entity_type: taxonomy_term
+          entity_field: name
+          plugin_id: standard
+          order: ASC
+        nid:
+          id: nid
+          table: node_field_data
+          field: nid
+          relationship: reverse__node__field_management
+          entity_type: node
+          entity_field: nid
+          plugin_id: standard
+          order: ASC
+      filters:
+        vid:
+          id: vid
+          table: taxonomy_term_field_data
+          field: vid
+          entity_type: taxonomy_term
+          entity_field: vid
+          plugin_id: bundle
+          operator: in
+          value:
+            management: management
+          group: 1
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          relationship: reverse__node__field_management
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      defaults:
+        title: false
+        relationships: false
+        fields: false
+        sorts: false
+        filters: false
+        filter_groups: false
+      relationships:
+        reverse__node__field_management:
+          id: reverse__node__field_management
+          table: taxonomy_term_field_data
+          field: reverse__node__field_management
+          relationship: none
+          admin_label: field_management
+          entity_type: taxonomy_term
+          plugin_id: entity_reverse
+          required: true
+      display_extenders: {  }
+      path: management
+      menu:
+        type: normal
+        title: Management
+        description: ''
+        weight: -47
+        expanded: false
+        menu_name: main
+        parent: ''
+        context: '0'
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - user.permissions
+      tags: {  }

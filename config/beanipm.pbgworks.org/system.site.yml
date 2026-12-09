@@ -1,0 +1,15 @@
+_core:
+  default_config_hash: HlN7eAN2N4JIHsYv56V4E7sqC9bS609KwvGFjyD_mgk
+langcode: en
+uuid: affba095-48a7-47e0-934d-3fa5b32d818e
+name: 'Bean IPM'
+mail: noreply@mail.drupal.oregonstate.edu
+slogan: 'Legume ipmPIPE Diagnostic Series'
+page:
+  403: ''
+  404: ''
+  front: /home-page
+admin_compact_mode: false
+weight_select_max: 100
+default_langcode: en
+mail_notification: null

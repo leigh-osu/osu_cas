@@ -1,0 +1,11 @@
+uuid: aaeddd8f-3b58-4a0e-85b4-f9536d41224d
+langcode: en
+status: true
+dependencies: {  }
+name: Page
+type: page
+description: 'A general page on the site that is static.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

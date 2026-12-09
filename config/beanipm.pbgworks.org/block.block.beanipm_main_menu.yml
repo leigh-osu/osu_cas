@@ -1,0 +1,25 @@
+uuid: 19fe9611-14a5-4d4f-a171-a2dcd21dd44b
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.main
+  module:
+    - system
+  theme:
+    - beanipm
+id: beanipm_main_menu
+theme: beanipm
+region: menu
+weight: 0
+provider: null
+plugin: 'system_menu_block:main'
+settings:
+  id: 'system_menu_block:main'
+  label: 'Main menu'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 1
+  expand_all_items: false
+visibility: {  }

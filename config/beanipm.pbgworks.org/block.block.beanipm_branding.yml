@@ -1,0 +1,23 @@
+uuid: 145598fc-c91a-4971-8cfc-c0c31c9b4869
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - beanipm
+id: beanipm_branding
+theme: beanipm
+region: branding
+weight: 0
+provider: null
+plugin: system_branding_block
+settings:
+  id: system_branding_block
+  label: 'Site branding'
+  label_display: '0'
+  provider: system
+  use_site_logo: false
+  use_site_name: true
+  use_site_slogan: true
+visibility: {  }
