@@ -33,6 +33,7 @@ $config->getEditable('system.site')
   ->save();
 $config->getEditable('system.date')->set('timezone.default', 'America/Los_Angeles')->save();
 // D7 user_register = 0: administrators only.
+$config->getEditable('system.performance')->set('cache.page.max_age', 86400)->save();
 $config->getEditable('user.settings')->set('register', 'admin_only')->save();
 
 \Drupal::service('theme_installer')->install(['beanipm', 'claro']);
