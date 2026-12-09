@@ -59,7 +59,6 @@ third_party_settings:
         attributes: ''
         effect: none
         speed: fast
-        description: ''
     group_st_m_c_wrapper:
       children:
         - field_simple_tab_column_middle
@@ -79,7 +78,6 @@ third_party_settings:
         attributes: ''
         effect: none
         speed: fast
-        description: ''
     group_st_r_c_wrapper:
       children:
         - field_simple_tab_column_right
@@ -99,7 +97,6 @@ third_party_settings:
         attributes: ''
         effect: none
         speed: fast
-        description: ''
 _core:
   default_config_hash: mHre3vIFnN5nfjs8AMTVPO28E03DgSu8xrnJc2U0ZZo
 id: node.osu_simple_tabs.default

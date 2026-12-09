@@ -1039,9 +1039,6 @@
             "drupal/core": "-p2"
         },
         "patches": {
-            "drupal/acquia_purge": {
-                "3527018 Hostname error for purge paths": "patches/3527018-acquia_purge-hostname-ip-conflict.patch"
-            },
             "drupal/bootstrap_layout_builder": {
                 "3203096 Column Alignment": "patches/3203096-column-alignment_local_1.patch"
             },
