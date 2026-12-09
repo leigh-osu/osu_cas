@@ -75,3 +75,7 @@ additional_fqdns:
   - ddev.sungrant.oregonstate.edu
   - ddev.support.roots.oregonstate.edu
   - ddev.tradeoffs.oregonstate.edu
+  # Not a Domain record -- Bean IPM (Legume ipmPIPE Diagnostic Series) is its
+  # own core multisite under docroot/sites/beanipm.pbgworks.org, with its own
+  # database.
+  - ddev.beanipm.pbgworks.org
