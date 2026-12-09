@@ -30,6 +30,10 @@ additional_fqdns:
   - ddev.beecampus.oregonstate.edu
   - ddev.bpp.oregonstate.edu
   - ddev.campusarb.oregonstate.edu
+  # Not a Domain record -- Specialty Carrots (eOrganic, the CIOA carrot
+  # gallery) is its own core multisite under
+  # docroot/sites/carrots.eorganic.info, with its own database.
+  - ddev.carrots.eorganic.info
   - ddev.crafs.oregonstate.edu
   - ddev.cropandsoil.oregonstate.edu
   - ddev.emt.oregonstate.edu
