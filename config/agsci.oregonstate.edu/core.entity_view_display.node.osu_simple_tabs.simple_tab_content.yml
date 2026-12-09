@@ -61,7 +61,6 @@ third_party_settings:
         attributes: ''
         effect: none
         speed: fast
-        description: ''
     group_st_m_c_wrapper:
       children:
         - field_simple_tab_column_middle
@@ -81,7 +80,6 @@ third_party_settings:
         attributes: ''
         effect: none
         speed: fast
-        description: ''
     group_st_r_c_wrapper:
       children:
         - field_simple_tab_column_right
@@ -101,7 +99,6 @@ third_party_settings:
         attributes: ''
         effect: none
         speed: fast
-        description: ''
   layout_builder:
     enabled: false
     allow_custom: false

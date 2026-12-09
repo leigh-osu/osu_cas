@@ -89,8 +89,6 @@ third_party_settings:
         id: ''
         description: ''
         required_fields: true
-        open: false
-        weight: 0
 id: node.publications.default
 targetEntityType: node
 bundle: publications
