@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "858cc4851c713e6e7bd377fd7c3df1bc",
+    "content-hash": "b190b858a7382a3a1ef912148fd53684",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -20221,6 +20221,34 @@
             "published-time": "2026-11-28T14:27:18+00:00"
         },
         {
+            "name": "leigh-osu/carrots",
+            "version": "v1.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/leigh-osu/carrots.git",
+                "reference": "41a1ca927f6857b37e56365ff897269db6701a25"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/leigh-osu/carrots/zipball/41a1ca927f6857b37e56365ff897269db6701a25",
+                "reference": "41a1ca927f6857b37e56365ff897269db6701a25",
+                "shasum": ""
+            },
+            "require": {
+                "drupal/core": "^10 || ^11"
+            },
+            "type": "drupal-custom-theme",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "description": "Theme for Specialty Carrots (carrots.eorganic.info), carried over from the D7 Omega subtheme 'carrot_skin'.",
+            "support": {
+                "source": "https://github.com/leigh-osu/carrots/tree/v1.0.0",
+                "issues": "https://github.com/leigh-osu/carrots/issues"
+            },
+            "time": "2026-12-09T00:55:34+00:00"
+        },
+        {
             "name": "leigh-osu/cas_larch",
             "version": "v2.0.0",
             "source": {
@@ -20281,6 +20309,34 @@
                 "issues": "https://github.com/leigh-osu/manzanita/issues"
             },
             "time": "2026-12-04T23:22:30+00:00"
+        },
+        {
+            "name": "leigh-osu/osu_carrots",
+            "version": "v1.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/leigh-osu/osu_carrots.git",
+                "reference": "77b5ce1e4788b2dbe8c087cef13d1239b8c9e093"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/leigh-osu/osu_carrots/zipball/77b5ce1e4788b2dbe8c087cef13d1239b8c9e093",
+                "reference": "77b5ce1e4788b2dbe8c087cef13d1239b8c9e093",
+                "shasum": ""
+            },
+            "require": {
+                "drupal/core": "^10 || ^11"
+            },
+            "type": "drupal-custom-module",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "description": "Specialty Carrots (carrots.eorganic.info) site behaviour, and the one-time D7 eorg-carrots7 migrations.",
+            "support": {
+                "source": "https://github.com/leigh-osu/osu_carrots/tree/v1.0.0",
+                "issues": "https://github.com/leigh-osu/osu_carrots/issues"
+            },
+            "time": "2026-12-09T00:55:27+00:00"
         },
         {
             "name": "leigh-osu/osu_cas_multisite",
