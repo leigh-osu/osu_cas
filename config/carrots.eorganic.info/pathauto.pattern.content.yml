@@ -1,0 +1,14 @@
+uuid: a8dfd36b-b5a8-4360-863f-9682982bc151
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: content
+label: Content
+type: 'canonical_entities:node'
+pattern: '/content/[node:title]'
+selection_criteria: {  }
+selection_logic: and
+weight: 0
+relationships: {  }

@@ -1,0 +1,15 @@
+uuid: 30dfcb3f-7b2f-4fc0-9a0f-b449f52f12be
+langcode: en
+status: true
+dependencies: {  }
+name: tile_250w
+label: 'Tile (250 x 360)'
+effects:
+  b72ab0a1-8814-4956-823a-1d48a93081f0:
+    uuid: b72ab0a1-8814-4956-823a-1d48a93081f0
+    id: image_scale_and_crop
+    weight: 0
+    data:
+      width: 250
+      height: 360
+      anchor: center-center

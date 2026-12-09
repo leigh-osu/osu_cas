@@ -1,0 +1,21 @@
+uuid: 6d226602-2733-42f7-8bd5-5324b7847791
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_carrot_resistance
+    - node.type.carrot
+  module:
+    - options
+id: node.carrot.field_carrot_resistance
+field_name: field_carrot_resistance
+entity_type: node
+bundle: carrot
+label: 'Disease Resistance'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

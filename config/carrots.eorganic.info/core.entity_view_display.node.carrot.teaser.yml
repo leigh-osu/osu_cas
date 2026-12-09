@@ -1,0 +1,52 @@
+uuid: 473d3dc1-c894-4999-b757-82e5ac355ece
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.carrot.body
+    - field.field.node.carrot.field_carrot_additional_images
+    - field.field.node.carrot.field_carrot_available
+    - field.field.node.carrot.field_carrot_color
+    - field.field.node.carrot.field_carrot_commercial_name
+    - field.field.node.carrot.field_carrot_flavor
+    - field.field.node.carrot.field_carrot_length
+    - field.field.node.carrot.field_carrot_origin
+    - field.field.node.carrot.field_carrot_primary_image
+    - field.field.node.carrot.field_carrot_resistance
+    - field.field.node.carrot.field_carrot_shape
+    - field.field.node.carrot.field_carrot_top_size
+    - node.type.carrot
+  module:
+    - text
+    - user
+id: node.carrot.teaser
+targetEntityType: node
+bundle: carrot
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_carrot_additional_images: true
+  field_carrot_available: true
+  field_carrot_color: true
+  field_carrot_commercial_name: true
+  field_carrot_flavor: true
+  field_carrot_length: true
+  field_carrot_origin: true
+  field_carrot_primary_image: true
+  field_carrot_resistance: true
+  field_carrot_shape: true
+  field_carrot_top_size: true

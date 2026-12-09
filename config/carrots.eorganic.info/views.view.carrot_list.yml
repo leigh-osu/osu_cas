@@ -1,0 +1,458 @@
+uuid: 079fdffa-e3f3-40d5-8b7a-284072ee59ec
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_carrot_primary_image
+    - image.style.tile_250w
+    - node.type.carrot
+  module:
+    - better_exposed_filters
+    - image
+    - node
+    - options
+    - user
+id: carrot_list
+label: 'Carrot list'
+module: views
+description: 'The gallery: every carrot as a photograph tile, filterable by trait. The front page.'
+tag: ''
+base_table: node_field_data
+base_field: nid
+display:
+  default:
+    id: default
+    display_title: Default
+    display_plugin: default
+    position: 0
+    display_options:
+      title: ''
+      fields:
+        field_carrot_primary_image:
+          id: field_carrot_primary_image
+          table: node__field_carrot_primary_image
+          field: field_carrot_primary_image
+          plugin_id: field
+          label: ''
+          element_label_colon: false
+          click_sort_column: target_id
+          type: image
+          settings:
+            image_link: content
+            image_style: tile_250w
+            image_loading:
+              attribute: lazy
+          group_rows: true
+          multi_type: separator
+          separator: ', '
+        title:
+          id: title
+          table: node_field_data
+          field: title
+          entity_type: node
+          entity_field: title
+          plugin_id: field
+          label: ''
+          element_label_colon: false
+          type: string
+          settings:
+            link_to_entity: true
+      pager:
+        type: none
+        options:
+          offset: 0
+      exposed_form:
+        type: bef
+        options:
+          submit_button: Apply
+          reset_button: true
+          reset_button_label: 'Clear selections'
+          exposed_sorts_label: 'Sort by'
+          expose_sort_order: true
+          sort_asc_label: Asc
+          sort_desc_label: Desc
+          bef:
+            general:
+              autosubmit: true
+              autosubmit_exclude_textfield: false
+              autosubmit_textfield_delay: 500
+              autosubmit_hide: true
+              input_required: false
+              allow_secondary: false
+              secondary_label: 'Advanced options'
+              secondary_open: false
+              reset_button_always_show: true
+            filter:
+              field_carrot_color_value:
+                plugin_id: default
+                advanced:
+                  sort_options: false
+                  rewrite:
+                    filter_rewrite_values: ''
+                  collapsible: false
+                  is_secondary: false
+                  no_reset: false
+              field_carrot_resistance_value:
+                plugin_id: default
+                advanced:
+                  sort_options: false
+                  rewrite:
+                    filter_rewrite_values: ''
+                  collapsible: false
+                  is_secondary: false
+                  no_reset: false
+              field_carrot_shape_value:
+                plugin_id: default
+                advanced:
+                  sort_options: false
+                  rewrite:
+                    filter_rewrite_values: ''
+                  collapsible: false
+                  is_secondary: false
+                  no_reset: false
+              field_carrot_flavor_value:
+                plugin_id: default
+                advanced:
+                  sort_options: false
+                  rewrite:
+                    filter_rewrite_values: ''
+                  collapsible: false
+                  is_secondary: false
+                  no_reset: false
+              field_carrot_length_value:
+                plugin_id: default
+                advanced:
+                  sort_options: false
+                  rewrite:
+                    filter_rewrite_values: ''
+                  collapsible: false
+                  is_secondary: false
+                  no_reset: false
+              field_carrot_origin_value:
+                plugin_id: default
+                advanced:
+                  sort_options: false
+                  rewrite:
+                    filter_rewrite_values: ''
+                  collapsible: false
+                  is_secondary: false
+                  no_reset: false
+              field_carrot_top_size_value:
+                plugin_id: default
+                advanced:
+                  sort_options: false
+                  rewrite:
+                    filter_rewrite_values: ''
+                  collapsible: false
+                  is_secondary: false
+                  no_reset: false
+              field_carrot_available_value:
+                plugin_id: default
+                advanced:
+                  sort_options: false
+                  rewrite:
+                    filter_rewrite_values: ''
+                  collapsible: false
+                  is_secondary: false
+                  no_reset: false
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: tag
+        options: {  }
+      empty:
+        area_text_custom:
+          id: area_text_custom
+          table: views
+          field: area_text_custom
+          plugin_id: text_custom
+          empty: true
+          content: '<p>No results, please try again.</p>'
+      sorts:
+        title:
+          id: title
+          table: node_field_data
+          field: title
+          entity_type: node
+          entity_field: title
+          plugin_id: standard
+          order: ASC
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          entity_type: node
+          entity_field: type
+          plugin_id: bundle
+          value:
+            carrot: carrot
+          group: 1
+        field_carrot_color_value:
+          id: field_carrot_color_value
+          table: node__field_carrot_color
+          field: field_carrot_color_value
+          plugin_id: list_field
+          operator: or
+          value: {  }
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_carrot_color_value_op
+            label: Color
+            description: ''
+            use_operator: false
+            operator: field_carrot_color_value_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: field_carrot_color_value
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          reduce_duplicates: true
+        field_carrot_resistance_value:
+          id: field_carrot_resistance_value
+          table: node__field_carrot_resistance
+          field: field_carrot_resistance_value
+          plugin_id: list_field
+          operator: or
+          value: {  }
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_carrot_resistance_value_op
+            label: 'Disease Resistance'
+            description: ''
+            use_operator: false
+            operator: field_carrot_resistance_value_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: field_carrot_resistance_value
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          reduce_duplicates: true
+        field_carrot_shape_value:
+          id: field_carrot_shape_value
+          table: node__field_carrot_shape
+          field: field_carrot_shape_value
+          plugin_id: list_field
+          operator: or
+          value: {  }
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_carrot_shape_value_op
+            label: Shape
+            description: ''
+            use_operator: false
+            operator: field_carrot_shape_value_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: field_carrot_shape_value
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          reduce_duplicates: true
+        field_carrot_flavor_value:
+          id: field_carrot_flavor_value
+          table: node__field_carrot_flavor
+          field: field_carrot_flavor_value
+          plugin_id: list_field
+          operator: or
+          value: {  }
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_carrot_flavor_value_op
+            label: Flavor
+            description: ''
+            use_operator: false
+            operator: field_carrot_flavor_value_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: field_carrot_flavor_value
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          reduce_duplicates: true
+        field_carrot_length_value:
+          id: field_carrot_length_value
+          table: node__field_carrot_length
+          field: field_carrot_length_value
+          plugin_id: list_field
+          operator: or
+          value: {  }
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_carrot_length_value_op
+            label: Length
+            description: ''
+            use_operator: false
+            operator: field_carrot_length_value_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: field_carrot_length_value
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          reduce_duplicates: true
+        field_carrot_origin_value:
+          id: field_carrot_origin_value
+          table: node__field_carrot_origin
+          field: field_carrot_origin_value
+          plugin_id: list_field
+          operator: or
+          value: {  }
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_carrot_origin_value_op
+            label: Origin
+            description: ''
+            use_operator: false
+            operator: field_carrot_origin_value_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: field_carrot_origin_value
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          reduce_duplicates: true
+        field_carrot_top_size_value:
+          id: field_carrot_top_size_value
+          table: node__field_carrot_top_size
+          field: field_carrot_top_size_value
+          plugin_id: list_field
+          operator: or
+          value: {  }
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_carrot_top_size_value_op
+            label: 'Top Size'
+            description: ''
+            use_operator: false
+            operator: field_carrot_top_size_value_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: field_carrot_top_size_value
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          reduce_duplicates: true
+        field_carrot_available_value:
+          id: field_carrot_available_value
+          table: node__field_carrot_available
+          field: field_carrot_available_value
+          plugin_id: list_field
+          operator: or
+          value: {  }
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_carrot_available_value_op
+            label: 'Commercially available'
+            description: ''
+            use_operator: false
+            operator: field_carrot_available_value_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: field_carrot_available_value
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+            reduce: false
+          reduce_duplicates: true
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      style:
+        type: default
+        options:
+          row_class: carrot-row
+          default_row_class: true
+      row:
+        type: fields
+        options:
+          default_field_elements: true
+          inline: {  }
+          separator: ''
+          hide_empty: false
+      query:
+        type: views_query
+        options: {  }
+      css_class: view-carrot-list
+      header:
+        area_text_custom:
+          id: area_text_custom
+          table: views
+          field: area_text_custom
+          plugin_id: text_custom
+          empty: false
+          content: '<a class="button" href="/carrots-export">Download All Data</a>'
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:field.storage.node.field_carrot_primary_image'
+  page_1:
+    id: page_1
+    display_title: Page
+    display_plugin: page
+    position: 1
+    display_options:
+      display_extenders: {  }
+      path: carrots
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - url
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:field.storage.node.field_carrot_primary_image'

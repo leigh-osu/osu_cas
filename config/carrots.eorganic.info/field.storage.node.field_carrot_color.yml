@@ -1,0 +1,45 @@
+uuid: 5aee4718-6f83-4282-8ad9-0931f17391c7
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_carrot_color
+field_name: field_carrot_color
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: orange
+      label: Orange
+    -
+      value: orangered
+      label: 'Orange Red'
+    -
+      value: yellow
+      label: Yellow
+    -
+      value: paleyellow
+      label: 'Pale Yellow'
+    -
+      value: red
+      label: Red
+    -
+      value: po
+      label: 'Purple Orange'
+    -
+      value: py
+      label: 'Purple Yellow'
+    -
+      value: pyp
+      label: 'Purple Yellow Purple'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

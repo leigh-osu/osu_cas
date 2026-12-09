@@ -1,0 +1,30 @@
+uuid: c05101dc-4892-48e1-bf44-17774095637f
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_carrot_flavor
+field_name: field_carrot_flavor
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: belowaverage
+      label: 'Below Average'
+    -
+      value: average
+      label: Average
+    -
+      value: verygood
+      label: 'Very Good'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

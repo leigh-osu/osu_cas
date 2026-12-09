@@ -1,0 +1,38 @@
+uuid: 0258e7c2-59ab-48c2-9379-caf9e3aba876
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_carrot_additional_images
+    - node.type.carrot
+  module:
+    - image
+id: node.carrot.field_carrot_additional_images
+field_name: field_carrot_additional_images
+entity_type: node
+bundle: carrot
+label: 'Additional images'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: ''
+  file_extensions: 'png gif jpg jpeg'
+  max_filesize: ''
+  max_resolution: ''
+  min_resolution: ''
+  alt_field: true
+  alt_field_required: false
+  title_field: false
+  title_field_required: false
+  default_image:
+    uuid: null
+    alt: ''
+    title: ''
+    width: null
+    height: null
+field_type: image

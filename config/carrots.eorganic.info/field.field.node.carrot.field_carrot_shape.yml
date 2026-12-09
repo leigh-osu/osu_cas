@@ -1,0 +1,21 @@
+uuid: 20cfea19-4194-464a-bfee-a01d66076137
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_carrot_shape
+    - node.type.carrot
+  module:
+    - options
+id: node.carrot.field_carrot_shape
+field_name: field_carrot_shape
+entity_type: node
+bundle: carrot
+label: Shape
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

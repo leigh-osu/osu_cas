@@ -1,0 +1,20 @@
+uuid: 3d7c13a9-03ad-4e3d-bbbc-a1071e7b8cbd
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - carrots
+id: carrots_messages
+theme: carrots
+region: content
+weight: -10
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {  }

@@ -1,0 +1,21 @@
+uuid: f16804a6-b984-487b-9256-89516e7920de
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_carrot_origin
+    - node.type.carrot
+  module:
+    - options
+id: node.carrot.field_carrot_origin
+field_name: field_carrot_origin
+entity_type: node
+bundle: carrot
+label: Origin
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,150 @@
+uuid: 978de849-c412-4982-a603-4e32944b8e53
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.carrot.body
+    - field.field.node.carrot.field_carrot_additional_images
+    - field.field.node.carrot.field_carrot_available
+    - field.field.node.carrot.field_carrot_color
+    - field.field.node.carrot.field_carrot_commercial_name
+    - field.field.node.carrot.field_carrot_flavor
+    - field.field.node.carrot.field_carrot_length
+    - field.field.node.carrot.field_carrot_origin
+    - field.field.node.carrot.field_carrot_primary_image
+    - field.field.node.carrot.field_carrot_resistance
+    - field.field.node.carrot.field_carrot_shape
+    - field.field.node.carrot.field_carrot_top_size
+    - image.style.thumbnail
+    - node.type.carrot
+  module:
+    - image
+    - path
+    - text
+id: node.carrot.default
+targetEntityType: node
+bundle: carrot
+mode: default
+content:
+  body:
+    type: text_textarea_with_summary
+    weight: 1
+    region: content
+    settings:
+      rows: 20
+      summary_rows: 5
+      placeholder: ''
+      show_summary: false
+    third_party_settings: {  }
+  created:
+    type: datetime_timestamp
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_carrot_additional_images:
+    type: image_image
+    weight: 3
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  field_carrot_available:
+    type: options_buttons
+    weight: 12
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_carrot_color:
+    type: options_buttons
+    weight: 5
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_carrot_commercial_name:
+    type: string_textfield
+    weight: 13
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_carrot_flavor:
+    type: options_buttons
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_carrot_length:
+    type: options_buttons
+    weight: 7
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_carrot_origin:
+    type: options_buttons
+    weight: 11
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_carrot_primary_image:
+    type: image_image
+    weight: 2
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  field_carrot_resistance:
+    type: options_buttons
+    weight: 8
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_carrot_shape:
+    type: options_buttons
+    weight: 6
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_carrot_top_size:
+    type: options_buttons
+    weight: 9
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 4
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 120
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  uid:
+    type: entity_reference_autocomplete
+    weight: 5
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  promote: true
+  sticky: true
