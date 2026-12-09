@@ -1,0 +1,22 @@
+uuid: a0cecc0d-95eb-4220-bac0-5ac01e040c83
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_diagnostics
+    - node.type.page
+  module:
+    - text
+id: node.page.field_diagnostics
+field_name: field_diagnostics
+entity_type: node
+bundle: page
+label: 'Additional Resources'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

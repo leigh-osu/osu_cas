@@ -1,0 +1,21 @@
+uuid: 60a88cb8-81e1-40ed-953f-28c3a301a3ef
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_carrot_flavor
+    - node.type.carrot
+  module:
+    - options
+id: node.carrot.field_carrot_flavor
+field_name: field_carrot_flavor
+entity_type: node
+bundle: carrot
+label: Flavor
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

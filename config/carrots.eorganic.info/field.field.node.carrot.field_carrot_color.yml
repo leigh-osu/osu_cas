@@ -1,0 +1,21 @@
+uuid: 202bb8ba-fe11-48ae-888d-33d2412ae6b4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_carrot_color
+    - node.type.carrot
+  module:
+    - options
+id: node.carrot.field_carrot_color
+field_name: field_carrot_color
+entity_type: node
+bundle: carrot
+label: Color
+description: 'You can choose multiples'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

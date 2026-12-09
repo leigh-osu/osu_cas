@@ -1,0 +1,9 @@
+uuid: 24b8fb71-748b-416c-93f3-fcc94cfaee16
+langcode: en
+status: true
+dependencies: {  }
+name: 'Types of Disease'
+vid: diseases_and_pests
+description: null
+weight: 0
+new_revision: false

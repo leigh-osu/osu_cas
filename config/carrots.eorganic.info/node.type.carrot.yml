@@ -1,0 +1,11 @@
+uuid: 5d463232-fb80-448d-a848-575d35a931c8
+langcode: en
+status: true
+dependencies: {  }
+name: Carrot
+type: carrot
+description: 'A carrot variety or advanced selection in the gallery: its photograph and its traits.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

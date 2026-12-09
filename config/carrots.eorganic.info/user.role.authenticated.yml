@@ -1,0 +1,40 @@
+uuid: b8f7d154-9307-4c2c-abd3-b60be924fe41
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.filtered_html
+    - node.type.carrot
+    - node.type.page
+  module:
+    - filter
+    - node
+    - system
+    - toolbar
+_core:
+  default_config_hash: dJ0L2DNSj5q6XVZAGsuVDpJTh5UeYkIPwKrUOOpr8YI
+id: authenticated
+label: 'Authenticated user'
+weight: 1
+is_admin: false
+permissions:
+  - 'access administration pages'
+  - 'access content'
+  - 'access toolbar'
+  - 'access user profiles'
+  - 'cancel account'
+  - 'change own username'
+  - 'create carrot content'
+  - 'create page content'
+  - 'delete own carrot content'
+  - 'delete own page content'
+  - 'edit any carrot content'
+  - 'edit any page content'
+  - 'edit own carrot content'
+  - 'edit own page content'
+  - 'revert carrot revisions'
+  - 'revert page revisions'
+  - 'use text format filtered_html'
+  - 'view carrot revisions'
+  - 'view page revisions'
+  - 'view the administration theme'

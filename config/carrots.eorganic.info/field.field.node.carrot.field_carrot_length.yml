@@ -1,0 +1,21 @@
+uuid: 32a5b58a-4bb3-4fbb-99e2-f6a2a6f885fa
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_carrot_length
+    - node.type.carrot
+  module:
+    - options
+id: node.carrot.field_carrot_length
+field_name: field_carrot_length
+entity_type: node
+bundle: carrot
+label: Length
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

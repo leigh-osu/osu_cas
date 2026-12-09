@@ -1,0 +1,9 @@
+uuid: f856fe67-5fd4-446c-8674-c49502c52053
+langcode: en
+status: true
+dependencies: {  }
+name: Management
+vid: management
+description: null
+weight: 0
+new_revision: false

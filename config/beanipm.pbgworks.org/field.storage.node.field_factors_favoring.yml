@@ -1,0 +1,19 @@
+uuid: d8a75722-3c80-48dd-a0d8-80c356cb65f9
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - text
+id: node.field_factors_favoring
+field_name: field_factors_favoring
+entity_type: node
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

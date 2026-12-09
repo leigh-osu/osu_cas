@@ -1,0 +1,81 @@
+# Local domain-access testing.
+#
+# Serves every Domain module record's hostname under a "ddev." prefix
+# (e.g. ddev.bee.oregonstate.edu) so the REAL production hostnames stay
+# resolvable on the internet for side-by-side comparison.
+#
+# DDEV adds these prefixed names to /etc/hosts (pointing at 127.0.0.1) and
+# generates a local mkcert TLS cert covering them, so https://ddev.<host> works.
+#
+# The matching Domain records are pointed at these same "ddev." hostnames
+# locally via a config override loop in
+#   docroot/sites/agsci.oregonstate.edu/settings.local.php
+# so the Domain module negotiates the correct domain and generates local links.
+#
+# Hostnames mirror config/agsci.oregonstate.edu/domain.record.*.yml.
+# Regenerate with:
+#   grep -h '^hostname:' config/agsci.oregonstate.edu/domain.record.*.yml \
+#     | awk '{print "  - ddev."$2}' | sort
+additional_fqdns:
+  - ddev.100percentfish.oregonstate.edu
+  - ddev.agbiotech.oregonstate.edu
+  - ddev.agsci.oregonstate.edu
+  - ddev.anrs.oregonstate.edu
+  - ddev.appliedecon.oregonstate.edu
+  # Not a Domain record -- the Progress Archive (Oregon's Agricultural
+  # Progress back issues) is its own core multisite under
+  # docroot/sites/archive.progress.oregonstate.edu, with its own database.
+  - ddev.archive.progress.oregonstate.edu
+  - ddev.bee.oregonstate.edu
+  - ddev.beecampus.oregonstate.edu
+  - ddev.bpp.oregonstate.edu
+  - ddev.campusarb.oregonstate.edu
+  # Not a Domain record -- Specialty Carrots (eOrganic, the CIOA carrot
+  # gallery) is its own core multisite under
+  # docroot/sites/carrots.eorganic.info, with its own database.
+  - ddev.carrots.eorganic.info
+  - ddev.crafs.oregonstate.edu
+  - ddev.cropandsoil.oregonstate.edu
+  - ddev.emt.oregonstate.edu
+  # Not a Domain record -- the Endophyte Service Lab is its own core multisite
+  # under docroot/sites/endophyte.emt.oregonstate.edu, with its own database.
+  - ddev.endophyte.emt.oregonstate.edu
+  - ddev.entomology.oregonstate.edu
+  - ddev.fic.oregonstate.edu
+  - ddev.foodsci.oregonstate.edu
+  - ddev.fwcs.oregonstate.edu
+  - ddev.gardenecology.oregonstate.edu
+  - ddev.honeybeelab.oregonstate.edu
+  - ddev.horticulture.oregonstate.edu
+  - ddev.ichthyology.oregonstate.edu
+  - ddev.infews.org
+  # Not a Domain record -- Landscape Plants is its own core multisite under
+  # docroot/sites/landscapeplants.oregonstate.edu, with its own database.
+  - ddev.landscapeplants.oregonstate.edu
+  - ddev.letitiacarson.oregonstate.edu
+  - ddev.marineresearch.oregonstate.edu
+  # MMI migration (branch mmi-migration): domain record created by
+  # scripts-dev/mmi_domain_record.php, also in the config export.
+  - ddev.mmi.oregonstate.edu
+  - ddev.nichemeatprocessing.org
+  - ddev.open-sensing.org
+  - ddev.osuseafoodlab.oregonstate.edu
+  - ddev.ourwillamette.oregonstate.edu
+  # Not a Domain record -- the ANRS Rangeland panoramas site is its own core
+  # multisite under docroot/sites/panorama.anrs.oregonstate.edu, with its own
+  # database.
+  - ddev.panorama.anrs.oregonstate.edu
+  - ddev.owri.oregonstate.edu
+  - ddev.plantbreeding.oregonstate.edu
+  - ddev.ruralstudies.oregonstate.edu
+  - ddev.seafood.oregonstate.edu
+  - ddev.smallfarms.oregonstate.edu
+  - ddev.soilwaterquality.oregonstate.edu
+  - ddev.spottedwing.org
+  - ddev.sungrant.oregonstate.edu
+  - ddev.support.roots.oregonstate.edu
+  - ddev.tradeoffs.oregonstate.edu
+  # Not a Domain record -- Bean IPM (Legume ipmPIPE Diagnostic Series) is its
+  # own core multisite under docroot/sites/beanipm.pbgworks.org, with its own
+  # database.
+  - ddev.beanipm.pbgworks.org

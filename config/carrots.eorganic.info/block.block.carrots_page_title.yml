@@ -1,0 +1,18 @@
+uuid: caafd418-ea21-4d75-8ec6-5d320868532a
+langcode: en
+status: true
+dependencies:
+  theme:
+    - carrots
+id: carrots_page_title
+theme: carrots
+region: content
+weight: -8
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {  }

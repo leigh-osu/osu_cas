@@ -8,6 +8,8 @@ $sites['ddev.endophyte.emt.oregonstate.edu'] = 'endophyte.emt.oregonstate.edu';
 $sites['ddev.panorama.anrs.oregonstate.edu'] = 'panorama.anrs.oregonstate.edu';
 $sites['ddev.landscapeplants.oregonstate.edu'] = 'landscapeplants.oregonstate.edu';
 $sites['ddev.archive.progress.oregonstate.edu'] = 'archive.progress.oregonstate.edu';
+$sites['ddev.carrots.eorganic.info'] = 'carrots.eorganic.info';
+$sites['ddev.beanipm.pbgworks.org'] = 'beanipm.pbgworks.org';
 $sites['osucasdev.prod.acquia-sites.com'] = 'agsci.oregonstate.edu';
 $sites['osucasstage.prod.acquia-sites.com'] = 'agsci.oregonstate.edu';
 $sites['osucasprod.prod.acquia-sites.com'] = 'agsci.oregonstate.edu';
@@ -59,6 +61,8 @@ $sites['endophyte.emt.oregonstate.edu'] = 'endophyte.emt.oregonstate.edu';
 $sites['panorama.anrs.oregonstate.edu'] = 'panorama.anrs.oregonstate.edu';
 $sites['landscapeplants.oregonstate.edu'] = 'landscapeplants.oregonstate.edu';
 $sites['archive.progress.oregonstate.edu'] = 'archive.progress.oregonstate.edu';
+$sites['carrots.eorganic.info'] = 'carrots.eorganic.info';
+$sites['beanipm.pbgworks.org'] = 'beanipm.pbgworks.org';
 
 
 // Dev URIs
@@ -78,6 +82,8 @@ $sites['endophyte.dev.oregonstate.edu'] = 'endophyte.emt.oregonstate.edu';
 $sites['panorama.dev.oregonstate.edu'] = 'panorama.anrs.oregonstate.edu';
 $sites['landscapeplants.dev.oregonstate.edu'] = 'landscapeplants.oregonstate.edu';
 $sites['archive.progress.dev.oregonstate.edu'] = 'archive.progress.oregonstate.edu';
+$sites['carrots.dev.oregonstate.edu'] = 'carrots.eorganic.info';
+$sites['beanipm.dev.oregonstate.edu'] = 'beanipm.pbgworks.org';
 $sites['entomology.dev.oregonstate.edu'] = 'agsci.oregonstate.edu';
 $sites['fic.dev.oregonstate.edu'] = 'agsci.oregonstate.edu';
 $sites['foodsci.dev.oregonstate.edu'] = 'agsci.oregonstate.edu';
@@ -122,6 +128,8 @@ $sites['endophyte.stage.oregonstate.edu'] = 'endophyte.emt.oregonstate.edu';
 $sites['panorama.stage.oregonstate.edu'] = 'panorama.anrs.oregonstate.edu';
 $sites['landscapeplants.stage.oregonstate.edu'] = 'landscapeplants.oregonstate.edu';
 $sites['archive.progress.stage.oregonstate.edu'] = 'archive.progress.oregonstate.edu';
+$sites['carrots.stage.oregonstate.edu'] = 'carrots.eorganic.info';
+$sites['beanipm.stage.oregonstate.edu'] = 'beanipm.pbgworks.org';
 $sites['entomology.stage.oregonstate.edu'] = 'agsci.oregonstate.edu';
 $sites['fic.stage.oregonstate.edu'] = 'agsci.oregonstate.edu';
 $sites['foodsci.stage.oregonstate.edu'] = 'agsci.oregonstate.edu';

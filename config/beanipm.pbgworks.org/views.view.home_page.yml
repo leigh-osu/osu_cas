@@ -1,0 +1,177 @@
+uuid: 793f919b-825d-487f-acc7-5ac3cdca76d4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_link
+    - field.storage.paragraph.field_picture
+    - image.style.picture_custom_user_mobile_1x
+    - system.menu.main
+  module:
+    - image
+    - link
+    - node
+    - paragraphs
+    - user
+id: home_page
+label: 'Home page'
+module: views
+description: 'The banner images held by the "Home page for now" page (node 1), each linked to its listing. The front page.'
+tag: ''
+base_table: node_field_data
+base_field: nid
+display:
+  default:
+    id: default
+    display_title: Default
+    display_plugin: default
+    position: 0
+    display_options:
+      fields:
+        field_link:
+          id: field_link
+          table: paragraph__field_link
+          field: field_link
+          relationship: field_images
+          plugin_id: field
+          label: ''
+          exclude: true
+          element_label_colon: false
+          type: link
+          settings:
+            trim_length: null
+            url_only: true
+            url_plain: true
+            rel: '0'
+            target: '0'
+        field_picture:
+          id: field_picture
+          table: paragraph__field_picture
+          field: field_picture
+          relationship: field_images
+          plugin_id: field
+          label: ''
+          alter:
+            make_link: true
+            path: '{{ field_link }}'
+          element_label_colon: false
+          type: image
+          settings:
+            image_link: ''
+            image_style: picture_custom_user_mobile_1x
+            image_loading:
+              attribute: eager
+      pager:
+        type: some
+        options:
+          offset: 0
+          items_per_page: 10
+      exposed_form:
+        type: basic
+        options: {  }
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: tag
+        options: {  }
+      sorts:
+        delta:
+          id: delta
+          table: node__field_images
+          field: delta
+          plugin_id: standard
+          order: ASC
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          relationship: none
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+        nid:
+          id: nid
+          table: node_field_data
+          field: nid
+          entity_type: node
+          entity_field: nid
+          plugin_id: numeric
+          operator: '='
+          value:
+            min: ''
+            max: ''
+            value: '1'
+          group: 1
+      filter_groups:
+        operator: AND
+        groups:
+          1: AND
+      style:
+        type: default
+        options:
+          grouping: {  }
+          row_class: ''
+          default_row_class: true
+      row:
+        type: fields
+        options:
+          default_field_elements: true
+          inline: {  }
+          separator: ''
+          hide_empty: false
+      query:
+        type: views_query
+        options: {  }
+      relationships:
+        field_images:
+          id: field_images
+          table: node__field_images
+          field: field_images
+          relationship: none
+          admin_label: 'image item from field_images'
+          plugin_id: standard
+          required: true
+      css_class: view-home-page
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:field.storage.paragraph.field_link'
+        - 'config:field.storage.paragraph.field_picture'
+  page:
+    id: page
+    display_title: Page
+    display_plugin: page
+    position: 1
+    display_options:
+      display_extenders: {  }
+      path: home-page
+      menu:
+        type: normal
+        title: Home
+        description: ''
+        weight: -50
+        expanded: false
+        menu_name: main
+        parent: ''
+        context: '0'
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:field.storage.paragraph.field_link'
+        - 'config:field.storage.paragraph.field_picture'

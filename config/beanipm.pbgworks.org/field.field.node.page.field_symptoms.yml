@@ -1,0 +1,25 @@
+uuid: 478cc23d-58a7-4b26-a3a7-69c4a8f15bff
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_symptoms
+    - node.type.page
+    - taxonomy.vocabulary.symptoms
+id: node.page.field_symptoms
+field_name: field_symptoms
+entity_type: node
+bundle: page
+label: 'Symptom tags'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      symptoms: symptoms
+    auto_create: false
+field_type: entity_reference

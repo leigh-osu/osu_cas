@@ -1,0 +1,9 @@
+uuid: a6449ffd-5c7d-4829-a2b4-93d9a7cbe750
+langcode: en
+status: true
+dependencies: {  }
+name: 'Bean Types'
+vid: bean_types
+description: null
+weight: 0
+new_revision: false

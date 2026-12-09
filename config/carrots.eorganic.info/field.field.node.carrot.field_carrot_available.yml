@@ -1,0 +1,21 @@
+uuid: fbcaa30e-f1b9-4ec5-9440-51b248248e1b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_carrot_available
+    - node.type.carrot
+  module:
+    - options
+id: node.carrot.field_carrot_available
+field_name: field_carrot_available
+entity_type: node
+bundle: carrot
+label: 'Commercially available'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_integer

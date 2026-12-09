@@ -1,0 +1,25 @@
+uuid: 3a36bf5e-7f45-4b18-a824-f4b04d4438cb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_diseases
+    - node.type.page
+    - taxonomy.vocabulary.diseases_and_pests
+id: node.page.field_diseases
+field_name: field_diseases
+entity_type: node
+bundle: page
+label: 'Diseases and pests'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      diseases_and_pests: diseases_and_pests
+    auto_create: false
+field_type: entity_reference

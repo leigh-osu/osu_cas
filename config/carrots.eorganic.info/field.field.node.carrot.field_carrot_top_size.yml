@@ -1,0 +1,21 @@
+uuid: e003af00-f051-426a-ad5f-5a2cc09ff075
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_carrot_top_size
+    - node.type.carrot
+  module:
+    - options
+id: node.carrot.field_carrot_top_size
+field_name: field_carrot_top_size
+entity_type: node
+bundle: carrot
+label: 'Top Size'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,19 @@
+uuid: 5f7de67a-2ac8-43cd-bfca-d7c61497692d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_carrot_commercial_name
+    - node.type.carrot
+id: node.carrot.field_carrot_commercial_name
+field_name: field_carrot_commercial_name
+entity_type: node
+bundle: carrot
+label: 'Commercial name'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

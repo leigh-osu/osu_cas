@@ -1,0 +1,42 @@
+uuid: ca994e28-3857-4622-ac2f-598df99812fb
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_carrot_origin
+field_name: field_carrot_origin
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: asia
+      label: Asia
+    -
+      value: australia
+      label: Australia
+    -
+      value: brazil
+      label: Brazil
+    -
+      value: brazileurope
+      label: Brazil/Europe
+    -
+      value: china
+      label: China
+    -
+      value: europe
+      label: Europe
+    -
+      value: turkey
+      label: Turkey
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

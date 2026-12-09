@@ -1,0 +1,15 @@
+uuid: 537c701f-5cea-46fd-b2c8-f07a5aa19df5
+langcode: en
+status: true
+dependencies: {  }
+name: jumbo_580w
+label: 'Jumbo (580 wide)'
+effects:
+  fa8e350e-8215-45e3-a4f5-934efb835991:
+    uuid: fa8e350e-8215-45e3-a4f5-934efb835991
+    id: image_scale
+    weight: 0
+    data:
+      width: 580
+      height: null
+      upscale: false

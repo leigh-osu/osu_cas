@@ -1,0 +1,18 @@
+uuid: 04c81c50-afeb-4551-a4c3-964f16077e0f
+langcode: en
+status: true
+dependencies:
+  theme:
+    - carrots
+id: carrots_local_actions
+theme: carrots
+region: content
+weight: -4
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

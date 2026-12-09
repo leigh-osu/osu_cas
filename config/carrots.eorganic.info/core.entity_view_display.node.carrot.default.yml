@@ -1,0 +1,117 @@
+uuid: f8041b09-316f-4b65-a660-bbbe7bfc3ab5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.carrot.body
+    - field.field.node.carrot.field_carrot_additional_images
+    - field.field.node.carrot.field_carrot_available
+    - field.field.node.carrot.field_carrot_color
+    - field.field.node.carrot.field_carrot_commercial_name
+    - field.field.node.carrot.field_carrot_flavor
+    - field.field.node.carrot.field_carrot_length
+    - field.field.node.carrot.field_carrot_origin
+    - field.field.node.carrot.field_carrot_primary_image
+    - field.field.node.carrot.field_carrot_resistance
+    - field.field.node.carrot.field_carrot_shape
+    - field.field.node.carrot.field_carrot_top_size
+    - image.style.jumbo_580w
+    - node.type.carrot
+  module:
+    - image
+    - options
+    - text
+    - user
+id: node.carrot.default
+targetEntityType: node
+bundle: carrot
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  field_carrot_additional_images:
+    type: image
+    label: hidden
+    settings:
+      image_link: file
+      image_style: jumbo_580w
+      image_loading:
+        attribute: eager
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  field_carrot_available:
+    type: list_default
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_carrot_color:
+    type: list_default
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_carrot_flavor:
+    type: list_default
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_carrot_length:
+    type: list_default
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_carrot_origin:
+    type: list_default
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_carrot_primary_image:
+    type: image
+    label: hidden
+    settings:
+      image_link: file
+      image_style: jumbo_580w
+      image_loading:
+        attribute: eager
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  field_carrot_resistance:
+    type: list_default
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_carrot_shape:
+    type: list_default
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_carrot_top_size:
+    type: list_default
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+hidden:
+  field_carrot_commercial_name: true
+  links: true

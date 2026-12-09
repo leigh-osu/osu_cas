@@ -1,0 +1,15 @@
+_core:
+  default_config_hash: HlN7eAN2N4JIHsYv56V4E7sqC9bS609KwvGFjyD_mgk
+langcode: en
+uuid: 5da1e78c-0c8d-4b81-811b-2e56eab9602e
+name: 'Specialty Carrots'
+mail: noreply@mail.drupal.oregonstate.edu
+slogan: 'A gallery of carrot types by the Carrot Improvement for Organic Agriculture Project'
+page:
+  403: ''
+  404: ''
+  front: /carrots
+admin_compact_mode: false
+weight_select_max: 100
+default_langcode: en
+mail_notification: null

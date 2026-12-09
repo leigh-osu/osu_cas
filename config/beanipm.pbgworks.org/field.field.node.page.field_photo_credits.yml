@@ -1,0 +1,22 @@
+uuid: 16779d01-7f5f-4dbe-945e-40edcd69a477
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_photo_credits
+    - node.type.page
+  module:
+    - text
+id: node.page.field_photo_credits
+field_name: field_photo_credits
+entity_type: node
+bundle: page
+label: 'Photo credits'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

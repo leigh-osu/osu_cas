@@ -1,0 +1,23 @@
+uuid: 18cd91e4-9b11-40b0-9960-e79daaeb93ac
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - carrots
+id: carrots_branding
+theme: carrots
+region: branding
+weight: 0
+provider: null
+plugin: system_branding_block
+settings:
+  id: system_branding_block
+  label: 'Site branding'
+  label_display: '0'
+  provider: system
+  use_site_logo: false
+  use_site_name: true
+  use_site_slogan: true
+visibility: {  }
