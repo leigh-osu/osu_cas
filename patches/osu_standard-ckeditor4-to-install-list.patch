@@ -1,0 +1,48 @@
+Move the CKEditor 4 modules (ckeditor, ckeditor_liststyle, ckeditor_scayt,
+osu_ckeditor_plugins) from the osu_standard profile dependencies to its
+install list. Profile dependencies are locked against uninstall, which kept
+CKEditor 4 on a site whose text formats have moved to CKEditor 5. The install
+list still enables them on a fresh site:install, where the shipped editor
+configs need them.
+
+diff --git a/osu_standard.info.yml b/osu_standard.info.yml
+--- a/osu_standard.info.yml
++++ b/osu_standard.info.yml
+@@ -12,7 +12,6 @@
+   - block
+   - block_content
+   - breakpoint
+-  - ckeditor
+   - config
+   - contextual
+   - datetime
+@@ -69,8 +68,6 @@
+   - charts_blocks
+   - charts_highcharts
+   - charts_highcharts_drilldown
+-  - ckeditor_liststyle
+-  - ckeditor_scayt
+   - colorbox
+   - ctools
+   - ctools_block
+@@ -157,13 +154,19 @@
+   - xmlsitemap_custom
+   # Custom Modules
+   - osu_bootstrap_layout_builder
+-  - osu_ckeditor_plugins
+   - osu_simple_popup_blocks
+   - osu_default_content
+   - osu_media
+   - osu_roles
+   - osu_seckit
+   - osu_sitewide_alert
++install:
++  # CKEditor 4: installed with a fresh site (the shipped editor configs use
++  # it) but not required, so a site on CKEditor 5 can uninstall it.
++  - ckeditor
++  - ckeditor_liststyle
++  - ckeditor_scayt
++  - osu_ckeditor_plugins
+ themes:
+   # Core Themes
+   - claro
