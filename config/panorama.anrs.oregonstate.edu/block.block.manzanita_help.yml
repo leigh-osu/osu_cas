@@ -1,0 +1,22 @@
+uuid: e89bd898-1462-4e5c-b1f2-5d40418c8afd
+langcode: en
+status: true
+dependencies:
+  module:
+    - help
+  theme:
+    - manzanita
+_core:
+  default_config_hash: 8I8iACSa0sKO3k3jlvUG1ge52rfcKX7USJAQYnzuBgg
+id: manzanita_help
+theme: manzanita
+region: help
+weight: 0
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }

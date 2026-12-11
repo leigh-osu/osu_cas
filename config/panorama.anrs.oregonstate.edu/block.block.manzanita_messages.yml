@@ -1,0 +1,22 @@
+uuid: ceba0290-3b88-4797-b1e5-c2eb5a1d8186
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - manzanita
+_core:
+  default_config_hash: KHQIJ7Vfl25lTjzIc7qIvnuistt-Mw2O0kG4jCofmkI
+id: manzanita_messages
+theme: manzanita
+region: highlighted
+weight: 0
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {  }

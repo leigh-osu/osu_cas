@@ -1,0 +1,20 @@
+uuid: 739e41d7-1560-419e-9a71-031b64636d82
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - manzanita
+id: manzanita_messages
+theme: manzanita
+region: highlighted
+weight: 0
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: Messages
+  label_display: '0'
+  provider: system
+visibility: {  }

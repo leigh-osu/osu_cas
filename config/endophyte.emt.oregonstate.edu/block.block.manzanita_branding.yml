@@ -1,0 +1,23 @@
+uuid: 0d23fa39-3a1c-49df-a2cb-f757e0a6a601
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - manzanita
+id: manzanita_branding
+theme: manzanita
+region: header
+weight: 0
+provider: null
+plugin: system_branding_block
+settings:
+  id: system_branding_block
+  label: 'Site branding'
+  label_display: '0'
+  provider: system
+  use_site_logo: true
+  use_site_name: true
+  use_site_slogan: false
+visibility: {  }

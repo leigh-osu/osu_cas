@@ -1,0 +1,8 @@
+header_grandparent_title: 'College of Agricultural Sciences'
+header_grandparent_url: 'https://agsci.oregonstate.edu'
+header_parent_title: 'Department of Animal and Rangeland Sciences'
+header_parent_url: 'https://anrs.oregonstate.edu/'
+logo:
+  use_default: true
+favicon:
+  use_default: true

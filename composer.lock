@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "9029537e6e2e1c44c8f5cf44430fb394",
+    "content-hash": "fe9d5992a03525976457e89697a65f77",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -236,54 +236,6 @@
             "license": [
                 "MIT"
             ]
-        },
-        {
-            "name": "ckeditor/fakeobjects",
-            "version": "4.16.0",
-            "dist": {
-                "type": "path",
-                "url": "vendored/ckeditor/fakeobjects"
-            },
-            "type": "drupal-library",
-            "transport-options": {
-                "symlink": false
-            }
-        },
-        {
-            "name": "ckeditor/indentblock",
-            "version": "4.18.0",
-            "dist": {
-                "type": "path",
-                "url": "vendored/ckeditor/indentblock"
-            },
-            "type": "drupal-library",
-            "transport-options": {
-                "symlink": false
-            }
-        },
-        {
-            "name": "ckeditor/link",
-            "version": "4.16.0",
-            "dist": {
-                "type": "path",
-                "url": "vendored/ckeditor/link"
-            },
-            "type": "drupal-library",
-            "transport-options": {
-                "symlink": false
-            }
-        },
-        {
-            "name": "ckeditor/liststyle",
-            "version": "4.17.1",
-            "dist": {
-                "type": "path",
-                "url": "vendored/ckeditor/liststyle"
-            },
-            "type": "ckeditor-plugin",
-            "transport-options": {
-                "symlink": false
-            }
         },
         {
             "name": "codemirror/codemirror",
@@ -1644,146 +1596,6 @@
             "published-time": "2026-01-20T14:14:50+00:00"
         },
         {
-            "name": "drupal-ckeditor-libraries-group/codesnippet",
-            "version": "4.22.1",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/drupal-ckeditor-libraries-group/codesnippet.git",
-                "reference": "6e5db84150a5094040d420b9588f2cb815cc2fc3"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/drupal-ckeditor-libraries-group/codesnippet/zipball/6e5db84150a5094040d420b9588f2cb815cc2fc3",
-                "reference": "6e5db84150a5094040d420b9588f2cb815cc2fc3",
-                "shasum": ""
-            },
-            "type": "drupal-library",
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "GPL-2.0-or-later",
-                "LGPL-2.1-or-later",
-                "MPL-1.1"
-            ],
-            "description": "CKEditor 4 codesnippet plugin",
-            "homepage": "https://ckeditor.com/cke4/addon/codesnippet",
-            "keywords": [
-                "CKEditor",
-                "codesnippet",
-                "plugin"
-            ],
-            "support": {
-                "issues": "https://github.com/ckeditor/ckeditor4/issues",
-                "source": "https://github.com/ckeditor/ckeditor4/tree/master/plugins/codesnippet"
-            },
-            "time": "2023-02-08T14:53:49+00:00",
-            "published-time": "2023-08-29T02:22:30+00:00"
-        },
-        {
-            "name": "drupal-ckeditor-libraries-group/div",
-            "version": "4.22.1",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/drupal-ckeditor-libraries-group/div.git",
-                "reference": "bbb2b65a82fb3e5efd5162415d8fecc635ef206f"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/drupal-ckeditor-libraries-group/div/zipball/bbb2b65a82fb3e5efd5162415d8fecc635ef206f",
-                "reference": "bbb2b65a82fb3e5efd5162415d8fecc635ef206f",
-                "shasum": ""
-            },
-            "type": "drupal-library",
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "GPL-2.0-or-later",
-                "LGPL-2.1-or-later",
-                "MPL-1.1"
-            ],
-            "description": "CKEditor 4 div plugin",
-            "homepage": "https://ckeditor.com/cke4/addon/div",
-            "keywords": [
-                "CKEditor",
-                "div",
-                "plugin"
-            ],
-            "support": {
-                "issues": "https://github.com/ckeditor/ckeditor4/issues",
-                "source": "https://github.com/ckeditor/ckeditor4/tree/master/plugins/div"
-            },
-            "time": "2023-02-08T14:53:49+00:00",
-            "published-time": "2023-08-29T02:42:58+00:00"
-        },
-        {
-            "name": "drupal-ckeditor-libraries-group/fakeobjects",
-            "version": "4.22.1",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/drupal-ckeditor-libraries-group/fakeobjects.git",
-                "reference": "a1de732aa3dbc63349f8b4653b1c7788c93ae25c"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/drupal-ckeditor-libraries-group/fakeobjects/zipball/a1de732aa3dbc63349f8b4653b1c7788c93ae25c",
-                "reference": "a1de732aa3dbc63349f8b4653b1c7788c93ae25c",
-                "shasum": ""
-            },
-            "type": "drupal-library",
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "GPL-2.0-or-later",
-                "LGPL-2.1-or-later",
-                "MPL-1.1"
-            ],
-            "description": "CKEditor 4 fakeobjects plugin",
-            "homepage": "https://ckeditor.com/cke4/addon/fakeobjects",
-            "keywords": [
-                "CKEditor",
-                "fakeobjects",
-                "plugin"
-            ],
-            "support": {
-                "issues": "https://github.com/ckeditor/ckeditor4/issues",
-                "source": "https://github.com/ckeditor/ckeditor4/tree/master/plugins/fakeobjects"
-            },
-            "time": "2023-02-08T14:53:49+00:00",
-            "published-time": "2023-08-29T02:31:26+00:00"
-        },
-        {
-            "name": "drupal-ckeditor-libraries-group/liststyle",
-            "version": "4.22.1",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/drupal-ckeditor-libraries-group/liststyle.git",
-                "reference": "14e353949c40c661f0660052e18546e5a3d865dd"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/drupal-ckeditor-libraries-group/liststyle/zipball/14e353949c40c661f0660052e18546e5a3d865dd",
-                "reference": "14e353949c40c661f0660052e18546e5a3d865dd",
-                "shasum": ""
-            },
-            "type": "drupal-library",
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "GPL-2.0-or-later",
-                "LGPL-2.1-or-later",
-                "MPL-1.1"
-            ],
-            "description": "CKEditor 4 liststyle plugin",
-            "homepage": "https://ckeditor.com/cke4/addon/liststyle",
-            "keywords": [
-                "CKEditor",
-                "liststyle",
-                "plugin"
-            ],
-            "support": {
-                "issues": "https://github.com/ckeditor/ckeditor4/issues",
-                "source": "https://github.com/ckeditor/ckeditor4/tree/master/plugins/liststyle"
-            },
-            "time": "2023-02-08T14:53:49+00:00",
-            "published-time": "2023-08-29T02:32:29+00:00"
-        },
-        {
             "name": "drupal/acquia_connector",
             "version": "4.2.0",
             "source": {
@@ -2164,78 +1976,6 @@
                 "issues": "https://www.drupal.org/project/issues/admin_toolbar"
             },
             "published-time": "2026-12-08T22:27:17+00:00"
-        },
-        {
-            "name": "drupal/anchor_link",
-            "version": "2.7.0",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/anchor_link.git",
-                "reference": "8.x-2.7"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/anchor_link-8.x-2.7.zip",
-                "reference": "8.x-2.7",
-                "shasum": "fb98d736514d7acecd6c62cd9732bc083762f5da"
-            },
-            "require": {
-                "drupal/ckeditor": "*",
-                "drupal/core": "^9 || ^10 || ^11",
-                "drupal/fakeobjects": "~1.0"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "8.x-2.7",
-                    "datestamp": "1718879219",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                },
-                "branch-alias": {
-                    "dev-8.x-2.x": "8.2.x-dev"
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "Vardot",
-                    "homepage": "https://www.drupal.org/vardot",
-                    "role": "Maintainer"
-                },
-                {
-                    "name": "josebc",
-                    "homepage": "https://www.drupal.org/user/1376836"
-                },
-                {
-                    "name": "mohammed j. razem",
-                    "homepage": "https://www.drupal.org/user/255384"
-                },
-                {
-                    "name": "omar alahmed",
-                    "homepage": "https://www.drupal.org/user/308031"
-                },
-                {
-                    "name": "rajab natshah",
-                    "homepage": "https://www.drupal.org/user/1414312"
-                }
-            ],
-            "description": "This plugin module adds the better link dialog and anchor related features to CKEditor in Drupal.",
-            "homepage": "https://www.drupal.org/project/anchor_link",
-            "keywords": [
-                "Actively maintained",
-                "Content editing experience"
-            ],
-            "support": {
-                "source": "http://cgit.drupalcode.org/anchor_link",
-                "issues": "https://www.drupal.org/project/issues/anchor_link"
-            },
-            "published-time": "2024-06-19T19:18:11+00:00"
         },
         {
             "name": "drupal/antibot",
@@ -3434,38 +3174,37 @@
         },
         {
             "name": "drupal/cas",
-            "version": "2.3.3",
+            "version": "3.1.2",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/cas.git",
-                "reference": "2.3.3"
+                "reference": "3.1.2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/cas-2.3.3.zip",
-                "reference": "2.3.3",
-                "shasum": "649eefe9a3ea4f667ed7422fe264b129bed7a1a7"
+                "url": "https://ftp.drupal.org/files/projects/cas-3.1.2.zip",
+                "reference": "3.1.2",
+                "shasum": "d7511d176aecde77830e6d7ddd5a1bc45fc307f3"
             },
             "require": {
-                "drupal/core": "^9 || ^10",
-                "drupal/externalauth": "^2.0"
+                "drupal/core": "^10.3 || ^11",
+                "drupal/externalauth": "~2.0.6",
+                "drupal/js_cookie": "^1.0 || ^2.0",
+                "ext-dom": "*"
             },
             "require-dev": {
-                "drupal/cas_mock_server": "^2.0"
+                "drupal/cas_mock_server": "^2.0",
+                "drupal/http_request_mock": "^1.1",
+                "drush/drush": "^12 || ^13"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "2.3.3",
-                    "datestamp": "1796232829",
+                    "version": "3.1.2",
+                    "datestamp": "1796232837",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
-                    }
-                },
-                "drush": {
-                    "services": {
-                        "drush.services.yml": "^11"
                     }
                 }
             },
@@ -3506,32 +3245,36 @@
                 "issues": "http://drupal.org/project/issues/cas",
                 "irc": "irc://irc.freenode.org/drupal-contribute"
             },
-            "published-time": "2026-12-02T14:38:59+00:00"
+            "published-time": "2026-12-02T14:28:40+00:00"
         },
         {
             "name": "drupal/cas_attributes",
-            "version": "2.0.0-beta5",
+            "version": "3.0.0-beta1",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/cas_attributes.git",
-                "reference": "2.0.0-beta5"
+                "reference": "3.0.0-beta1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/cas_attributes-2.0.0-beta5.zip",
-                "reference": "2.0.0-beta5",
-                "shasum": "895fd804ac2718ca26efd231c0d5efe206d6b858"
+                "url": "https://ftp.drupal.org/files/projects/cas_attributes-3.0.0-beta1.zip",
+                "reference": "3.0.0-beta1",
+                "shasum": "d26c02f842cae356e68bd583ab80c2bf3ce3e63c"
             },
             "require": {
-                "drupal/cas": "^2.1",
-                "drupal/core": "^9 || ^10",
+                "drupal/cas": "^3.0",
+                "drupal/core": "^10.3 || ^11",
                 "drupal/token": "*"
+            },
+            "require-dev": {
+                "drupal/cas_mock_server": "^2.0",
+                "drush/drush": "^12.5 || ^13.3"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "2.0.0-beta5",
-                    "datestamp": "1668811504",
+                    "version": "3.0.0-beta1",
+                    "datestamp": "1739955942",
                     "security-coverage": {
                         "status": "not-covered",
                         "message": "Beta releases are not covered by Drupal security advisories."
@@ -3579,7 +3322,7 @@
                 "source": "https://git.drupalcode.org/project/cas_attributes",
                 "issues": "https://www.drupal.org/project/issues/cas_attributes"
             },
-            "published-time": "2022-11-18T22:44:52+00:00"
+            "published-time": "2025-02-19T09:05:38+00:00"
         },
         {
             "name": "drupal/charts",
@@ -3879,94 +3622,6 @@
             "published-time": "2025-08-13T21:04:23+00:00"
         },
         {
-            "name": "drupal/ckeditor",
-            "version": "1.0.2",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/ckeditor.git",
-                "reference": "1.0.2"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/ckeditor-1.0.2.zip",
-                "reference": "1.0.2",
-                "shasum": "fec2ca9ad852a00c7b9584cb6040dc860364c481"
-            },
-            "require": {
-                "drupal/core": "^9.4 || ^10"
-            },
-            "require-dev": {
-                "drupal/classy": "*"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "1.0.2",
-                    "datestamp": "1695740655",
-                    "security-coverage": {
-                        "status": "not-covered",
-                        "message": "Project has not opted into security advisory coverage!"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "hass",
-                    "homepage": "https://www.drupal.org/user/85918"
-                },
-                {
-                    "name": "jcisio",
-                    "homepage": "https://www.drupal.org/user/210762"
-                },
-                {
-                    "name": "Jorrit",
-                    "homepage": "https://www.drupal.org/user/161217"
-                },
-                {
-                    "name": "lauriii",
-                    "homepage": "https://www.drupal.org/user/1078742"
-                },
-                {
-                    "name": "magnus",
-                    "homepage": "https://www.drupal.org/user/73919"
-                },
-                {
-                    "name": "nod_",
-                    "homepage": "https://www.drupal.org/user/598310"
-                },
-                {
-                    "name": "p.wiaderny",
-                    "homepage": "https://www.drupal.org/user/2956619"
-                },
-                {
-                    "name": "vokiel",
-                    "homepage": "https://www.drupal.org/user/2793801"
-                },
-                {
-                    "name": "wim leers",
-                    "homepage": "https://www.drupal.org/user/99777"
-                },
-                {
-                    "name": "wwalc",
-                    "homepage": "https://www.drupal.org/user/184556"
-                },
-                {
-                    "name": "xjm",
-                    "homepage": "https://www.drupal.org/user/65776"
-                }
-            ],
-            "description": "WYSIWYG editing for rich text fields using CKEditor.",
-            "homepage": "https://www.drupal.org/project/ckeditor",
-            "support": {
-                "source": "https://git.drupalcode.org/project/ckeditor"
-            },
-            "published-time": "2023-06-20T11:52:20+00:00"
-        },
-        {
             "name": "drupal/ckeditor5_plugin_pack",
             "version": "1.5.7",
             "source": {
@@ -4102,111 +3757,6 @@
             "published-time": "2026-12-02T15:53:40+00:00"
         },
         {
-            "name": "drupal/ckeditor_bootstrap_table",
-            "version": "1.3.0",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/ckeditor_bootstrap_table.git",
-                "reference": "8.x-1.3"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/ckeditor_bootstrap_table-8.x-1.3.zip",
-                "reference": "8.x-1.3",
-                "shasum": "d462cd3aa8aa62ee45f5d6ae5f0ac21f0e0027c8"
-            },
-            "require": {
-                "drupal/ckeditor": "*",
-                "drupal/core": "^9.3 || ^10"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "8.x-1.3",
-                    "datestamp": "1696864791",
-                    "security-coverage": {
-                        "status": "not-covered",
-                        "message": "Project has not opted into security advisory coverage!"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "majid.ali",
-                    "homepage": "https://www.drupal.org/user/1271330"
-                },
-                {
-                    "name": "shelane",
-                    "homepage": "https://www.drupal.org/user/2674989"
-                }
-            ],
-            "description": "Adds Bootstrap Table to CKEditor",
-            "homepage": "https://www.drupal.org/project/ckeditor_bootstrap_table",
-            "support": {
-                "source": "https://git.drupalcode.org/project/ckeditor_bootstrap_table"
-            },
-            "published-time": "2023-10-09T15:19:38+00:00"
-        },
-        {
-            "name": "drupal/ckeditor_div_manager",
-            "version": "2.1.0",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/ckeditor_div_manager.git",
-                "reference": "2.1.0"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/ckeditor_div_manager-2.1.0.zip",
-                "reference": "2.1.0",
-                "shasum": "c74b52b3ceb872f16fae30e06fef7ba66356b5a4"
-            },
-            "require": {
-                "drupal/core": "^8 || ^9 || ^10"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "2.1.0",
-                    "datestamp": "1690914004",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0+"
-            ],
-            "authors": [
-                {
-                    "name": "Corey Eiseman",
-                    "homepage": "https://www.drupal.org/u/toegristle",
-                    "role": "Maintainer"
-                },
-                {
-                    "name": "toegristle",
-                    "homepage": "https://www.drupal.org/user/1802910"
-                }
-            ],
-            "description": "Adds the Div Container Manager plugin to CKEditor.",
-            "homepage": "https://www.drupal.org/project/ckeditor_div_manager",
-            "keywords": [
-                "Actively maintained",
-                "Content editing experience"
-            ],
-            "support": {
-                "source": "https://cgit.drupalcode.org/ckeditor_div_manager",
-                "issues": "https://www.drupal.org/project/issues/ckeditor_div_manager"
-            },
-            "published-time": "2023-02-17T15:18:01+00:00"
-        },
-        {
             "name": "drupal/ckeditor_link_styles",
             "version": "1.1.0",
             "source": {
@@ -4257,113 +3807,6 @@
                 "issues": "https://www.drupal.org/project/issues/ckeditor_link_styles"
             },
             "published-time": "2024-11-20T03:00:56+00:00"
-        },
-        {
-            "name": "drupal/ckeditor_liststyle",
-            "version": "1.5.0",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/ckeditor_liststyle.git",
-                "reference": "8.x-1.5"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/ckeditor_liststyle-8.x-1.5.zip",
-                "reference": "8.x-1.5",
-                "shasum": "1a98245d21d61352b8cf6ae855de568cb90185d7"
-            },
-            "require": {
-                "drupal/ckeditor": "*",
-                "drupal/core": "^8 || ^9 || ^10"
-            },
-            "suggest": {
-                "ckeditor/liststyle": "*"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "8.x-1.5",
-                    "datestamp": "1691902607",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "Osman Gormus",
-                    "homepage": "https://www.drupal.org/u/osman",
-                    "role": "Maintainer"
-                }
-            ],
-            "description": "This plugin adds numbered list and ordered list properties dialogs (available in context menu) in CKEditor.",
-            "homepage": "http://drupal.org/project/ckeditor_liststyle",
-            "keywords": [
-                "Drupal",
-                "ckeditor",
-                "list",
-                "list-style"
-            ],
-            "support": {
-                "source": "https://git.drupalcode.org/project/ckeditor_liststyle",
-                "issues": "https://www.drupal.org/project/issues/ckeditor_liststyle"
-            },
-            "published-time": "2023-08-13T04:56:32+00:00"
-        },
-        {
-            "name": "drupal/ckeditor_scayt",
-            "version": "1.6.0",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/ckeditor_scayt.git",
-                "reference": "8.x-1.6"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/ckeditor_scayt-8.x-1.6.zip",
-                "reference": "8.x-1.6",
-                "shasum": "ca60d1e2636c69c38162a720ac7d241ebbbe184b"
-            },
-            "require": {
-                "drupal/ckeditor": "*",
-                "drupal/core": "^9.3 || ^10 || ^11"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "8.x-1.6",
-                    "datestamp": "1790117496",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "jannakha",
-                    "homepage": "https://www.drupal.org/user/3085703"
-                },
-                {
-                    "name": "vladimiraus",
-                    "homepage": "https://www.drupal.org/user/673120"
-                }
-            ],
-            "description": "CKEditor spell checker integration.",
-            "homepage": "https://www.drupal.org/project/ckeditor_scayt",
-            "support": {
-                "source": "https://git.drupalcode.org/project/ckeditor_scayt"
-            },
-            "published-time": "2026-09-22T22:51:15+00:00"
         },
         {
             "name": "drupal/clamav",
@@ -7486,65 +6929,6 @@
             "published-time": "2025-08-26T16:17:56+00:00"
         },
         {
-            "name": "drupal/fakeobjects",
-            "version": "1.3.0",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/fakeobjects.git",
-                "reference": "8.x-1.3"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/fakeobjects-8.x-1.3.zip",
-                "reference": "8.x-1.3",
-                "shasum": "3d809e634f334681664e01c57fbff013e18b428e"
-            },
-            "require": {
-                "drupal-ckeditor-libraries-group/fakeobjects": "^4.5.11",
-                "drupal/core": "^8 || ^9 || ^10 || ^11"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "8.x-1.3",
-                    "datestamp": "1740013102",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0+"
-            ],
-            "authors": [
-                {
-                    "name": "Kevin Quillen (kevinquillen)",
-                    "homepage": "https://www.drupal.org/u/kevinquillen",
-                    "role": "Maintainer"
-                },
-                {
-                    "name": "kevinquillen",
-                    "homepage": "https://www.drupal.org/user/317279"
-                },
-                {
-                    "name": "xmacinfo",
-                    "homepage": "https://www.drupal.org/user/12131"
-                }
-            ],
-            "description": "Adds the FakeObjects plugin to CKEditor. This plugin is a utility plugin that is required by certain user-facing CKEditor plugins.",
-            "homepage": "http://drupal.org/project/fakeobjects",
-            "keywords": [
-                "Drupal"
-            ],
-            "support": {
-                "source": "http://cgit.drupalcode.org/fakeobjects",
-                "issues": "http://drupal.org/project/issues/fakeobjects"
-            },
-            "published-time": "2025-02-20T00:51:54+00:00"
-        },
-        {
             "name": "drupal/feeds",
             "version": "3.2.0",
             "source": {
@@ -8583,142 +7967,6 @@
             "published-time": "2026-12-06T18:36:28+00:00"
         },
         {
-            "name": "drupal/gin",
-            "version": "4.1.4",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/gin.git",
-                "reference": "4.1.4"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/gin-4.1.4.zip",
-                "reference": "4.1.4",
-                "shasum": "3dcb347e61f29981dcf2afdcdc9860851d6eee66"
-            },
-            "require": {
-                "drupal/core": "^10.3 || ^11 <11.2",
-                "drupal/gin_toolbar": "^2.0"
-            },
-            "type": "drupal-theme",
-            "extra": {
-                "drupal": {
-                    "version": "4.1.4",
-                    "datestamp": "1791998624",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "scripts": {
-                "phpcs": [
-                    "phpcs -s --runtime-set ignore_warnings_on_exit 1 --runtime-set ignore_errors_on_exit 0 'web/modules/custom'"
-                ]
-            },
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "Sascha Eggenberger (saschaeggi)",
-                    "homepage": "https://www.drupal.org/u/saschaeggi",
-                    "role": "Maintainer"
-                },
-                {
-                    "name": "saschaeggi",
-                    "homepage": "https://www.drupal.org/user/1999056"
-                }
-            ],
-            "description": "For a better Admin and Content Editor Experience.",
-            "homepage": "https://www.drupal.org/project/gin",
-            "keywords": [
-                "Actively maintained"
-            ],
-            "support": {
-                "source": "https://git.drupalcode.org/project/gin",
-                "issues": "https://www.drupal.org/project/issues/gin"
-            },
-            "funding": [
-                {
-                    "type": "github",
-                    "url": "https://github.com/sponsors/saschaeggi"
-                },
-                {
-                    "type": "other",
-                    "url": "https://paypal.me/saschaeggi"
-                }
-            ],
-            "published-time": "2026-10-14T15:16:00+00:00"
-        },
-        {
-            "name": "drupal/gin_toolbar",
-            "version": "2.1.0",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/gin_toolbar.git",
-                "reference": "2.1.0"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/gin_toolbar-2.1.0.zip",
-                "reference": "2.1.0",
-                "shasum": "b312a2dea5379ea5883d92c2a2e5f0499972a083"
-            },
-            "require": {
-                "drupal/core": "^10 || ^11 <11.2",
-                "drupal/toolbar": "*"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "2.1.0",
-                    "datestamp": "1750245881",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0+"
-            ],
-            "authors": [
-                {
-                    "name": "Sascha Eggenberger (saschaeggi)",
-                    "homepage": "https://www.drupal.org/u/saschaeggi",
-                    "role": "Maintainer"
-                },
-                {
-                    "name": "saschaeggi",
-                    "homepage": "https://www.drupal.org/user/1999056"
-                }
-            ],
-            "description": "Gin Toolbar for Frontend use",
-            "homepage": "https://www.drupal.org/project/gin_toolbar",
-            "keywords": [
-                "Administration tools",
-                "Drupal"
-            ],
-            "support": {
-                "source": "http://cgit.drupalcode.org/gin_toolbar",
-                "issues": "https://www.drupal.org/project/issues/gin_toolbar"
-            },
-            "funding": [
-                {
-                    "type": "github",
-                    "url": "https://github.com/sponsors/saschaeggi"
-                },
-                {
-                    "type": "other",
-                    "url": "https://paypal.me/saschaeggi"
-                }
-            ],
-            "published-time": "2025-06-18T11:24:35+00:00"
-        },
-        {
             "name": "drupal/google_analytics",
             "version": "4.0.3",
             "source": {
@@ -8887,30 +8135,42 @@
         },
         {
             "name": "drupal/google_tag",
-            "version": "1.8.0",
+            "version": "2.1.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/google_tag.git",
-                "reference": "8.x-1.8"
+                "reference": "2.1.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/google_tag-8.x-1.8.zip",
-                "reference": "8.x-1.8",
-                "shasum": "13c95050a0d1b19ae1178636b2cc56217073b23e"
+                "url": "https://ftp.drupal.org/files/projects/google_tag-2.1.0.zip",
+                "reference": "2.1.0",
+                "shasum": "73969776df82917d9cfb78f48fbaf0c0e0cb7ee8"
             },
             "require": {
-                "drupal/core": "^8.8 || ^9 || ^10"
+                "drupal/core": "^10.3 || ^11 || ^12"
+            },
+            "require-dev": {
+                "drupal/commerce": "^2.0 || ^3.0",
+                "drupal/commerce_wishlist": "^3.0@beta",
+                "drupal/csp": "^1.0 || ~2.1.1",
+                "drupal/google_analytics": "^4.0",
+                "drupal/search_api": "^1.28.0",
+                "drupal/token": "^1.11.0",
+                "drupal/webform": "^6.0"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "8.x-1.8",
-                    "datestamp": "1738172701",
+                    "version": "2.1.0",
+                    "datestamp": "1794905049",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
                     }
+                },
+                "branch-alias": {
+                    "dev-main": "2.x-dev"
                 }
             },
             "notification-url": "https://packages.drupal.org/8/downloads",
@@ -8939,7 +8199,7 @@
                     "homepage": "https://www.drupal.org/user/240748"
                 }
             ],
-            "description": "Allows your website analytics to be managed using Google Tag Manager.",
+            "description": "Provides support for Google Tag and Google Tag Manager in Drupal.",
             "homepage": "https://www.drupal.org/project/google_tag",
             "keywords": [
                 "Actively maintained",
@@ -8948,7 +8208,7 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/google_tag"
             },
-            "published-time": "2025-01-28T18:49:48+00:00"
+            "published-time": "2026-11-17T05:32:36+00:00"
         },
         {
             "name": "drupal/group",
@@ -13194,29 +12454,32 @@
         },
         {
             "name": "drupal/reroute_email",
-            "version": "2.2.1",
+            "version": "2.3.0-rc2",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/reroute_email.git",
-                "reference": "2.2.1"
+                "reference": "2.3.0-rc2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/reroute_email-2.2.1.zip",
-                "reference": "2.2.1",
-                "shasum": "4dd10cf981fb184cf075399a52dd24cfb2c2605e"
+                "url": "https://ftp.drupal.org/files/projects/reroute_email-2.3.0-rc2.zip",
+                "reference": "2.3.0-rc2",
+                "shasum": "ba990ebfcc62395c818775519ac4080a6eb2f544"
             },
             "require": {
-                "drupal/core": "^9.4 || ^10"
+                "drupal/core": "^10.2 || ^11"
+            },
+            "require-dev": {
+                "drupal/symfony_mailer": "^1.4"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "2.2.1",
-                    "datestamp": "1730150467",
+                    "version": "2.3.0-rc2",
+                    "datestamp": "1730150435",
                     "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
+                        "status": "not-covered",
+                        "message": "RC releases are not covered by Drupal security advisories."
                     }
                 }
             },
@@ -13226,24 +12489,24 @@
             ],
             "authors": [
                 {
-                    "name": "b-prod",
-                    "homepage": "https://www.drupal.org/user/407852"
+                    "name": "Khalid Baheyeldin",
+                    "homepage": "https://www.drupal.org/u/kbahey"
                 },
                 {
-                    "name": "bohart",
-                    "homepage": "https://www.drupal.org/user/289861"
+                    "name": "Devaraj Johnson",
+                    "homepage": "https://www.drupal.org/u/devaraj-johnson"
                 },
                 {
-                    "name": "devaraj johnson",
-                    "homepage": "https://www.drupal.org/user/2698767"
+                    "name": "Randy Fay",
+                    "homepage": "https://www.drupal.org/u/rfay"
                 },
                 {
-                    "name": "dydave",
-                    "homepage": "https://www.drupal.org/user/467284"
+                    "name": "Bohdan Artemchuk",
+                    "homepage": "https://www.drupal.org/u/bohart"
                 },
                 {
-                    "name": "kbahey",
-                    "homepage": "https://www.drupal.org/user/4063"
+                    "name": "Pravin Gaikwad",
+                    "homepage": "https://www.drupal.org/u/rajeshreeputra"
                 },
                 {
                     "name": "rajeshreeputra",
@@ -13267,7 +12530,7 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/reroute_email"
             },
-            "published-time": "2023-10-01T18:56:20+00:00"
+            "published-time": "2024-10-28T21:18:25+00:00"
         },
         {
             "name": "drupal/responsive_preview",
@@ -13663,29 +12926,29 @@
         },
         {
             "name": "drupal/search404",
-            "version": "2.1.2",
+            "version": "2.2.0-rc5",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/search404.git",
-                "reference": "2.1.2"
+                "reference": "2.2.0-rc5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/search404-2.1.2.zip",
-                "reference": "2.1.2",
-                "shasum": "1bd271486856e33a23c394849503477b97fbe25f"
+                "url": "https://ftp.drupal.org/files/projects/search404-2.2.0-rc5.zip",
+                "reference": "2.2.0-rc5",
+                "shasum": "711ad0b2898f4a973aaa16528841aa73e1029344"
             },
             "require": {
-                "drupal/core": "^8 || ^9 || ^10"
+                "drupal/core": "^10.3 || ^11"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "2.1.2",
-                    "datestamp": "1677067806",
+                    "version": "2.2.0-rc5",
+                    "datestamp": "1795783659",
                     "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
+                        "status": "not-covered",
+                        "message": "RC releases are not covered by Drupal security advisories."
                     }
                 }
             },
@@ -13744,7 +13007,7 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/search404"
             },
-            "published-time": "2023-02-22T12:09:45+00:00"
+            "published-time": "2026-11-27T12:47:19+00:00"
         },
         {
             "name": "drupal/search_api",
@@ -15994,58 +15257,6 @@
                 "source": "https://git.drupalcode.org/project/upgrade_status"
             },
             "published-time": "2026-11-15T13:18:43+00:00"
-        },
-        {
-            "name": "drupal/variationcache",
-            "version": "1.5.0",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/variationcache.git",
-                "reference": "8.x-1.5"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/variationcache-8.x-1.5.zip",
-                "reference": "8.x-1.5",
-                "shasum": "6165baee8c6fe5a7773f3499896e8fb464607a32"
-            },
-            "require": {
-                "drupal/core": "^9.5 || ^10"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "8.x-1.5",
-                    "datestamp": "1705485386",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0+"
-            ],
-            "authors": [
-                {
-                    "name": "Kristiaan Van den Eynde",
-                    "homepage": "https://www.drupal.org/u/kristiaanvandeneynde",
-                    "role": "Maintainer"
-                },
-                {
-                    "name": "Brad Jones",
-                    "homepage": "https://www.drupal.org/u/bradjones1",
-                    "role": "Maintainer"
-                }
-            ],
-            "description": "This project provides VariationCache, a redirect-aware caching implementation.",
-            "homepage": "http://drupal.org/project/variationcache",
-            "support": {
-                "source": "https://git.drupalcode.org/project/variationcache",
-                "issues": "https://drupal.org/project/issues/variationcache"
-            },
-            "published-time": "2024-01-17T09:56:10+00:00"
         },
         {
             "name": "drupal/viewfield",
@@ -18643,16 +17854,16 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "7.17.5",
+            "version": "7.18.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "e69909f90dfeee0bd3e170057b18e0e82df030dc"
+                "reference": "fbb22db4a1b4619163a68dc1a7e9ff24efac63f0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/e69909f90dfeee0bd3e170057b18e0e82df030dc",
-                "reference": "e69909f90dfeee0bd3e170057b18e0e82df030dc",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/fbb22db4a1b4619163a68dc1a7e9ff24efac63f0",
+                "reference": "fbb22db4a1b4619163a68dc1a7e9ff24efac63f0",
                 "shasum": ""
             },
             "require": {
@@ -18671,7 +17882,7 @@
                 "bamarni/composer-bin-plugin": "^1.8.2",
                 "ext-curl": "*",
                 "guzzle/client-integration-tests": "3.0.3",
-                "guzzlehttp/test-server": "^0.7",
+                "guzzlehttp/test-server": "^0.8",
                 "php-http/message-factory": "^1.1",
                 "phpunit/phpunit": "^8.5.52 || ^9.6.34",
                 "psr/log": "^1.1 || ^2.0 || ^3.0"
@@ -18751,7 +17962,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/7.17.5"
+                "source": "https://github.com/guzzle/guzzle/tree/7.18.0"
             },
             "funding": [
                 {
@@ -18767,8 +17978,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-09T17:49:47+00:00",
-            "published-time": "2026-12-09T17:58:02+00:00"
+            "time": "2026-12-10T17:25:01+00:00",
+            "published-time": "2026-12-10T17:25:51+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -20345,16 +19556,16 @@
         },
         {
             "name": "leigh-osu/manzanita",
-            "version": "v1.3.0",
+            "version": "v1.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/leigh-osu/manzanita.git",
-                "reference": "35b1ac2dc27f95f070e18d58f019489112a40305"
+                "reference": "5c7221a31987c87abbe272d28d6f54c7df8d08c9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/leigh-osu/manzanita/zipball/35b1ac2dc27f95f070e18d58f019489112a40305",
-                "reference": "35b1ac2dc27f95f070e18d58f019489112a40305",
+                "url": "https://api.github.com/repos/leigh-osu/manzanita/zipball/5c7221a31987c87abbe272d28d6f54c7df8d08c9",
+                "reference": "5c7221a31987c87abbe272d28d6f54c7df8d08c9",
                 "shasum": ""
             },
             "type": "drupal-custom-theme",
@@ -20369,10 +19580,10 @@
             ],
             "description": "Drupal Theme for OSU College of Agricultural Sciences",
             "support": {
-                "source": "https://github.com/leigh-osu/manzanita/tree/v1.3.0",
+                "source": "https://github.com/leigh-osu/manzanita/tree/v1.4.0",
                 "issues": "https://github.com/leigh-osu/manzanita/issues"
             },
-            "time": "2026-12-11T01:00:21+00:00"
+            "time": "2026-12-11T21:59:08+00:00"
         },
         {
             "name": "leigh-osu/osu_beanipm",
@@ -20432,16 +19643,16 @@
         },
         {
             "name": "leigh-osu/osu_cas_multisite",
-            "version": "v1.42.0",
+            "version": "v1.42.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/leigh-osu/osu_cas_multisite.git",
-                "reference": "27cd2025b10210f332171a9b663eda4498b7ba2e"
+                "reference": "8484a4c62db200fdab2bdaa43854e8757823bfce"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/leigh-osu/osu_cas_multisite/zipball/27cd2025b10210f332171a9b663eda4498b7ba2e",
-                "reference": "27cd2025b10210f332171a9b663eda4498b7ba2e",
+                "url": "https://api.github.com/repos/leigh-osu/osu_cas_multisite/zipball/8484a4c62db200fdab2bdaa43854e8757823bfce",
+                "reference": "8484a4c62db200fdab2bdaa43854e8757823bfce",
                 "shasum": ""
             },
             "require": {
@@ -20450,10 +19661,10 @@
             "type": "drupal-custom-module",
             "description": "Shared helpers and theming for the OSU CAS multisite platform; the osu_cas_multisite_degrees submodule carries the degree fact sheet rendering.",
             "support": {
-                "source": "https://github.com/leigh-osu/osu_cas_multisite/tree/v1.42.0",
+                "source": "https://github.com/leigh-osu/osu_cas_multisite/tree/v1.42.1",
                 "issues": "https://github.com/leigh-osu/osu_cas_multisite/issues"
             },
-            "time": "2026-12-11T05:27:27+00:00"
+            "time": "2026-12-11T20:55:30+00:00"
         },
         {
             "name": "leigh-osu/osu_cas_site_sync",
@@ -20514,20 +19725,23 @@
         },
         {
             "name": "leigh-osu/osu_endophyte",
-            "version": "v2.1.1",
+            "version": "v2.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/leigh-osu/osu_endophyte.git",
-                "reference": "c8c275efa49a060ca16b93489af0590c6e7b7104"
+                "reference": "a73dfb04054ffdbd1c5e375e51768406269defa9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/leigh-osu/osu_endophyte/zipball/c8c275efa49a060ca16b93489af0590c6e7b7104",
-                "reference": "c8c275efa49a060ca16b93489af0590c6e7b7104",
+                "url": "https://api.github.com/repos/leigh-osu/osu_endophyte/zipball/a73dfb04054ffdbd1c5e375e51768406269defa9",
+                "reference": "a73dfb04054ffdbd1c5e375e51768406269defa9",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.1"
+                "drupal/core": "^10.3 || ^11",
+                "mpdf/mpdf": "^8.2",
+                "php": ">=8.3",
+                "tecnickcom/tc-lib-barcode": "^2.1"
             },
             "type": "drupal-custom-module",
             "license": [
@@ -20541,10 +19755,10 @@
             ],
             "description": "Sample workflow, test certificates and lab statistics for the OSU Endophyte Service Lab.",
             "support": {
-                "source": "https://github.com/leigh-osu/osu_endophyte/tree/v2.1.1",
+                "source": "https://github.com/leigh-osu/osu_endophyte/tree/v2.3.0",
                 "issues": "https://github.com/leigh-osu/osu_endophyte/issues"
             },
-            "time": "2026-08-21T01:27:38+00:00"
+            "time": "2026-12-11T22:08:47+00:00"
         },
         {
             "name": "leigh-osu/osu_landscapeplants",
@@ -20630,6 +19844,34 @@
                 "issues": "https://github.com/leigh-osu/osu_migrations_mmi/issues"
             },
             "time": "2026-12-02T00:08:05+00:00"
+        },
+        {
+            "name": "leigh-osu/osu_panorama",
+            "version": "v1.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/leigh-osu/osu_panorama.git",
+                "reference": "9bdf90e46ade1187ca99783fff86810ab061bfa2"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/leigh-osu/osu_panorama/zipball/9bdf90e46ade1187ca99783fff86810ab061bfa2",
+                "reference": "9bdf90e46ade1187ca99783fff86810ab061bfa2",
+                "shasum": ""
+            },
+            "require": {
+                "drupal/core": "^10 || ^11"
+            },
+            "type": "drupal-custom-module",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "description": "Rangeland Workgroup Panoramas site styling on top of the Manzanita theme.",
+            "support": {
+                "source": "https://github.com/leigh-osu/osu_panorama/tree/v1.0.0",
+                "issues": "https://github.com/leigh-osu/osu_panorama/issues"
+            },
+            "time": "2026-12-11T21:07:55+00:00"
         },
         {
             "name": "leigh-osu/osu_progress",
@@ -22360,38 +21602,6 @@
                 "issues": "https://github.com/osu-wams/osu_bootstrap_layout_builder/issues"
             },
             "time": "2024-08-30T22:23:56+00:00"
-        },
-        {
-            "name": "osu-wams/osu_ckeditor_plugins",
-            "version": "1.1.4",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/osu-wams/osu_ckeditor_plugins.git",
-                "reference": "007b5e931c362fe75e2e6d1db30198b3adb7b26f"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/osu-wams/osu_ckeditor_plugins/zipball/007b5e931c362fe75e2e6d1db30198b3adb7b26f",
-                "reference": "007b5e931c362fe75e2e6d1db30198b3adb7b26f",
-                "shasum": ""
-            },
-            "type": "drupal-custom-module",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "Matthew Brabham",
-                    "email": "matthew.brabham@oregonstate.edu"
-                }
-            ],
-            "description": "CKEditor Plugins for OSU Drupal",
-            "support": {
-                "source": "https://github.com/osu-wams/osu_ckeditor_plugins/tree/1.1.4",
-                "issues": "https://github.com/osu-wams/osu_ckeditor_plugins/issues"
-            },
-            "abandoned": true,
-            "time": "2024-09-10T20:43:28+00:00"
         },
         {
             "name": "osu-wams/osu_custom_blocks",
@@ -29454,63 +28664,6 @@
             "published-time": "2026-10-13T09:53:23+00:00"
         },
         {
-            "name": "drupal/ckeditor5_dev",
-            "version": "1.0.3",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/ckeditor5_dev.git",
-                "reference": "1.0.3"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/ckeditor5_dev-1.0.3.zip",
-                "reference": "1.0.3",
-                "shasum": "840390d0e8cebef30176d1c6060ad686fea06f4e"
-            },
-            "require": {
-                "drupal/core": "^9 || ^10"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "1.0.3",
-                    "datestamp": "1669111315",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "bnjmnm",
-                    "homepage": "https://www.drupal.org/user/2369194"
-                },
-                {
-                    "name": "lauriii",
-                    "homepage": "https://www.drupal.org/user/1078742"
-                },
-                {
-                    "name": "smustgrave",
-                    "homepage": "https://www.drupal.org/user/3252890"
-                },
-                {
-                    "name": "wim leers",
-                    "homepage": "https://www.drupal.org/user/99777"
-                }
-            ],
-            "description": "Enables the CKEditor 5 Inspector and provides testing helpers.",
-            "homepage": "https://www.drupal.org/project/ckeditor5_dev",
-            "support": {
-                "source": "https://git.drupalcode.org/project/ckeditor5_dev"
-            },
-            "published-time": "2022-11-21T16:02:05+00:00"
-        },
-        {
             "name": "drupal/coder",
             "version": "8.3.31",
             "source": {
@@ -29829,73 +28982,6 @@
             "published-time": "2026-01-10T19:06:59+00:00"
         },
         {
-            "name": "drupal/tracer",
-            "version": "1.0.4",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/tracer.git",
-                "reference": "1.0.4"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/tracer-1.0.4.zip",
-                "reference": "1.0.4",
-                "shasum": "7988dfc960487a163aa9dbd8b86d4d9f06bc7135"
-            },
-            "require": {
-                "drupal/core": "^10",
-                "php": "^8.1.0"
-            },
-            "require-dev": {
-                "drupal/webprofiler": "^10.1",
-                "mglaman/phpstan-drupal": "^1.1",
-                "phpstan/extension-installer": "^1.3",
-                "phpstan/phpstan": "^1.11",
-                "phpstan/phpstan-deprecation-rules": "*",
-                "phpstan/phpstan-strict-rules": "^1.5",
-                "previousnext/coding-standard": "^1.0"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "1.0.4",
-                    "datestamp": "1723457571",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0"
-            ],
-            "authors": [
-                {
-                    "name": "Luca Lusso",
-                    "homepage": "https://www.drupal.org/user/138068",
-                    "email": "lussoluca@gmail.com",
-                    "role": "Project Lead"
-                },
-                {
-                    "name": "See contributors",
-                    "homepage": "https://www.drupal.org/node/3272162/committers",
-                    "role": "Developer"
-                }
-            ],
-            "description": "Tracer API replaces some of the Core's services with a traceable version.",
-            "homepage": "https://drupal.org/project/tracer",
-            "keywords": [
-                "Actively maintained",
-                "Developer tools"
-            ],
-            "support": {
-                "source": "https://git.drupalcode.org/project/tracer",
-                "issues": "https://drupal.org/project/issues/tracer"
-            },
-            "published-time": "2024-08-12T10:12:47+00:00"
-        },
-        {
             "name": "drupal/twig_vardumper",
             "version": "3.2.1",
             "source": {
@@ -29947,83 +29033,6 @@
                 "issues": "https://www.drupal.org/project/issues/twig_vardumper"
             },
             "published-time": "2026-08-18T20:09:25+00:00"
-        },
-        {
-            "name": "drupal/webprofiler",
-            "version": "10.3.1",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/webprofiler.git",
-                "reference": "10.3.1"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/webprofiler-10.3.1.zip",
-                "reference": "10.3.1",
-                "shasum": "e934387176b624972da7d2952c27c0d5438ab5f7"
-            },
-            "require": {
-                "drupal/core": ">=10.1.2, <11",
-                "drupal/devel": "^5.0",
-                "drupal/tracer": "^1.0",
-                "league/commonmark": "~2.4",
-                "nikic/php-parser": "^5.0 || ^4.18",
-                "php": ">=8.1.0",
-                "scrivo/highlight.php": "^9.18",
-                "symfony/stopwatch": "^6 || ^7",
-                "symfony/var-dumper": "^6 || ^7"
-            },
-            "require-dev": {
-                "drupal/monolog": "^3.0",
-                "drush/drush": "^12",
-                "mglaman/phpstan-drupal": "^1.1",
-                "mockery/mockery": "^1.5",
-                "phpstan/extension-installer": "^1.3",
-                "phpstan/phpstan": "^1.11",
-                "phpstan/phpstan-deprecation-rules": "*",
-                "phpstan/phpstan-phpunit": "1.4.x-dev",
-                "phpstan/phpstan-strict-rules": "^1.5",
-                "phpunit/phpunit": ">=9",
-                "previousnext/coding-standard": "^1.0"
-            },
-            "type": "drupal-module",
-            "extra": {
-                "drupal": {
-                    "version": "10.3.1",
-                    "datestamp": "1748345232",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "Luca Lusso",
-                    "homepage": "https://www.drupal.org/user/436000",
-                    "email": "lussoluca@gmail.com"
-                },
-                {
-                    "name": "drupalspoons",
-                    "homepage": "https://www.drupal.org/user/3647684"
-                },
-                {
-                    "name": "lussoluca",
-                    "homepage": "https://www.drupal.org/user/138068"
-                }
-            ],
-            "description": "Extract, collect, store and display profiling information for Drupal.",
-            "homepage": "https://www.drupal.org/project/webprofiler",
-            "support": {
-                "source": "https://gitlab.com/drupalspoons/webprofiler",
-                "issues": "https://gitlab.com/drupalspoons/webprofiler/-/issues",
-                "slack": "https://app.slack.com/client/T06GX3JTS/C034XBTCHV0"
-            },
-            "published-time": "2025-05-27T11:27:02+00:00"
         },
         {
             "name": "google/protobuf",
@@ -30200,197 +29209,6 @@
             ],
             "time": "2025-10-27T09:03:17+00:00",
             "published-time": "2025-10-27T09:04:08+00:00"
-        },
-        {
-            "name": "league/commonmark",
-            "version": "2.10.11",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/thephpleague/commonmark.git",
-                "reference": "6b3e51fc89ef73ae5f0178ebe4e426492c230c07"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/6b3e51fc89ef73ae5f0178ebe4e426492c230c07",
-                "reference": "6b3e51fc89ef73ae5f0178ebe4e426492c230c07",
-                "shasum": ""
-            },
-            "require": {
-                "ext-mbstring": "*",
-                "league/config": "^1.1.1",
-                "php": "^7.4 || ^8.0",
-                "psr/event-dispatcher": "^1.0",
-                "symfony/deprecation-contracts": "^2.1 || ^3.0",
-                "symfony/polyfill-php80": "^1.16"
-            },
-            "require-dev": {
-                "cebe/markdown": "^1.0",
-                "commonmark/cmark": "0.31.1",
-                "commonmark/commonmark.js": "0.31.1",
-                "composer/package-versions-deprecated": "^1.8",
-                "embed/embed": "^4.4",
-                "erusev/parsedown": "^1.0",
-                "ext-json": "*",
-                "github/gfm": "0.29.0",
-                "michelf/php-markdown": "^1.4 || ^2.0",
-                "nyholm/psr7": "^1.5",
-                "phpstan/phpstan": "^2.0.0",
-                "phpunit/phpunit": "^9.5.21 || ^10.5.9 || ^11.0.0 || ^12.0.0 || ^13.0.0",
-                "scrutinizer/ocular": "^1.8.1",
-                "symfony/finder": "^5.3 | ^6.0 | ^7.0 || ^8.0",
-                "symfony/process": "^5.4 | ^6.0 | ^7.0 || ^8.0",
-                "symfony/yaml": "^2.3 | ^3.0 | ^4.0 | ^5.0 | ^6.0 | ^7.0 || ^8.0",
-                "unleashedtech/php-coding-standard": "^3.1.1",
-                "vimeo/psalm": "^4.24.0 || ^5.0.0 || ^6.0.0"
-            },
-            "suggest": {
-                "symfony/yaml": "v2.3+ required if using the Front Matter extension"
-            },
-            "type": "library",
-            "extra": {
-                "branch-alias": {
-                    "dev-main": "2.11-dev"
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "League\\CommonMark\\": "src"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "BSD-3-Clause"
-            ],
-            "authors": [
-                {
-                    "name": "Colin O'Dell",
-                    "email": "colinodell@gmail.com",
-                    "homepage": "https://www.colinodell.com",
-                    "role": "Lead Developer"
-                }
-            ],
-            "description": "Highly-extensible PHP Markdown parser which fully supports the CommonMark spec and GitHub-Flavored Markdown (GFM)",
-            "homepage": "https://commonmark.thephpleague.com",
-            "keywords": [
-                "commonmark",
-                "flavored",
-                "gfm",
-                "github",
-                "github-flavored",
-                "markdown",
-                "md",
-                "parser"
-            ],
-            "support": {
-                "docs": "https://commonmark.thephpleague.com/",
-                "forum": "https://github.com/thephpleague/commonmark/discussions",
-                "issues": "https://github.com/thephpleague/commonmark/issues",
-                "rss": "https://github.com/thephpleague/commonmark/releases.atom",
-                "source": "https://github.com/thephpleague/commonmark"
-            },
-            "funding": [
-                {
-                    "url": "https://www.colinodell.com/sponsor",
-                    "type": "custom"
-                },
-                {
-                    "url": "https://www.paypal.me/colinpodell/10.00",
-                    "type": "custom"
-                },
-                {
-                    "url": "https://github.com/colinodell",
-                    "type": "github"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/league/commonmark",
-                    "type": "tidelift"
-                }
-            ],
-            "time": "2026-12-01T12:13:14+00:00",
-            "published-time": "2026-12-01T12:13:25+00:00"
-        },
-        {
-            "name": "league/config",
-            "version": "v1.2.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/thephpleague/config.git",
-                "reference": "754b3604fb2984c71f4af4a9cbe7b57f346ec1f3"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/config/zipball/754b3604fb2984c71f4af4a9cbe7b57f346ec1f3",
-                "reference": "754b3604fb2984c71f4af4a9cbe7b57f346ec1f3",
-                "shasum": ""
-            },
-            "require": {
-                "dflydev/dot-access-data": "^3.0.1",
-                "nette/schema": "^1.2",
-                "php": "^7.4 || ^8.0"
-            },
-            "require-dev": {
-                "phpstan/phpstan": "^1.8.2",
-                "phpunit/phpunit": "^9.5.5",
-                "scrutinizer/ocular": "^1.8.1",
-                "unleashedtech/php-coding-standard": "^3.1",
-                "vimeo/psalm": "^4.7.3"
-            },
-            "type": "library",
-            "extra": {
-                "branch-alias": {
-                    "dev-main": "1.2-dev"
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "League\\Config\\": "src"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "BSD-3-Clause"
-            ],
-            "authors": [
-                {
-                    "name": "Colin O'Dell",
-                    "email": "colinodell@gmail.com",
-                    "homepage": "https://www.colinodell.com",
-                    "role": "Lead Developer"
-                }
-            ],
-            "description": "Define configuration arrays with strict schemas and access values with dot notation",
-            "homepage": "https://config.thephpleague.com",
-            "keywords": [
-                "array",
-                "config",
-                "configuration",
-                "dot",
-                "dot-access",
-                "nested",
-                "schema"
-            ],
-            "support": {
-                "docs": "https://config.thephpleague.com/",
-                "issues": "https://github.com/thephpleague/config/issues",
-                "rss": "https://github.com/thephpleague/config/releases.atom",
-                "source": "https://github.com/thephpleague/config"
-            },
-            "funding": [
-                {
-                    "url": "https://www.colinodell.com/sponsor",
-                    "type": "custom"
-                },
-                {
-                    "url": "https://www.paypal.me/colinpodell/10.00",
-                    "type": "custom"
-                },
-                {
-                    "url": "https://github.com/colinodell",
-                    "type": "github"
-                }
-            ],
-            "time": "2022-12-11T20:36:23+00:00",
-            "published-time": "2022-12-11T20:36:45+00:00"
         },
         {
             "name": "lullabot/mink-selenium2-driver",
@@ -30619,166 +29437,6 @@
             },
             "time": "2024-08-29T18:43:31+00:00",
             "published-time": "2024-08-29T18:46:25+00:00"
-        },
-        {
-            "name": "nette/schema",
-            "version": "v1.4.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/nette/schema.git",
-                "reference": "af9fa8a86bfca9b02b10346220db26e62ef942ec"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/nette/schema/zipball/af9fa8a86bfca9b02b10346220db26e62ef942ec",
-                "reference": "af9fa8a86bfca9b02b10346220db26e62ef942ec",
-                "shasum": ""
-            },
-            "require": {
-                "nette/utils": "^4.0",
-                "php": "8.1 - 8.6"
-            },
-            "require-dev": {
-                "nette/phpstan-rules": "^1.0.7",
-                "nette/tester": "^2.6",
-                "phpstan/extension-installer": "^1.4@stable",
-                "phpstan/phpstan": "^2.3@stable",
-                "tracy/tracy": "^2.8"
-            },
-            "type": "library",
-            "extra": {
-                "branch-alias": {
-                    "dev-master": "1.4-dev"
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "Nette\\": "src"
-                },
-                "classmap": [
-                    "src/"
-                ]
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "BSD-3-Clause",
-                "GPL-2.0-only",
-                "GPL-3.0-only"
-            ],
-            "authors": [
-                {
-                    "name": "David Grudl",
-                    "homepage": "https://davidgrudl.com"
-                }
-            ],
-            "description": "📐 Nette Schema: validates and normalizes data such as configuration or API input against a schema described in a few readable lines of PHP, with precise error messages.",
-            "homepage": "https://doc.nette.org/schema",
-            "keywords": [
-                "configuration",
-                "data validation",
-                "nette",
-                "normalization",
-                "schema",
-                "validation"
-            ],
-            "support": {
-                "issues": "https://github.com/nette/schema/issues",
-                "source": "https://github.com/nette/schema/tree/v1.4.0"
-            },
-            "time": "2026-10-22T02:12:50+00:00",
-            "published-time": "2026-10-22T02:14:45+00:00"
-        },
-        {
-            "name": "nette/utils",
-            "version": "v4.1.6",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/nette/utils.git",
-                "reference": "6bf24518accf32cf845bca305e0b92078700fd01"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/nette/utils/zipball/6bf24518accf32cf845bca305e0b92078700fd01",
-                "reference": "6bf24518accf32cf845bca305e0b92078700fd01",
-                "shasum": ""
-            },
-            "require": {
-                "php": "8.2 - 8.6"
-            },
-            "conflict": {
-                "nette/finder": "<3",
-                "nette/schema": "<1.2.2"
-            },
-            "require-dev": {
-                "jetbrains/phpstorm-attributes": "^1.2",
-                "nette/phpstan-rules": "^1.0",
-                "nette/tester": "^2.5",
-                "phpstan/extension-installer": "^1.4@stable",
-                "phpstan/phpstan": "^2.1@stable",
-                "tracy/tracy": "^2.9"
-            },
-            "suggest": {
-                "ext-gd": "to use Image",
-                "ext-iconv": "to use Strings::chr(), ord() and reverse()",
-                "ext-intl": "to use Strings::webalize(), toAscii(), normalize() and compare()",
-                "ext-json": "to use Nette\\Utils\\Json",
-                "ext-mbstring": "to use Strings::lower() etc...",
-                "ext-tokenizer": "to use Nette\\Utils\\Reflection::getUseStatements()"
-            },
-            "type": "library",
-            "extra": {
-                "branch-alias": {
-                    "dev-master": "4.1-dev"
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "Nette\\": "src"
-                },
-                "classmap": [
-                    "src/"
-                ]
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "BSD-3-Clause",
-                "GPL-2.0-only",
-                "GPL-3.0-only"
-            ],
-            "authors": [
-                {
-                    "name": "David Grudl",
-                    "homepage": "https://davidgrudl.com"
-                },
-                {
-                    "name": "Nette Community",
-                    "homepage": "https://nette.org/contributors"
-                }
-            ],
-            "description": "🛠  Nette Utils: lightweight utilities for string & array manipulation, image handling, safe JSON encoding/decoding, validation, slug or strong password generating etc.",
-            "homepage": "https://nette.org",
-            "keywords": [
-                "array",
-                "core",
-                "datetime",
-                "images",
-                "json",
-                "nette",
-                "paginator",
-                "password",
-                "slugify",
-                "string",
-                "unicode",
-                "utf-8",
-                "utility",
-                "validation"
-            ],
-            "support": {
-                "issues": "https://github.com/nette/utils/issues",
-                "source": "https://github.com/nette/utils/tree/v4.1.6"
-            },
-            "time": "2026-10-20T17:07:56+00:00",
-            "published-time": "2026-10-20T17:48:30+00:00"
         },
         {
             "name": "npm-asset/d3",
@@ -32839,85 +31497,6 @@
             "published-time": "2025-08-19T19:13:36+00:00"
         },
         {
-            "name": "scrivo/highlight.php",
-            "version": "v9.18.1.10",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/scrivo/highlight.php.git",
-                "reference": "850f4b44697a2552e892ffe71490ba2733c2fc6e"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/scrivo/highlight.php/zipball/850f4b44697a2552e892ffe71490ba2733c2fc6e",
-                "reference": "850f4b44697a2552e892ffe71490ba2733c2fc6e",
-                "shasum": ""
-            },
-            "require": {
-                "ext-json": "*",
-                "php": ">=5.4"
-            },
-            "require-dev": {
-                "phpunit/phpunit": "^4.8|^5.7",
-                "sabberworm/php-css-parser": "^8.3",
-                "symfony/finder": "^2.8|^3.4|^5.4",
-                "symfony/var-dumper": "^2.8|^3.4|^5.4"
-            },
-            "suggest": {
-                "ext-mbstring": "Allows highlighting code with unicode characters and supports language with unicode keywords"
-            },
-            "type": "library",
-            "autoload": {
-                "files": [
-                    "HighlightUtilities/functions.php"
-                ],
-                "psr-0": {
-                    "Highlight\\": "",
-                    "HighlightUtilities\\": ""
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "BSD-3-Clause"
-            ],
-            "authors": [
-                {
-                    "name": "Geert Bergman",
-                    "homepage": "http://www.scrivo.org/",
-                    "role": "Project Author"
-                },
-                {
-                    "name": "Vladimir Jimenez",
-                    "homepage": "https://allejo.io",
-                    "role": "Maintainer"
-                },
-                {
-                    "name": "Martin Folkers",
-                    "homepage": "https://twobrain.io",
-                    "role": "Contributor"
-                }
-            ],
-            "description": "Server side syntax highlighter that supports 185 languages. It's a PHP port of highlight.js",
-            "keywords": [
-                "code",
-                "highlight",
-                "highlight.js",
-                "highlight.php",
-                "syntax"
-            ],
-            "support": {
-                "issues": "https://github.com/scrivo/highlight.php/issues",
-                "source": "https://github.com/scrivo/highlight.php"
-            },
-            "funding": [
-                {
-                    "url": "https://github.com/allejo",
-                    "type": "github"
-                }
-            ],
-            "time": "2022-12-17T21:53:22+00:00",
-            "published-time": "2022-12-17T21:54:17+00:00"
-        },
-        {
             "name": "sebastian/cli-parser",
             "version": "1.0.2",
             "source": {
@@ -34724,73 +33303,6 @@
             "published-time": "2026-04-26T14:44:49+00:00"
         },
         {
-            "name": "symfony/stopwatch",
-            "version": "v7.4.25",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/symfony/stopwatch.git",
-                "reference": "206e421a5e353b3bdf78b1b88b9225b3017f3f1c"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/symfony/stopwatch/zipball/206e421a5e353b3bdf78b1b88b9225b3017f3f1c",
-                "reference": "206e421a5e353b3bdf78b1b88b9225b3017f3f1c",
-                "shasum": ""
-            },
-            "require": {
-                "php": ">=8.2",
-                "symfony/service-contracts": "^2.5|^3"
-            },
-            "type": "library",
-            "autoload": {
-                "psr-4": {
-                    "Symfony\\Component\\Stopwatch\\": ""
-                },
-                "exclude-from-classmap": [
-                    "/Tests/"
-                ]
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Fabien Potencier",
-                    "email": "fabien@symfony.com"
-                },
-                {
-                    "name": "Symfony Community",
-                    "homepage": "https://symfony.com/contributors"
-                }
-            ],
-            "description": "Provides a way to profile code",
-            "homepage": "https://symfony.com",
-            "support": {
-                "source": "https://github.com/symfony/stopwatch/tree/v7.4.25"
-            },
-            "funding": [
-                {
-                    "url": "https://symfony.com/sponsor",
-                    "type": "custom"
-                },
-                {
-                    "url": "https://github.com/fabpot",
-                    "type": "github"
-                },
-                {
-                    "url": "https://github.com/nicolas-grekas",
-                    "type": "github"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
-                    "type": "tidelift"
-                }
-            ],
-            "time": "2026-11-27T08:52:53+00:00",
-            "published-time": "2026-11-27T14:43:05+00:00"
-        },
-        {
             "name": "tbachert/spi",
             "version": "v1.0.5",
             "source": {
@@ -34965,7 +33477,6 @@
     "aliases": [],
     "minimum-stability": "stable",
     "stability-flags": {
-        "drupal/cas": 10,
         "drupal/cas_attributes": 10,
         "drupal/config_split": 5,
         "drupal/default_content": 15,
@@ -34981,6 +33492,8 @@
         "drupal/layout_library": 10,
         "drupal/multiselect": 10,
         "drupal/node_revision_delete": 15,
+        "drupal/reroute_email": 5,
+        "drupal/search404": 10,
         "drupal/shurly": 10,
         "drupal/tamper": 15,
         "drupal/tb_megamenu": 15,

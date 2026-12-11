@@ -1,0 +1,21 @@
+uuid: b8a40f6d-abab-400e-a59f-a51a909787ac
+langcode: en
+status: true
+dependencies:
+  module:
+    - masquerade
+  theme:
+    - manzanita
+id: manzanita_masquerade
+theme: manzanita
+region: pre_footer
+weight: 0
+provider: null
+plugin: masquerade
+settings:
+  id: masquerade
+  label: Masquerade
+  label_display: '0'
+  provider: masquerade
+  show_unmasquerade_link: true
+visibility: {  }

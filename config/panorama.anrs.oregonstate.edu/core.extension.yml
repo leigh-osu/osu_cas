@@ -12,7 +12,9 @@ module:
   contact: 0
   contextual: 0
   ctools: 0
+  date_ap_style: 0
   datetime: 0
+  datetime_range: 0
   dblog: 0
   dynamic_page_cache: 0
   editor: 0
@@ -34,6 +36,7 @@ module:
   mysql: 0
   node: 0
   options: 0
+  osu_panorama: 0
   page_cache: 0
   password_policy_character_types: 0
   password_policy_characters: 0
@@ -67,6 +70,6 @@ module:
 theme:
   claro: 0
   stable9: 0
-  bootstrap5: 0
-  cas_larch: 0
+  madrone: 0
+  manzanita: 0
 profile: standard

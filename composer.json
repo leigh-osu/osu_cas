@@ -14,21 +14,6 @@
             "url": "https://packages.drupal.org/8"
         },
         {
-            "type": "package",
-            "package": {
-                "name": "ckeditor/indentblock",
-                "version": "4.18.0",
-                "type": "drupal-library",
-                "dist": {
-                    "url": "vendored/ckeditor/indentblock",
-                    "type": "path"
-                },
-                "transport-options": {
-                    "symlink": false
-                }
-            }
-        },
-        {
             "type": "composer",
             "url": "https://asset-packagist.org"
         },
@@ -55,10 +40,6 @@
         {
             "type": "vcs",
             "url": "https://github.com/osu-wams/osu_bootstrap_layout_builder"
-        },
-        {
-            "type": "vcs",
-            "url": "https://github.com/osu-wams/osu_ckeditor_plugins.git"
         },
         {
             "type": "vcs",
@@ -194,6 +175,10 @@
         },
         {
             "type": "vcs",
+            "url": "https://github.com/leigh-osu/osu_panorama.git"
+        },
+        {
+            "type": "vcs",
             "url": "https://github.com/leigh-osu/cas_larch.git"
         },
         {
@@ -284,36 +269,6 @@
         {
             "type": "package",
             "package": {
-                "name": "ckeditor/link",
-                "version": "4.16.0",
-                "type": "drupal-library",
-                "dist": {
-                    "url": "vendored/ckeditor/link",
-                    "type": "path"
-                },
-                "transport-options": {
-                    "symlink": false
-                }
-            }
-        },
-        {
-            "type": "package",
-            "package": {
-                "name": "ckeditor/fakeobjects",
-                "version": "4.16.0",
-                "type": "drupal-library",
-                "dist": {
-                    "url": "vendored/ckeditor/fakeobjects",
-                    "type": "path"
-                },
-                "transport-options": {
-                    "symlink": false
-                }
-            }
-        },
-        {
-            "type": "package",
-            "package": {
                 "name": "leongersen/nouislider",
                 "version": "15.5.1",
                 "type": "drupal-library",
@@ -325,21 +280,6 @@
                     "type": "tar"
                 },
                 "license": "MIT"
-            }
-        },
-        {
-            "type": "package",
-            "package": {
-                "name": "ckeditor/liststyle",
-                "version": "4.17.1",
-                "type": "ckeditor-plugin",
-                "dist": {
-                    "url": "vendored/ckeditor/liststyle",
-                    "type": "path"
-                },
-                "transport-options": {
-                    "symlink": false
-                }
             }
         },
         {
@@ -679,22 +619,14 @@
     "require": {
         "bower-asset/colorbox": "^1.6",
         "choices/choices": "11.0.2",
-        "ckeditor/fakeobjects": "4.16.0",
-        "ckeditor/indentblock": "4.18.0",
-        "ckeditor/link": "4.16.0",
-        "ckeditor/liststyle": "^4.17",
         "codemirror/codemirror": "5.65.12",
         "composer/installers": "^2.2",
         "cweagans/composer-patches": "^1.6",
-        "drupal-ckeditor-libraries-group/codesnippet": "^4.17",
-        "drupal-ckeditor-libraries-group/div": "^4.17",
-        "drupal-ckeditor-libraries-group/liststyle": "^4.22",
         "drupal/acquia_connector": "^4.0",
         "drupal/acquia_purge": "^1.5",
         "drupal/address": "^2.0",
         "drupal/addtoany": "^2.0",
         "drupal/admin_toolbar": "^3.0",
-        "drupal/anchor_link": "^2.7",
         "drupal/antibot": "^2.0",
         "drupal/asset_injector": "^2.6",
         "drupal/auto_entitylabel": "^3.0",
@@ -711,18 +643,14 @@
         "drupal/bootstrap_layout_builder": "^2.2",
         "drupal/button_link": "^2.0",
         "drupal/captcha": "^2.0",
-        "drupal/cas": "^2.0@beta",
-        "drupal/cas_attributes": "^2.0@beta",
+        "drupal/cas": "^3.1",
+        "drupal/cas_attributes": "^3.0@beta",
         "drupal/charts": "^5.0",
         "drupal/charts_apexcharts": "^1.0",
         "drupal/charts_highcharts_drilldown": "^1.0",
         "drupal/charts_highcharts_maps": "^1.0",
         "drupal/ckeditor5_plugin_pack": "^1.2",
-        "drupal/ckeditor_bootstrap_table": "^1.3",
-        "drupal/ckeditor_div_manager": "^2.1",
         "drupal/ckeditor_link_styles": "^1.1",
-        "drupal/ckeditor_liststyle": "^1.4",
-        "drupal/ckeditor_scayt": "^1.5",
         "drupal/clamav": "^2.1",
         "drupal/coffee": "^2.0",
         "drupal/colorbox": "^2.0",
@@ -772,11 +700,9 @@
         "drupal/fpa": "^4.0",
         "drupal/fullcalendar_view": "^5.1",
         "drupal/geofield": "^10.3.5",
-        "drupal/gin": "^4.0",
-        "drupal/gin_toolbar": "^2.0",
         "drupal/google_analytics": "^4.0",
         "drupal/google_cse": "^5.0",
-        "drupal/google_tag": "^1.5",
+        "drupal/google_tag": "^2.1",
         "drupal/group": "^2.0",
         "drupal/group_content_menu": "^2",
         "drupal/honeypot": "^2.1",
@@ -833,14 +759,14 @@
         "drupal/readonlymode": "^1.4",
         "drupal/recaptcha": "^3.1",
         "drupal/redirect": "^1.6",
-        "drupal/reroute_email": "^2.2",
+        "drupal/reroute_email": "^2.3@RC",
         "drupal/responsive_preview": "^2.0",
         "drupal/responsive_table_filter": "^2.0",
         "drupal/rules": "^4.0",
         "drupal/scheduler": "^2.0",
         "drupal/scheduler_content_moderation_integration": "^3.0",
         "drupal/schema_metatag": "^3",
-        "drupal/search404": "^2.1",
+        "drupal/search404": "^2.2@beta",
         "drupal/search_api": "^1.41",
         "drupal/seckit": "^2.0",
         "drupal/section_library": "^1.2",
@@ -872,7 +798,6 @@
         "drupal/twig_tweak": "^3.1",
         "drupal/ui_patterns": "^2.0",
         "drupal/upgrade_status": "^4.0",
-        "drupal/variationcache": "*",
         "drupal/viewfield": "^3@beta",
         "drupal/views_aggregator": "^2.0",
         "drupal/views_ajax_history": "^1.6",
@@ -923,10 +848,11 @@
         "leigh-osu/osu_cas_multisite": "^1.0",
         "leigh-osu/osu_cas_site_sync": "^1.0",
         "leigh-osu/osu_digital_measures": "^1.0",
-        "leigh-osu/osu_endophyte": "^2.1",
+        "leigh-osu/osu_endophyte": "^2.3",
         "leigh-osu/osu_landscapeplants": "^1.0",
         "leigh-osu/osu_migrations_cas": "^1.0",
         "leigh-osu/osu_migrations_mmi": "^0.11",
+        "leigh-osu/osu_panorama": "^1.0",
         "leigh-osu/osu_progress": "^1.0",
         "leigh-osu/osu_varietytrials": "^1.0",
         "leigh-osu/varietytrials": "^1.0",
@@ -953,7 +879,6 @@
         "osu-wams/madrone": ">=1.5.5 <1.5.6",
         "osu-wams/osu_block_types": "^1.0",
         "osu-wams/osu_bootstrap_layout_builder": "^1.0",
-        "osu-wams/osu_ckeditor_plugins": "^1.0",
         "osu-wams/osu_custom_blocks": "^1.0",
         "osu-wams/osu_default_content": "^1.0",
         "osu-wams/osu_editorial_workflow": "^1.0",
@@ -982,13 +907,11 @@
     },
     "require-dev": {
         "doctrine/instantiator": "^2.0",
-        "drupal/ckeditor5_dev": "^1.0",
         "drupal/config_inspector": "^2.1",
         "drupal/core-dev": "^10.1",
         "drupal/devel": "^5.0",
         "drupal/migrate_devel": "^3.0",
         "drupal/twig_vardumper": "^3.2",
-        "drupal/webprofiler": "^10.1",
         "kint-php/kint": "^5.0",
         "lcobucci/clock": "^3.2",
         "npm-asset/d3": "^3",
@@ -1053,13 +976,6 @@
         "patches": {
             "drupal/bootstrap_layout_builder": {
                 "3203096 Column Alignment": "patches/3203096-column-alignment_local_1.patch"
-            },
-            "drupal/cas_attributes": {
-                "3324867 TypeError: implode()": "https://www.drupal.org/files/issues/2024-05-15/3324867-typeerror-implode-argument-11.patch"
-            },
-            "drupal/ckeditor": {
-                "2876094-39 Adding extra p to ckeditor links": "https://www.drupal.org/files/issues/2023-01-31/2876094-39.patch",
-                "3330723-3 Media alignment": "https://www.drupal.org/files/issues/2023-01-03/3330723-3.patch"
             },
             "drupal/core": {
                 "3049332-118 Layout Builder getEntityTypeId null": "https://www.drupal.org/files/issues/2024-06-26/3049332_d10.3.0.patch",
@@ -1152,7 +1068,7 @@
                 "Add 25px and 50px Layout Builder section minimum-height options": "patches/osu_standard-min-height-25-50.patch",
                 "Remove linkpurpose from profile dependencies (uninstallable per-site)": "patches/osu_standard-remove-linkpurpose.patch",
                 "Remove google_tag from profile dependencies (uninstallable per-site)": "patches/osu_standard-remove-google-tag.patch",
-                "Move CKEditor 4 modules from profile dependencies to the install list (uninstallable per-site)": "patches/osu_standard-ckeditor4-to-install-list.patch"
+                "Remove CKEditor 4 modules from profile dependencies and the shipped CKEditor 4 editor configs": "patches/osu_standard-remove-ckeditor4.patch"
             },
             "osu-wams/osu_story": {
                 "External-story redirect dedupe by source path (langcode-agnostic)": "patches/osu_story-external-redirect-dedupe.patch",
@@ -1184,11 +1100,6 @@
             "docroot/core": [
                 "type:drupal-core"
             ],
-            "docroot/libraries/ckeditor/plugins/{$name}": [
-                "drupal-ckeditor-libraries-group/div",
-                "drupal-ckeditor-libraries-group/liststyle",
-                "ckeditor/liststyle"
-            ],
             "docroot/libraries/slick": [
                 "npm-asset/slick-carousel"
             ],
@@ -1217,6 +1128,9 @@
             ],
             "docroot/sites/endophyte.emt.oregonstate.edu/modules/custom/{$name}": [
                 "leigh-osu/osu_endophyte"
+            ],
+            "docroot/sites/panorama.anrs.oregonstate.edu/modules/custom/{$name}": [
+                "leigh-osu/osu_panorama"
             ],
             "docroot/sites/panorama.anrs.oregonstate.edu/modules/contrib/{$name}": [
                 "drupal/geofield",

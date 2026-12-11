@@ -1,0 +1,18 @@
+uuid: 36c462ac-b8ae-4f28-979f-82a9bfc8c987
+langcode: en
+status: true
+dependencies:
+  theme:
+    - manzanita
+id: manzanita_pagetitle_2
+theme: manzanita
+region: content
+weight: -30
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {  }

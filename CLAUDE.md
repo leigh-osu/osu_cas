@@ -21,7 +21,7 @@ Do not propose rebuilding, re-migrating, or re-importing content as a fix for a 
 
 ## Local Development Commands
 
-All local development uses DDEV (PHP 8.3, Apache, MySQL 8.0):
+All local development uses DDEV (PHP 8.4, Apache, MySQL 8.0):
 
 ```bash
 ddev start                    # Start local environment
@@ -123,7 +123,7 @@ Note: Group 2.3.2 keeps the entity id `group_content` but stores rows in `group_
 
 - **`manzanita`** — primary frontend theme (Bootstrap-based)
 - **`madrone`** — secondary/alternate theme
-- Admin theme: `gin` (contrib)
+- Admin theme: `claro` (core) on every site
 
 There is no build tooling for theme CSS; compile with `sass src/manzanita.scss css/manzanita.css`.
 
