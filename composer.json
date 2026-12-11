@@ -696,8 +696,6 @@
         "drupal/fpa": "^4.0",
         "drupal/fullcalendar_view": "^5.1",
         "drupal/geofield": "^10.3.5",
-        "drupal/gin": "^4.0",
-        "drupal/gin_toolbar": "^2.0",
         "drupal/google_analytics": "^4.0",
         "drupal/google_cse": "^5.0",
         "drupal/google_tag": "^2.1",
