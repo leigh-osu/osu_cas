@@ -14,6 +14,7 @@ dependencies:
     - media
     - osu_cas_multisite
     - responsive_table_filter
+    - slick
 name: 'Profile HTML'
 format: profile_html
 weight: -9
@@ -122,3 +123,11 @@ filters:
     status: true
     weight: -51
     settings: {  }
+  slick_filter:
+    id: slick_filter
+    provider: slick
+    status: false
+    weight: 4
+    settings:
+      optionset: default
+      media_switch: ''
