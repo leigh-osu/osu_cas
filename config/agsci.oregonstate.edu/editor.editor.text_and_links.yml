@@ -5,28 +5,25 @@ dependencies:
   config:
     - filter.format.text_and_links
   module:
-    - ckeditor
+    - ckeditor5
 _core:
   default_config_hash: tM8-yZ-iKWssvKw2xms9dntx8HgSjN_BBGBPWz8BEnA
 format: text_and_links
-editor: ckeditor
+editor: ckeditor5
 settings:
   toolbar:
-    rows:
-      -
-        -
-          name: Formatting
-          items:
-            - Bold
-            - Italic
-            - RemoveFormat
-        -
-          name: Links
-          items:
-            - DrupalLink
-            - DrupalUnlink
+    items:
+      - bold
+      - italic
+      - removeFormat
+      - '|'
+      - link
   plugins:
-    drupallink:
+    ckeditor_link_styles_linkStyles:
+      styles: {  }
+    editor_advanced_link_link:
+      enabled_attributes: {  }
+    linkit_extension:
       linkit_enabled: true
       linkit_profile: default
 image_upload:

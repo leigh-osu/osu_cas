@@ -30,7 +30,12 @@ module:
   charts_highcharts: 0
   charts_highcharts_drilldown: 0
   ckeditor: 0
+  ckeditor5: 0
+  ckeditor5_plugin_pack: 0
+  ckeditor5_plugin_pack_bookmark: 0
+  ckeditor5_plugin_pack_fullscreen: 0
   ckeditor_div_manager: 0
+  ckeditor_link_styles: 0
   ckeditor_liststyle: 0
   ckeditor_scayt: 0
   colorbox: 0

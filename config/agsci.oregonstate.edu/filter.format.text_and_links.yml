@@ -4,6 +4,7 @@ status: true
 dependencies:
   module:
     - linkit
+    - slick
 _core:
   default_config_hash: cppU8kJIAdj0E-9gpRgXMLF9Y34YZh4WIV7hkNvnEP8
 name: 'Text and links'
@@ -16,7 +17,7 @@ filters:
     status: true
     weight: -10
     settings:
-      allowed_html: '<a href hreflang> <em> <strong> <p>'
+      allowed_html: '<br> <p> <strong> <em> <a href data-entity-type data-entity-uuid data-entity-substitution>'
       filter_html_help: true
       filter_html_nofollow: false
   filter_url:
@@ -33,3 +34,11 @@ filters:
     weight: 0
     settings:
       title: true
+  slick_filter:
+    id: slick_filter
+    provider: slick
+    status: false
+    weight: 4
+    settings:
+      optionset: default
+      media_switch: ''

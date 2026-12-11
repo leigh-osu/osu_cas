@@ -3,6 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
+    - core.entity_view_mode.media.column_image
     - core.entity_view_mode.media.frameless
     - core.entity_view_mode.media.media_card
     - core.entity_view_mode.media.osu_orange_bottom
@@ -12,6 +13,7 @@ dependencies:
     - linkit
     - media
     - responsive_table_filter
+    - slick
 _core:
   default_config_hash: APjIQsLp0HWhp3t5dih9f1kdDC8Q8p3213tOZlU9N-c
 name: 'Full HTML'
@@ -116,3 +118,11 @@ filters:
         image: image
         kaltura: kaltura
         remote_video: remote_video
+  slick_filter:
+    id: slick_filter
+    provider: slick
+    status: false
+    weight: 4
+    settings:
+      optionset: default
+      media_switch: ''
