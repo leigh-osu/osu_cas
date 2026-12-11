@@ -639,8 +639,8 @@
         "drupal/bootstrap_layout_builder": "^2.2",
         "drupal/button_link": "^2.0",
         "drupal/captcha": "^2.0",
-        "drupal/cas": "^2.0@beta",
-        "drupal/cas_attributes": "^2.0@beta",
+        "drupal/cas": "^3.1",
+        "drupal/cas_attributes": "^3.0@beta",
         "drupal/charts": "^5.0",
         "drupal/charts_apexcharts": "^1.0",
         "drupal/charts_highcharts_drilldown": "^1.0",
@@ -700,7 +700,7 @@
         "drupal/gin_toolbar": "^2.0",
         "drupal/google_analytics": "^4.0",
         "drupal/google_cse": "^5.0",
-        "drupal/google_tag": "^1.5",
+        "drupal/google_tag": "^2.1",
         "drupal/group": "^2.0",
         "drupal/group_content_menu": "^2",
         "drupal/honeypot": "^2.1",
@@ -757,14 +757,14 @@
         "drupal/readonlymode": "^1.4",
         "drupal/recaptcha": "^3.1",
         "drupal/redirect": "^1.6",
-        "drupal/reroute_email": "^2.2",
+        "drupal/reroute_email": "^2.3@RC",
         "drupal/responsive_preview": "^2.0",
         "drupal/responsive_table_filter": "^2.0",
         "drupal/rules": "^4.0",
         "drupal/scheduler": "^2.0",
         "drupal/scheduler_content_moderation_integration": "^3.0",
         "drupal/schema_metatag": "^3",
-        "drupal/search404": "^2.1",
+        "drupal/search404": "^2.2@beta",
         "drupal/search_api": "^1.41",
         "drupal/seckit": "^2.0",
         "drupal/section_library": "^1.2",
@@ -796,7 +796,6 @@
         "drupal/twig_tweak": "^3.1",
         "drupal/ui_patterns": "^2.0",
         "drupal/upgrade_status": "^4.0",
-        "drupal/variationcache": "*",
         "drupal/viewfield": "^3@beta",
         "drupal/views_aggregator": "^2.0",
         "drupal/views_ajax_history": "^1.6",
@@ -905,13 +904,11 @@
     },
     "require-dev": {
         "doctrine/instantiator": "^2.0",
-        "drupal/ckeditor5_dev": "^1.0",
         "drupal/config_inspector": "^2.1",
         "drupal/core-dev": "^10.1",
         "drupal/devel": "^5.0",
         "drupal/migrate_devel": "^3.0",
         "drupal/twig_vardumper": "^3.2",
-        "drupal/webprofiler": "^10.1",
         "kint-php/kint": "^5.0",
         "lcobucci/clock": "^3.2",
         "npm-asset/d3": "^3",
@@ -976,9 +973,6 @@
         "patches": {
             "drupal/bootstrap_layout_builder": {
                 "3203096 Column Alignment": "patches/3203096-column-alignment_local_1.patch"
-            },
-            "drupal/cas_attributes": {
-                "3324867 TypeError: implode()": "https://www.drupal.org/files/issues/2024-05-15/3324867-typeerror-implode-argument-11.patch"
             },
             "drupal/core": {
                 "3049332-118 Layout Builder getEntityTypeId null": "https://www.drupal.org/files/issues/2024-06-26/3049332_d10.3.0.patch",
