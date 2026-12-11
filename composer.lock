@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "502e784d0baf4cbf63dbd0545fc106bb",
+    "content-hash": "fe9d5992a03525976457e89697a65f77",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -19725,21 +19725,22 @@
         },
         {
             "name": "leigh-osu/osu_endophyte",
-            "version": "v2.2.0",
+            "version": "v2.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/leigh-osu/osu_endophyte.git",
-                "reference": "a8fb9fc45df61fa85990f706127cca0132c3bc07"
+                "reference": "a73dfb04054ffdbd1c5e375e51768406269defa9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/leigh-osu/osu_endophyte/zipball/a8fb9fc45df61fa85990f706127cca0132c3bc07",
-                "reference": "a8fb9fc45df61fa85990f706127cca0132c3bc07",
+                "url": "https://api.github.com/repos/leigh-osu/osu_endophyte/zipball/a73dfb04054ffdbd1c5e375e51768406269defa9",
+                "reference": "a73dfb04054ffdbd1c5e375e51768406269defa9",
                 "shasum": ""
             },
             "require": {
+                "drupal/core": "^10.3 || ^11",
                 "mpdf/mpdf": "^8.2",
-                "php": ">=8.1",
+                "php": ">=8.3",
                 "tecnickcom/tc-lib-barcode": "^2.1"
             },
             "type": "drupal-custom-module",
@@ -19754,10 +19755,10 @@
             ],
             "description": "Sample workflow, test certificates and lab statistics for the OSU Endophyte Service Lab.",
             "support": {
-                "source": "https://github.com/leigh-osu/osu_endophyte/tree/v2.2.0",
+                "source": "https://github.com/leigh-osu/osu_endophyte/tree/v2.3.0",
                 "issues": "https://github.com/leigh-osu/osu_endophyte/issues"
             },
-            "time": "2026-12-11T21:59:10+00:00"
+            "time": "2026-12-11T22:08:47+00:00"
         },
         {
             "name": "leigh-osu/osu_landscapeplants",
