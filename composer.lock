@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "fe9d5992a03525976457e89697a65f77",
+    "content-hash": "3b73bf64c5e157a9746f26466be53a46",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -2856,60 +2856,6 @@
                 "issues": "https://www.drupal.org/project/issues/block_visibility_groups"
             },
             "published-time": "2026-07-25T07:18:46+00:00"
-        },
-        {
-            "name": "drupal/bootstrap5",
-            "version": "4.0.9",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/bootstrap5.git",
-                "reference": "4.0.9"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/bootstrap5-4.0.9.zip",
-                "reference": "4.0.9",
-                "shasum": "f7a595d014c279ea6703e5f46389f02675d77e94"
-            },
-            "require": {
-                "drupal/core": "^10.1 || ^11.0"
-            },
-            "type": "drupal-theme",
-            "extra": {
-                "drupal": {
-                    "version": "4.0.9",
-                    "datestamp": "1794837661",
-                    "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
-                    }
-                }
-            },
-            "notification-url": "https://packages.drupal.org/8/downloads",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "Vladimir Roudakov (vladimiraus)",
-                    "homepage": "https://www.drupal.org/u/vladimiraus",
-                    "role": "Maintainer"
-                },
-                {
-                    "name": "vladimiraus",
-                    "homepage": "https://www.drupal.org/user/673120"
-                }
-            ],
-            "description": "Master theme using Bootstrap 5: powerful front-end framework for faster and easier web development.",
-            "homepage": "https://www.drupal.org/project/bootstrap5",
-            "keywords": [
-                "Actively maintained"
-            ],
-            "support": {
-                "source": "https://git.drupalcode.org/project/bootstrap5",
-                "issues": "https://www.drupal.org/project/issues/bootstrap5"
-            },
-            "published-time": "2026-11-16T14:00:39+00:00"
         },
         {
             "name": "drupal/bootstrap_layout_builder",
@@ -16979,19 +16925,6 @@
             "published-time": "2025-07-16T11:09:42+00:00"
         },
         {
-            "name": "drupal_git/pdf_using_mpdf",
-            "version": "2.2",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/project/pdf_using_mpdf.git",
-                "reference": "e185465739f66cf94b6dc89b387c39432e907c31"
-            },
-            "require": {
-                "mpdf/mpdf": "^8.0.4"
-            },
-            "type": "drupal-module"
-        },
-        {
             "name": "drush/drush",
             "version": "13.8.1",
             "source": {
@@ -19522,37 +19455,6 @@
                 "issues": "https://github.com/leigh-osu/carrots/issues"
             },
             "time": "2026-12-09T00:55:34+00:00"
-        },
-        {
-            "name": "leigh-osu/cas_larch",
-            "version": "v2.0.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/leigh-osu/cas_larch.git",
-                "reference": "adf2a7c7eb0384a92c42731e657065e6288d21da"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/leigh-osu/cas_larch/zipball/adf2a7c7eb0384a92c42731e657065e6288d21da",
-                "reference": "adf2a7c7eb0384a92c42731e657065e6288d21da",
-                "shasum": ""
-            },
-            "type": "drupal-custom-theme",
-            "license": [
-                "GPL-2.0-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "Roger Leigh",
-                    "email": "roger.leigh@oregonstate.edu"
-                }
-            ],
-            "description": "Bootstrap 5 sub-theme for the OSU Endophyte Service Lab.",
-            "support": {
-                "source": "https://github.com/leigh-osu/cas_larch/tree/v2.0.0",
-                "issues": "https://github.com/leigh-osu/cas_larch/issues"
-            },
-            "time": "2026-08-21T00:31:30+00:00"
         },
         {
             "name": "leigh-osu/manzanita",
