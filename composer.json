@@ -14,21 +14,6 @@
             "url": "https://packages.drupal.org/8"
         },
         {
-            "type": "package",
-            "package": {
-                "name": "ckeditor/indentblock",
-                "version": "4.18.0",
-                "type": "drupal-library",
-                "dist": {
-                    "url": "vendored/ckeditor/indentblock",
-                    "type": "path"
-                },
-                "transport-options": {
-                    "symlink": false
-                }
-            }
-        },
-        {
             "type": "composer",
             "url": "https://asset-packagist.org"
         },
@@ -55,10 +40,6 @@
         {
             "type": "vcs",
             "url": "https://github.com/osu-wams/osu_bootstrap_layout_builder"
-        },
-        {
-            "type": "vcs",
-            "url": "https://github.com/osu-wams/osu_ckeditor_plugins.git"
         },
         {
             "type": "vcs",
@@ -284,36 +265,6 @@
         {
             "type": "package",
             "package": {
-                "name": "ckeditor/link",
-                "version": "4.16.0",
-                "type": "drupal-library",
-                "dist": {
-                    "url": "vendored/ckeditor/link",
-                    "type": "path"
-                },
-                "transport-options": {
-                    "symlink": false
-                }
-            }
-        },
-        {
-            "type": "package",
-            "package": {
-                "name": "ckeditor/fakeobjects",
-                "version": "4.16.0",
-                "type": "drupal-library",
-                "dist": {
-                    "url": "vendored/ckeditor/fakeobjects",
-                    "type": "path"
-                },
-                "transport-options": {
-                    "symlink": false
-                }
-            }
-        },
-        {
-            "type": "package",
-            "package": {
                 "name": "leongersen/nouislider",
                 "version": "15.5.1",
                 "type": "drupal-library",
@@ -325,21 +276,6 @@
                     "type": "tar"
                 },
                 "license": "MIT"
-            }
-        },
-        {
-            "type": "package",
-            "package": {
-                "name": "ckeditor/liststyle",
-                "version": "4.17.1",
-                "type": "ckeditor-plugin",
-                "dist": {
-                    "url": "vendored/ckeditor/liststyle",
-                    "type": "path"
-                },
-                "transport-options": {
-                    "symlink": false
-                }
             }
         },
         {
@@ -679,22 +615,14 @@
     "require": {
         "bower-asset/colorbox": "^1.6",
         "choices/choices": "11.0.2",
-        "ckeditor/fakeobjects": "4.16.0",
-        "ckeditor/indentblock": "4.18.0",
-        "ckeditor/link": "4.16.0",
-        "ckeditor/liststyle": "^4.17",
         "codemirror/codemirror": "5.65.12",
         "composer/installers": "^2.2",
         "cweagans/composer-patches": "^1.6",
-        "drupal-ckeditor-libraries-group/codesnippet": "^4.17",
-        "drupal-ckeditor-libraries-group/div": "^4.17",
-        "drupal-ckeditor-libraries-group/liststyle": "^4.22",
         "drupal/acquia_connector": "^4.0",
         "drupal/acquia_purge": "^1.5",
         "drupal/address": "^2.0",
         "drupal/addtoany": "^2.0",
         "drupal/admin_toolbar": "^3.0",
-        "drupal/anchor_link": "^2.7",
         "drupal/antibot": "^2.0",
         "drupal/asset_injector": "^2.6",
         "drupal/auto_entitylabel": "^3.0",
@@ -718,11 +646,7 @@
         "drupal/charts_highcharts_drilldown": "^1.0",
         "drupal/charts_highcharts_maps": "^1.0",
         "drupal/ckeditor5_plugin_pack": "^1.2",
-        "drupal/ckeditor_bootstrap_table": "^1.3",
-        "drupal/ckeditor_div_manager": "^2.1",
         "drupal/ckeditor_link_styles": "^1.1",
-        "drupal/ckeditor_liststyle": "^1.4",
-        "drupal/ckeditor_scayt": "^1.5",
         "drupal/clamav": "^2.1",
         "drupal/coffee": "^2.0",
         "drupal/colorbox": "^2.0",
@@ -953,7 +877,6 @@
         "osu-wams/madrone": ">=1.5.5 <1.5.6",
         "osu-wams/osu_block_types": "^1.0",
         "osu-wams/osu_bootstrap_layout_builder": "^1.0",
-        "osu-wams/osu_ckeditor_plugins": "^1.0",
         "osu-wams/osu_custom_blocks": "^1.0",
         "osu-wams/osu_default_content": "^1.0",
         "osu-wams/osu_editorial_workflow": "^1.0",
@@ -1057,10 +980,6 @@
             "drupal/cas_attributes": {
                 "3324867 TypeError: implode()": "https://www.drupal.org/files/issues/2024-05-15/3324867-typeerror-implode-argument-11.patch"
             },
-            "drupal/ckeditor": {
-                "2876094-39 Adding extra p to ckeditor links": "https://www.drupal.org/files/issues/2023-01-31/2876094-39.patch",
-                "3330723-3 Media alignment": "https://www.drupal.org/files/issues/2023-01-03/3330723-3.patch"
-            },
             "drupal/core": {
                 "3049332-118 Layout Builder getEntityTypeId null": "https://www.drupal.org/files/issues/2024-06-26/3049332_d10.3.0.patch",
                 "3162699-13 Layout Builder Debuging patch": "https://www.drupal.org/files/issues/2020-08-10/3162699-blockbuild-13.patch",
@@ -1152,7 +1071,7 @@
                 "Add 25px and 50px Layout Builder section minimum-height options": "patches/osu_standard-min-height-25-50.patch",
                 "Remove linkpurpose from profile dependencies (uninstallable per-site)": "patches/osu_standard-remove-linkpurpose.patch",
                 "Remove google_tag from profile dependencies (uninstallable per-site)": "patches/osu_standard-remove-google-tag.patch",
-                "Move CKEditor 4 modules from profile dependencies to the install list (uninstallable per-site)": "patches/osu_standard-ckeditor4-to-install-list.patch"
+                "Remove CKEditor 4 modules from profile dependencies and the shipped CKEditor 4 editor configs": "patches/osu_standard-remove-ckeditor4.patch"
             },
             "osu-wams/osu_story": {
                 "External-story redirect dedupe by source path (langcode-agnostic)": "patches/osu_story-external-redirect-dedupe.patch",
@@ -1183,11 +1102,6 @@
         "installer-paths": {
             "docroot/core": [
                 "type:drupal-core"
-            ],
-            "docroot/libraries/ckeditor/plugins/{$name}": [
-                "drupal-ckeditor-libraries-group/div",
-                "drupal-ckeditor-libraries-group/liststyle",
-                "ckeditor/liststyle"
             ],
             "docroot/libraries/slick": [
                 "npm-asset/slick-carousel"
