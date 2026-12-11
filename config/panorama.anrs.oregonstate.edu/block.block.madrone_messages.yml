@@ -1,17 +1,17 @@
-uuid: 4ed79a0c-40de-49aa-877c-f27dd7c174ab
+uuid: 3b5e393b-ac9e-4548-b3ea-e731f21ace66
 langcode: en
 status: true
 dependencies:
   module:
     - system
   theme:
-    - bootstrap5
+    - madrone
 _core:
-  default_config_hash: 9LdMj38y4GDi23GrIUtIZIV1bJEn1C47N19jrswvcLc
-id: bootstrap5_messages
-theme: bootstrap5
-region: content
-weight: -7
+  default_config_hash: fCOsD2xQHN-ACqDyF56wnejqaAmAWGOTmJpBc-VZPW8
+id: madrone_messages
+theme: madrone
+region: highlighted
+weight: 0
 provider: null
 plugin: system_messages_block
 settings:

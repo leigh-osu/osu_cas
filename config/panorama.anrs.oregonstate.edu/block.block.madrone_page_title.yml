@@ -1,15 +1,15 @@
-uuid: 1b068d4b-03bd-4215-8a87-c16452c8f31f
+uuid: 2268c886-b5af-4291-a1ea-1d5b08eaebe7
 langcode: en
 status: true
 dependencies:
   theme:
-    - cas_larch
+    - madrone
 _core:
-  default_config_hash: 7rR9chwXvdM2H8OYMAYx9Zj3GGlPMrZp_M3ZA4thYTk
-id: cas_larch_page_title
-theme: cas_larch
+  default_config_hash: I0QG0TKmF6r5iHOorCnvsBwhK0yGCW7v4BCj4FhlqWU
+id: madrone_page_title
+theme: madrone
 region: content
-weight: -50
+weight: -4
 provider: null
 plugin: page_title_block
 settings:

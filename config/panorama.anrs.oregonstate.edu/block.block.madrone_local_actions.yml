@@ -1,13 +1,13 @@
-uuid: fc16a219-3fa5-40a5-804d-101b8080b88d
+uuid: 0e6ce84c-72c2-43ac-a4ba-f050ef3ebc52
 langcode: en
 status: true
 dependencies:
   theme:
-    - bootstrap5
+    - madrone
 _core:
-  default_config_hash: MBqG1B5mr5-fPSCDyTR6z2zVTRxZ10XeS_pAw6C7za4
-id: bootstrap5_local_actions
-theme: bootstrap5
+  default_config_hash: RZ2Hb3ySj-diwRV-er7jeHVg0Mqtr29DLIPKK99Zc9c
+id: madrone_local_actions
+theme: madrone
 region: content
 weight: -2
 provider: null

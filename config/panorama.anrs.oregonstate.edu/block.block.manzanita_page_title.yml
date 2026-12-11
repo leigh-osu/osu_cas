@@ -1,15 +1,15 @@
-uuid: 71e27406-e1c8-46cb-a4ff-7aa9af039adb
+uuid: d073172a-b5e5-4e55-b67a-0e9c6d08183a
 langcode: en
 status: true
 dependencies:
   theme:
-    - bootstrap5
+    - manzanita
 _core:
-  default_config_hash: qYppfxaWSy6BwGNKdMch1PeUA24PlRTt39jQft6A6Kg
-id: bootstrap5_page_title
-theme: bootstrap5
+  default_config_hash: 7rR9chwXvdM2H8OYMAYx9Zj3GGlPMrZp_M3ZA4thYTk
+id: manzanita_page_title
+theme: manzanita
 region: content
-weight: -6
+weight: -30
 provider: null
 plugin: page_title_block
 settings:

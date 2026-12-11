@@ -175,6 +175,10 @@
         },
         {
             "type": "vcs",
+            "url": "https://github.com/leigh-osu/osu_panorama.git"
+        },
+        {
+            "type": "vcs",
             "url": "https://github.com/leigh-osu/cas_larch.git"
         },
         {
@@ -848,6 +852,7 @@
         "leigh-osu/osu_landscapeplants": "^1.0",
         "leigh-osu/osu_migrations_cas": "^1.0",
         "leigh-osu/osu_migrations_mmi": "^0.11",
+        "leigh-osu/osu_panorama": "^1.0",
         "leigh-osu/osu_progress": "^1.0",
         "leigh-osu/osu_varietytrials": "^1.0",
         "leigh-osu/varietytrials": "^1.0",
@@ -1123,6 +1128,9 @@
             ],
             "docroot/sites/endophyte.emt.oregonstate.edu/modules/custom/{$name}": [
                 "leigh-osu/osu_endophyte"
+            ],
+            "docroot/sites/panorama.anrs.oregonstate.edu/modules/custom/{$name}": [
+                "leigh-osu/osu_panorama"
             ],
             "docroot/sites/panorama.anrs.oregonstate.edu/modules/contrib/{$name}": [
                 "drupal/geofield",

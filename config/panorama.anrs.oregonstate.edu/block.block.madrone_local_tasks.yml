@@ -1,15 +1,15 @@
-uuid: 8ef55d4a-5cf7-4a00-ba6b-9fb2af83fb0c
+uuid: 7b319177-f669-4691-a7b6-b25aef34aeab
 langcode: en
 status: true
 dependencies:
   theme:
-    - bootstrap5
+    - madrone
 _core:
-  default_config_hash: yX9o6NcntZnXRDfbJoHY1pJwuXlumW44m5AMs347NN4
-id: bootstrap5_local_tasks
-theme: bootstrap5
+  default_config_hash: IgEBgVGv1kQ-jlEk838nz6Q8Gx28rEfdUd_mZq7lk9s
+id: madrone_local_tasks
+theme: madrone
 region: content
-weight: -4
+weight: -3
 provider: null
 plugin: local_tasks_block
 settings:

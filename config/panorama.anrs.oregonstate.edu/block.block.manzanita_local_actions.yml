@@ -1,15 +1,15 @@
-uuid: eaada1a3-97f2-426d-9d5c-4581b1c06003
+uuid: 331f6155-1e17-444b-9e62-e1897314f2ff
 langcode: en
 status: true
 dependencies:
   theme:
-    - cas_larch
+    - manzanita
 _core:
   default_config_hash: 13GQpeITIJsp1kyPniXtWZfyFH87vb1xxJCHifL4UeE
-id: cas_larch_local_actions
-theme: cas_larch
+id: manzanita_local_actions
+theme: manzanita
 region: content
-weight: -20
+weight: -10
 provider: null
 plugin: local_actions_block
 settings:

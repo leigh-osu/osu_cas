@@ -1,17 +1,17 @@
-uuid: 2ae628d5-21a2-4679-a17b-871f7ce76774
+uuid: ceba0290-3b88-4797-b1e5-c2eb5a1d8186
 langcode: en
 status: true
 dependencies:
   module:
     - system
   theme:
-    - cas_larch
+    - manzanita
 _core:
   default_config_hash: KHQIJ7Vfl25lTjzIc7qIvnuistt-Mw2O0kG4jCofmkI
-id: cas_larch_messages
-theme: cas_larch
-region: header
-weight: -4
+id: manzanita_messages
+theme: manzanita
+region: highlighted
+weight: 0
 provider: null
 plugin: system_messages_block
 settings:

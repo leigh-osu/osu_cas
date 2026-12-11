@@ -1,17 +1,17 @@
-uuid: 6c167fda-51c1-40e4-a493-a5e8b3453136
+uuid: e89bd898-1462-4e5c-b1f2-5d40418c8afd
 langcode: en
 status: true
 dependencies:
   module:
     - help
   theme:
-    - bootstrap5
+    - manzanita
 _core:
-  default_config_hash: S0Y16qIQfKiOEzWlddOGk3u_BKwAruAheA8VVFfGbLc
-id: bootstrap5_help
-theme: bootstrap5
-region: content
-weight: -3
+  default_config_hash: 8I8iACSa0sKO3k3jlvUG1ge52rfcKX7USJAQYnzuBgg
+id: manzanita_help
+theme: manzanita
+region: help
+weight: 0
 provider: null
 plugin: help_block
 settings:
