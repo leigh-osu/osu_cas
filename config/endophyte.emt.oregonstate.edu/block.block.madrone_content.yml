@@ -1,15 +1,17 @@
-uuid: df84f2b8-8785-41ee-b69c-06196e9528e4
+uuid: 0afea924-cc5e-4782-bf93-ff12a56cf367
 langcode: en
 status: true
 dependencies:
   module:
     - system
   theme:
-    - cas_larch
-id: mainpagecontent
-theme: cas_larch
+    - madrone
+_core:
+  default_config_hash: 7l3hNiLvxSjdv8PyRy-7v2yGy0TE5o17yFTrxYxyuGU
+id: madrone_content
+theme: madrone
 region: content
-weight: 1
+weight: -1
 provider: null
 plugin: system_main_block
 settings:

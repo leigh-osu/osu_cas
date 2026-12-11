@@ -1,4 +1,4 @@
-uuid: 2cec620b-8e2d-456e-8784-f9df216dcd0c
+uuid: 63654e4a-9193-4215-96d4-357fcaea7132
 langcode: en
 status: true
 dependencies:
@@ -7,23 +7,25 @@ dependencies:
   module:
     - superfish
   theme:
-    - cas_larch
-id: mainnavigation_2
-theme: cas_larch
-region: nav_main
+    - madrone
+_core:
+  default_config_hash: 6mKba3cvbpfQYXL89fIiJ0XN84SrmI-lwXgSw8smFyI
+id: madrone_main_menu
+theme: madrone
+region: primary_menu
 weight: 0
 provider: null
 plugin: 'superfish:main'
 settings:
   id: 'superfish:main'
-  label: 'Main navigation'
+  label: Main
   label_display: '0'
   provider: superfish
   level: 1
   depth: 0
   expand_all_items: false
   menu_type: horizontal
-  style: black
+  style: none
   arrow: 1
   shadow: 1
   speed: fast
@@ -52,7 +54,7 @@ settings:
   smallech: ''
   smallicm: ''
   smallich: ''
-  smallamt: ''
+  smallamt: Main
   smallabt: 1
   supersubs: 1
   minwidth: 12

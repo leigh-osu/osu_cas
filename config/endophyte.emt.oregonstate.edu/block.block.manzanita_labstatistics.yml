@@ -1,4 +1,4 @@
-uuid: d6cddb65-d021-4ead-8731-7eee2abf5bda
+uuid: 8dedcff4-50ba-49aa-b886-a9e46706088e
 langcode: en
 status: true
 dependencies:
@@ -7,10 +7,10 @@ dependencies:
     - system
     - user
   theme:
-    - cas_larch
-id: labstatistics
-theme: cas_larch
-region: sidebar_second
+    - manzanita
+id: manzanita_labstatistics
+theme: manzanita
+region: sidebar
 weight: -4
 provider: null
 plugin: osu_endophyte_lab_stats

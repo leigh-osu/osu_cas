@@ -1,15 +1,15 @@
-uuid: 72339419-ce34-4d51-9260-78252f569d3c
+uuid: 739e41d7-1560-419e-9a71-031b64636d82
 langcode: en
 status: true
 dependencies:
   module:
     - system
   theme:
-    - cas_larch
-id: messages
-theme: cas_larch
-region: content
-weight: -2
+    - manzanita
+id: manzanita_messages
+theme: manzanita
+region: highlighted
+weight: 0
 provider: null
 plugin: system_messages_block
 settings:

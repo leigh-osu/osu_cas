@@ -1,4 +1,4 @@
-uuid: c11bc998-ff13-41a8-97d6-11b69245ce90
+uuid: 138b4af6-2f7b-4654-b80c-10ab3644cb63
 langcode: en
 status: true
 dependencies:
@@ -8,10 +8,10 @@ dependencies:
     - user
     - views
   theme:
-    - cas_larch
-id: views_block__client_membership_block_1
-theme: cas_larch
-region: sidebar_second
+    - manzanita
+id: manzanita_views_block__client_membership_block_1
+theme: manzanita
+region: sidebar
 weight: -5
 provider: null
 plugin: 'views_block:client_membership-block_1'

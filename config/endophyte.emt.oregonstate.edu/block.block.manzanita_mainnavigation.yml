@@ -1,4 +1,4 @@
-uuid: 6e237961-f437-4041-b606-1bc49188295a
+uuid: dfc1596b-5853-40b0-8d05-8258340173d9
 langcode: en
 status: true
 dependencies:
@@ -7,12 +7,10 @@ dependencies:
   module:
     - system
   theme:
-    - bootstrap5
-_core:
-  default_config_hash: Fm7sDs2U1u99MaVOZEZqa-QOJrrUiQMWJb1jMozYO48
-id: bootstrap5_main_navigation
-theme: bootstrap5
-region: nav_main
+    - manzanita
+id: manzanita_mainnavigation
+theme: manzanita
+region: primary_menu
 weight: 0
 provider: null
 plugin: 'system_menu_block:main'

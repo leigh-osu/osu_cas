@@ -1,0 +1,8 @@
+header_grandparent_title: 'College of Agricultural Sciences'
+header_grandparent_url: 'https://agsci.oregonstate.edu'
+header_parent_title: 'Environmental and Molecular Toxicology'
+header_parent_url: 'https://emt.oregonstate.edu/'
+logo:
+  use_default: true
+favicon:
+  use_default: true

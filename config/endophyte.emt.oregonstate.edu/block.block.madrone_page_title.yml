@@ -1,15 +1,15 @@
-uuid: 2ad475e9-e4c6-4a04-bb12-39a6f5e48bfa
+uuid: c69028a2-96c7-4183-896a-b2fb43a49c81
 langcode: en
 status: true
 dependencies:
   theme:
-    - bootstrap5
+    - madrone
 _core:
-  default_config_hash: qYppfxaWSy6BwGNKdMch1PeUA24PlRTt39jQft6A6Kg
-id: bootstrap5_page_title
-theme: bootstrap5
+  default_config_hash: I0QG0TKmF6r5iHOorCnvsBwhK0yGCW7v4BCj4FhlqWU
+id: madrone_page_title
+theme: madrone
 region: content
-weight: -6
+weight: -4
 provider: null
 plugin: page_title_block
 settings:

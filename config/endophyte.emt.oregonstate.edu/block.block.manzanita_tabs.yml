@@ -1,13 +1,13 @@
-uuid: 4ff3af31-231f-41e4-9e56-0200093456ae
+uuid: 4b484115-fbe0-4101-8bbb-198a85b43892
 langcode: en
 status: true
 dependencies:
   theme:
-    - cas_larch
-id: tabs
-theme: cas_larch
+    - manzanita
+id: manzanita_tabs
+theme: manzanita
 region: content
-weight: 0
+weight: -20
 provider: null
 plugin: local_tasks_block
 settings:

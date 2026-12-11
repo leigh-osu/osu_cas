@@ -1,15 +1,15 @@
-uuid: e7fc199d-6b43-490b-9853-93c04f5831d6
+uuid: 58d1a17c-faf4-4abd-afab-3b6ba0f96a9c
 langcode: en
 status: true
 dependencies:
   module:
     - system
   theme:
-    - bootstrap5
+    - madrone
 _core:
-  default_config_hash: VShtwe72J2j41BJzApoNbs8l554EpngM5RTObxM7yiw
-id: bootstrap5_breadcrumbs
-theme: bootstrap5
+  default_config_hash: WB4woEMqvhbN7ZcLeSvE9HnsshDBLTzm4548Lsc_1-0
+id: madrone_breadcrumbs
+theme: madrone
 region: breadcrumb
 weight: 0
 provider: null

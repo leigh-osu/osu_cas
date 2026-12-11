@@ -22,7 +22,9 @@ module:
   contextual: 0
   csv_serialization: 0
   ctools: 0
+  date_ap_style: 0
   datetime: 0
+  datetime_range: 0
   dblog: 0
   dynamic_page_cache: 0
   editor: 0
@@ -69,7 +71,6 @@ module:
   password_policy_username: 0
   path: 0
   path_alias: 0
-  pdf_using_mpdf: 0
   phpass: 0
   prepopulate: 0
   quick_node_clone: 0
@@ -104,7 +105,7 @@ module:
   minimal: 1000
 theme:
   claro: 0
-  cas_larch: 0
   stable9: 0
-  bootstrap5: 0
+  madrone: 0
+  manzanita: 0
 profile: minimal

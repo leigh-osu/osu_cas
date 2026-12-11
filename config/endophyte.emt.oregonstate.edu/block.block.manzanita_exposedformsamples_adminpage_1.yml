@@ -1,4 +1,4 @@
-uuid: 62572bc6-ef89-4162-a8bd-a8541e0799cd
+uuid: 94722805-df23-407e-adbd-7cca0473c4dd
 langcode: en
 status: true
 dependencies:
@@ -8,11 +8,11 @@ dependencies:
     - system
     - views
   theme:
-    - cas_larch
-id: exposedformsamples_adminpage_1
-theme: cas_larch
-region: sidebar_first
-weight: 0
+    - manzanita
+id: manzanita_exposedformsamples_adminpage_1
+theme: manzanita
+region: sidebar
+weight: -6
 provider: null
 plugin: 'views_exposed_filter_block:samples_admin-page_1'
 settings:

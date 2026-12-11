@@ -1,4 +1,4 @@
-uuid: 7a1a43a7-1cae-4617-9a69-43e887ae2f99
+uuid: 98f99863-e7f4-40c4-9119-ff31cc73d2e2
 langcode: en
 status: true
 dependencies:
@@ -8,9 +8,9 @@ dependencies:
     - block_content
     - system
   theme:
-    - cas_larch
-id: cas_larch_clientnote
-theme: cas_larch
+    - manzanita
+id: manzanita_clientnote
+theme: manzanita
 region: content
 weight: 10
 provider: null
