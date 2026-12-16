@@ -619,6 +619,7 @@
         "drupal/block_classes": "^1.0",
         "drupal/block_list_override": "^1.0",
         "drupal/block_visibility_groups": "^2.0",
+        "drupal/book": "^2.0",
         "drupal/bootstrap_layout_builder": "^2.2",
         "drupal/button_link": "^2.0",
         "drupal/captcha": "^2.0",
@@ -641,8 +642,8 @@
         "drupal/config_split": "^2@rc",
         "drupal/content_moderation_notifications": "^3.6",
         "drupal/contextual_range_filter": "^3.0",
-        "drupal/core-composer-scaffold": "^10.1.0",
-        "drupal/core-recommended": "^10.1.0",
+        "drupal/core-composer-scaffold": "~11.4.15",
+        "drupal/core-recommended": "~11.4.15",
         "drupal/csv_serialization": "^4.0",
         "drupal/ctools": "^4.1",
         "drupal/dashboard": "^2.0",
@@ -885,7 +886,7 @@
     "require-dev": {
         "doctrine/instantiator": "^2.0",
         "drupal/config_inspector": "^2.1",
-        "drupal/core-dev": "^10.1",
+        "drupal/core-dev": "~11.4.15",
         "drupal/devel": "^5.0",
         "drupal/migrate_devel": "^3.0",
         "drupal/twig_vardumper": "^3.2",
@@ -933,7 +934,8 @@
             "oomphinc/composer-installers-extender": true,
             "phpstan/extension-installer": true,
             "php-http/discovery": true,
-            "tbachert/spi": true
+            "tbachert/spi": true,
+            "symfony/runtime": true
         },
         "audit": {
             "ignore": {
@@ -955,17 +957,15 @@
                 "3203096 Column Alignment": "patches/3203096-column-alignment_local_1.patch"
             },
             "drupal/core": {
-                "3049332-118 Layout Builder getEntityTypeId null": "https://www.drupal.org/files/issues/2024-06-26/3049332_d10.3.0.patch",
-                "3162699-13 Layout Builder Debuging patch": "https://www.drupal.org/files/issues/2020-08-10/3162699-blockbuild-13.patch",
-                "2605218-135 Views Block Display skips preBlockBuild() call on ajax rebuild": "https://www.drupal.org/files/issues/2024-06-13/2605218-135.patch",
+                "3049332-169 Layout Builder getEntityTypeId null": "https://www.drupal.org/files/issues/2026-12-02/3049332-missing-broken-block-11.4-169.patch",
+                "2605218-154 Views Block Display skips preBlockBuild() call on ajax rebuild": "https://www.drupal.org/files/issues/2026-11-25/2605218-154.diff",
                 "3123350-29 Private File Migration path fix": "https://www.drupal.org/files/issues/2022-10-10/patch-29.patch",
                 "3080034 Entity Reference Sort Migrate error": "patches/3080034-migrate-entity-reference-filter-null_local_1.patch",
-                "2708101-130 Allow link fields to set default values": "https://www.drupal.org/files/issues/2024-07-15/default_value_for_link-2708101-130.patch",
-                "2980299-105 Allow reverting all layouts that were overriden for a node type": "https://www.drupal.org/files/issues/2022-12-30/2980299-105.patch",
-                "3311558-3 View mode for Caption Media Embed": "https://www.drupal.org/files/issues/2022-09-29/3311558-caption-view-mode.patch",
+                "2708101-157 Allow link fields to set default values": "https://www.drupal.org/files/issues/2026-07-20/2708101-157.patch",
+                "2980299-118 Allow reverting all layouts that were overriden for a node type": "patches/2980299-118-revert-all-layout-overrides.patch",
+                "3311558-14 View mode for Caption Media Embed": "patches/3311558-14-caption-view-mode.patch",
                 "3316271-11 Config import fails with non existent theme reporting TypeError array_diff()": "https://www.drupal.org/files/issues/2023-04-10/3316271.patch",
-                "2171389-40 Exposed filters not filtering attached displays": "https://www.drupal.org/files/issues/2021-06-09/2171389-40.patch",
-                "3417012-24 Multisite Recipe": "https://www.drupal.org/files/issues/2025-02-27/drupal-10.4.x-recipe-multisite-3417012-24.patch"
+                "2171389-40 Exposed filters not filtering attached displays": "https://www.drupal.org/files/issues/2021-06-09/2171389-40.patch"
             },
             "drupal/ctools": {
                 "2759445-100 Add option to pass contextual filters to views blocks (rerolled for 4.1.2: schema moved to CtoolsViewsHooks)": "patches/ctools-2759445-100-reroll-4.1.2.patch"
