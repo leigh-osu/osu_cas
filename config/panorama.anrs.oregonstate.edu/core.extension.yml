@@ -51,6 +51,8 @@ module:
   rh_taxonomy: 0
   rh_user: 0
   search: 0
+  search_help: 0
+  search_node: 0
   shortcut: 0
   superfish: 0
   syslog: 0

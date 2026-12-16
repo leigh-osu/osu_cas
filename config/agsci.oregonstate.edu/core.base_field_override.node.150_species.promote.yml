@@ -1,0 +1,22 @@
+uuid: 57b9e8f3-e769-4f64-8c07-c6825466e86d
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.150_species
+id: node.150_species.promote
+field_name: promote
+entity_type: node
+bundle: 150_species
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1170,21 +1170,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              content_authors: '0'
-              group_content_author: '0'
-              manage_content: '0'
-              manage_blocks: '0'
-              manage_layout_templates: '0'
-              manage_menus: '0'
-              manage_taxonomy: '0'
-              manage_users: '0'
-              manage_webforms: '0'
-              alert_author: '0'
-              manage_site_configuration: '0'
-              architect: '0'
-              dx_administrator: '0'
-              administrator: '0'
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
@@ -1226,21 +1211,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              content_authors: '0'
-              group_content_author: '0'
-              manage_content: '0'
-              manage_blocks: '0'
-              manage_layout_templates: '0'
-              manage_menus: '0'
-              manage_taxonomy: '0'
-              manage_users: '0'
-              manage_webforms: '0'
-              alert_author: '0'
-              manage_site_configuration: '0'
-              architect: '0'
-              dx_administrator: '0'
-              administrator: '0'
             placeholder: ''
           is_grouped: false
           group_info:
@@ -1280,21 +1250,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              content_authors: '0'
-              group_content_author: '0'
-              manage_content: '0'
-              manage_blocks: '0'
-              manage_layout_templates: '0'
-              manage_menus: '0'
-              manage_taxonomy: '0'
-              manage_users: '0'
-              manage_webforms: '0'
-              alert_author: '0'
-              manage_site_configuration: '0'
-              architect: '0'
-              dx_administrator: '0'
-              administrator: '0'
             reduce: false
           is_grouped: false
           group_info:
@@ -1334,21 +1289,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              content_authors: '0'
-              group_content_author: '0'
-              manage_content: '0'
-              manage_blocks: '0'
-              manage_layout_templates: '0'
-              manage_menus: '0'
-              manage_taxonomy: '0'
-              manage_users: '0'
-              manage_webforms: '0'
-              alert_author: '0'
-              manage_site_configuration: '0'
-              architect: '0'
-              dx_administrator: '0'
-              administrator: '0'
             reduce: false
           is_grouped: false
           group_info:

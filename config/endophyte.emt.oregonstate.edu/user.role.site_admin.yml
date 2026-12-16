@@ -87,6 +87,7 @@ permissions:
   - 'edit field_test_rush_value_lb'
   - 'edit field_test_status'
   - 'masquerade as any user'
+  - 'rebuild node access permissions'
   - 'revert page revisions'
   - 'revert sample revisions'
   - 'update paragraph content sample_test_ergot'

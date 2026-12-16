@@ -190,6 +190,8 @@ module:
   responsive_preview: 0
   responsive_table_filter: 0
   search: 0
+  search_help: 0
+  search_node: 0
   seckit: 0
   section_library: 0
   serialization: 0

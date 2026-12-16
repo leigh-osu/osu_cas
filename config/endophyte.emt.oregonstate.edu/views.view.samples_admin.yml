@@ -2788,6 +2788,7 @@ display:
         type: full
         options:
           offset: 0
+          pagination_heading_level: h4
           items_per_page: 50
           total_pages: null
           id: 0
@@ -2805,7 +2806,6 @@ display:
             offset: false
             offset_label: Offset
           quantity: 4
-          pagination_heading_level: h4
       exposed_form:
         type: basic
         options:
@@ -2912,14 +2912,7 @@ display:
             required: false
             remember: false
             multiple: true
-            remember_roles:
-              anonymous: '0'
-              authenticated: '0'
-              client: '0'
-              accounting: '0'
-              lab_tech: '0'
-              lab_admin: '0'
-              site_admin: '0'
+            remember_roles: {  }
             reduce: false
           is_grouped: false
           group_info:
@@ -2961,12 +2954,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              client: '0'
-              accounting: '0'
-              lab_tech: '0'
-              lab_admin: '0'
-              site_admin: '0'
             placeholder: ''
           is_grouped: false
           group_info:
@@ -3006,12 +2993,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              client: '0'
-              accounting: '0'
-              lab_tech: '0'
-              lab_admin: '0'
-              site_admin: '0'
             placeholder: ''
           is_grouped: false
           group_info:
@@ -3053,12 +3034,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              client: '0'
-              accounting: '0'
-              lab_tech: '0'
-              lab_admin: '0'
-              site_admin: '0'
             placeholder: ''
           is_grouped: false
           group_info:
@@ -3098,12 +3073,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              client: '0'
-              accounting: '0'
-              lab_tech: '0'
-              lab_admin: '0'
-              site_admin: '0'
             placeholder: ''
           is_grouped: false
           group_info:
@@ -3143,12 +3112,6 @@ display:
             multiple: true
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              client: '0'
-              accounting: '0'
-              lab_tech: '0'
-              lab_admin: '0'
-              site_admin: '0'
             reduce: false
           is_grouped: false
           group_info:
@@ -3189,12 +3152,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              client: '0'
-              accounting: '0'
-              lab_tech: '0'
-              lab_admin: '0'
-              site_admin: '0'
             placeholder: ''
           is_grouped: false
           group_info:
@@ -3234,12 +3191,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              client: '0'
-              accounting: '0'
-              lab_tech: '0'
-              lab_admin: '0'
-              site_admin: '0'
           is_grouped: false
           group_info:
             label: ''
@@ -3278,12 +3229,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              client: '0'
-              accounting: '0'
-              lab_tech: '0'
-              lab_admin: '0'
-              site_admin: '0'
           is_grouped: false
           group_info:
             label: 'Rush test requested (field_test_rush)'
@@ -3329,12 +3274,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              client: '0'
-              accounting: '0'
-              lab_tech: '0'
-              lab_admin: '0'
-              site_admin: '0'
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
@@ -3380,12 +3319,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              client: '0'
-              accounting: '0'
-              lab_tech: '0'
-              lab_admin: '0'
-              site_admin: '0'
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
@@ -3431,12 +3364,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              client: '0'
-              accounting: '0'
-              lab_tech: '0'
-              lab_admin: '0'
-              site_admin: '0'
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
@@ -3799,6 +3726,7 @@ display:
           empty_table: false
           caption: ''
           description: ''
+          class: ''
       row:
         type: fields
       query:
@@ -3846,27 +3774,27 @@ display:
           admin_label: 'field_sample_test_pellet: Paragraph'
           plugin_id: standard
           required: false
-        group_content:
-          id: group_content
+        group_relationship:
+          id: group_relationship
           table: node_field_data
-          field: group_content
+          field: group_relationship
           relationship: none
           group_type: group
           admin_label: 'Content group content'
           entity_type: node
-          plugin_id: group_content_to_entity_reverse
+          plugin_id: group_relationship_to_entity_reverse
           required: false
-          group_content_plugins:
+          group_relation_plugins:
             'group_node:sample': 'group_node:sample'
             'group_node:page': '0'
         gid:
           id: gid
           table: group_relationship_field_data
           field: gid
-          relationship: group_content
+          relationship: group_relationship
           group_type: group
           admin_label: Group
-          entity_type: group_content
+          entity_type: group_relationship
           entity_field: gid
           plugin_id: standard
           required: false
@@ -3874,9 +3802,9 @@ display:
           id: gc__user
           table: group_relationship_field_data
           field: gc__user
-          relationship: group_content
-          entity_type: group_content
-          plugin_id: group_content_to_entity
+          relationship: group_relationship
+          entity_type: group_relationship
+          plugin_id: group_relationship_to_entity
       use_ajax: false
       header: {  }
       footer:
@@ -3951,10 +3879,10 @@ display:
       export_method: standard
       export_batch_size: 500
       export_limit: 500
+      export_filesystem: private
       custom_redirect_path: false
       redirect_to_display: page_1
       include_query_params: false
-      export_filesystem: private
     cache_metadata:
       max-age: -1
       contexts:

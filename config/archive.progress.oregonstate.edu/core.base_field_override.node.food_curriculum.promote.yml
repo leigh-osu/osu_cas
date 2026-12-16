@@ -1,0 +1,22 @@
+uuid: 9abfa35b-da15-4e01-8843-eea952a0a019
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.food_curriculum
+id: node.food_curriculum.promote
+field_name: promote
+entity_type: node
+bundle: food_curriculum
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

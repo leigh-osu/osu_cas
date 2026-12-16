@@ -1,8 +1,9 @@
+uuid: 5dc8289d-8cc9-431d-abd8-53ec9887daa8
 langcode: en
 status: true
 dependencies:
   module:
-    - help
+    - search_help
 id: help_search
 label: Help
 path: help

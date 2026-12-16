@@ -1,0 +1,22 @@
+uuid: 5b54dfab-c791-4ede-911f-c2acae7e0108
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.oap_magazine
+id: node.oap_magazine.promote
+field_name: promote
+entity_type: node
+bundle: oap_magazine
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

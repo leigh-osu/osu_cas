@@ -307,6 +307,7 @@ permissions:
   - 'opt-in or out of google analytics tracking'
   - 'override xmlsitemap link settings'
   - 'readonlymode access forms'
+  - 'rebuild node access permissions'
   - 'revert all revisions'
   - 'revert all sitewide alert revisions'
   - 'search Google CSE'

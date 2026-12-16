@@ -2,11 +2,19 @@ uuid: 9ed45e9a-338c-552e-b9a3-9673c6fe1ba4
 langcode: en
 status: true
 dependencies:
+  config:
+    - field.storage.node.body
+    - field.storage.node.field_course_course_level
+    - field.storage.node.field_course_course_number
+    - field.storage.node.field_course_credits
+    - field.storage.node.field_course_frequency
+    - field.storage.node.field_course_term
+    - field.storage.node.field_tax_topic
+    - node.type.course
   module:
     - group
     - node
     - options
-    - taxonomy
     - text
     - user
 id: courses
@@ -545,10 +553,10 @@ display:
           id: gid
           table: group_relationship_field_data
           field: gid
-          relationship: group_content
+          relationship: group_relationship
           group_type: group
           admin_label: ''
-          entity_type: group_content
+          entity_type: group_relationship
           entity_field: gid
           plugin_id: numeric
           default_action: default
@@ -721,6 +729,7 @@ display:
           empty_table: false
           caption: ''
           description: ''
+          class: ''
       row:
         type: fields
         options:
@@ -737,16 +746,16 @@ display:
           replica: false
           query_tags: {  }
       relationships:
-        group_content:
-          id: group_content
+        group_relationship:
+          id: group_relationship
           table: node_field_data
-          field: group_content
+          field: group_relationship
           relationship: none
           group_type: group
           admin_label: 'Group placement'
-          plugin_id: group_content_to_entity_reverse
+          plugin_id: group_relationship_to_entity_reverse
           required: true
-          group_content_plugins: {  }
+          group_relation_plugins: {  }
       css_class: cas-courses
       use_ajax: false
       header: {  }
@@ -759,9 +768,15 @@ display:
         - 'languages:language_interface'
         - route
         - url
-        - url.query_args
+        - 'user.node_grants:view'
         - user.permissions
-      tags: {  }
+      tags:
+        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_course_course_level'
+        - 'config:field.storage.node.field_course_course_number'
+        - 'config:field.storage.node.field_course_credits'
+        - 'config:field.storage.node.field_course_frequency'
+        - 'config:field.storage.node.field_course_term'
   page:
     id: page
     display_title: 'All courses'
@@ -1397,6 +1412,7 @@ display:
           empty_table: false
           caption: ''
           description: ''
+          class: ''
       defaults:
         title: false
         pager: false
@@ -1414,11 +1430,17 @@ display:
       contexts:
         - 'languages:language_content'
         - 'languages:language_interface'
-        - route
-        - url
         - url.query_args
+        - 'user.node_grants:view'
         - user.permissions
-      tags: {  }
+      tags:
+        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_course_course_level'
+        - 'config:field.storage.node.field_course_course_number'
+        - 'config:field.storage.node.field_course_credits'
+        - 'config:field.storage.node.field_course_frequency'
+        - 'config:field.storage.node.field_course_term'
+        - 'config:field.storage.node.field_tax_topic'
   table:
     id: table
     display_title: 'Course list'
@@ -1438,6 +1460,12 @@ display:
         - 'languages:language_interface'
         - route
         - url
-        - url.query_args
+        - 'user.node_grants:view'
         - user.permissions
-      tags: {  }
+      tags:
+        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_course_course_level'
+        - 'config:field.storage.node.field_course_course_number'
+        - 'config:field.storage.node.field_course_credits'
+        - 'config:field.storage.node.field_course_frequency'
+        - 'config:field.storage.node.field_course_term'

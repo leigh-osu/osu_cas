@@ -2,6 +2,12 @@ uuid: b93604ba-fc51-5a71-9872-e25b587758cb
 langcode: en
 status: true
 dependencies:
+  config:
+    - field.storage.node.body
+    - field.storage.node.field_project_start_year
+    - field.storage.node.field_project_thumbnail
+    - node.type.project
+    - taxonomy.vocabulary.organic_ag
   module:
     - group
     - node
@@ -363,10 +369,10 @@ display:
           id: gid
           table: group_relationship_field_data
           field: gid
-          relationship: group_content
+          relationship: group_relationship
           group_type: group
           admin_label: ''
-          entity_type: group_content
+          entity_type: group_relationship
           entity_field: gid
           plugin_id: numeric
           default_action: default
@@ -527,6 +533,7 @@ display:
           empty_table: false
           caption: ''
           description: ''
+          class: ''
       row:
         type: fields
         options:
@@ -543,16 +550,16 @@ display:
           replica: false
           query_tags: {  }
       relationships:
-        group_content:
-          id: group_content
+        group_relationship:
+          id: group_relationship
           table: node_field_data
-          field: group_content
+          field: group_relationship
           relationship: none
           group_type: group
           admin_label: 'Group placement'
-          plugin_id: group_content_to_entity_reverse
+          plugin_id: group_relationship_to_entity_reverse
           required: true
-          group_content_plugins: {  }
+          group_relation_plugins: {  }
       css_class: cas-projects
       use_ajax: false
       header: {  }
@@ -566,8 +573,12 @@ display:
         - route
         - url
         - url.query_args
+        - 'user.node_grants:view'
         - user.permissions
-      tags: {  }
+      tags:
+        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_project_start_year'
+        - 'config:field.storage.node.field_project_thumbnail'
   active:
     id: active
     display_title: 'Active Projects'
@@ -1054,6 +1065,7 @@ display:
           empty_table: false
           caption: ''
           description: ''
+          class: ''
       defaults:
         title: false
         pager: false
@@ -1073,8 +1085,12 @@ display:
         - route
         - url
         - url.query_args
+        - 'user.node_grants:view'
         - user.permissions
-      tags: {  }
+      tags:
+        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_project_start_year'
+        - 'config:field.storage.node.field_project_thumbnail'
   completed:
     id: completed
     display_title: 'Completed Projects'
@@ -1561,6 +1577,7 @@ display:
           empty_table: false
           caption: ''
           description: ''
+          class: ''
       defaults:
         title: false
         pager: false
@@ -1580,8 +1597,12 @@ display:
         - route
         - url
         - url.query_args
+        - 'user.node_grants:view'
         - user.permissions
-      tags: {  }
+      tags:
+        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_project_start_year'
+        - 'config:field.storage.node.field_project_thumbnail'
   organic:
     id: organic
     display_title: Projects
@@ -2001,6 +2022,7 @@ display:
           empty_table: false
           caption: ''
           description: ''
+          class: ''
       defaults:
         title: false
         pager: false
@@ -2020,5 +2042,8 @@ display:
         - route
         - url
         - url.query_args
+        - 'user.node_grants:view'
         - user.permissions
-      tags: {  }
+      tags:
+        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_project_start_year'

@@ -287,6 +287,7 @@ display:
         type: full
         options:
           offset: 0
+          pagination_heading_level: h4
           items_per_page: 100
           total_pages: null
           id: 0
@@ -304,7 +305,6 @@ display:
             offset: false
             offset_label: Offset
           quantity: 9
-          pagination_heading_level: h4
       exposed_form:
         type: basic
         options:
@@ -369,12 +369,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              client: '0'
-              accounting: '0'
-              lab_tech: '0'
-              lab_admin: '0'
-              site_admin: '0'
             reduce: false
           is_grouped: false
           group_info:

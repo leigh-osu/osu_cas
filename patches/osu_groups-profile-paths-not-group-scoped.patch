@@ -13,10 +13,11 @@ via their own pathauto patterns; exclude both bundles here so those patterns
 are left alone.
 
 diff --git a/modules/osu_groups_basic_group/src/Hook/OsuGroupsBasicGroupPathautoHooks.php b/modules/osu_groups_basic_group/src/Hook/OsuGroupsBasicGroupPathautoHooks.php
+index a6e8a8c..9f1d7a5 100644
 --- a/modules/osu_groups_basic_group/src/Hook/OsuGroupsBasicGroupPathautoHooks.php
 +++ b/modules/osu_groups_basic_group/src/Hook/OsuGroupsBasicGroupPathautoHooks.php
-@@ -34,6 +34,16 @@
-   public function pathautoPatternAlter(PathautoPatternInterface $pattern, array $context) {
+@@ -31,6 +31,16 @@ class OsuGroupsBasicGroupPathautoHooks {
+   public function pathautoPatternAlter(PathautoPatternInterface $pattern, array $context): void {
      if ($context['module'] === 'node' && ($context['op'] === 'update' || $context['op'] === 'bulkupdate')) {
        $node = $context['data']['node'];
 +      // Bundles that carry their own site-wide pattern. A person or a feed is
@@ -29,6 +30,6 @@ diff --git a/modules/osu_groups_basic_group/src/Hook/OsuGroupsBasicGroupPathauto
 +        return;
 +      }
 +
-       $group_content = $this->osuGroupsHandler->getGroupContentFromNode($node);
+       $group_relationship = $this->osuGroupsHandler->getGroupRelationshipFromNode($node);
  
-       if ($group_content) {
+       if (!$group_relationship) {

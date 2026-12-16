@@ -2,9 +2,30 @@ uuid: 496f47d3-885d-5d85-be0d-95b449731fcb
 langcode: en
 status: true
 dependencies:
+  config:
+    - field.storage.node.body
+    - field.storage.node.field_aeb_author
+    - field.storage.node.field_aeb_date
+    - field.storage.node.field_aeb_description
+    - field.storage.node.field_aeb_pdf
+    - field.storage.node.field_aeb_size
+    - field.storage.node.field_aeb_units
+    - field.storage.node.field_aeb_xls
+    - field.storage.node.field_tax_commodity
+    - field.storage.node.field_tax_region
+    - node.type.enterprise_budgets
+    - taxonomy.vocabulary.commodity
+    - taxonomy.vocabulary.geographic_region
+    - taxonomy.vocabulary.oregon_counties
+  content:
+    - 'taxonomy_term:geographic_region:1ed3e1e9-3c00-45de-a6e6-ae84cc06074b'
+    - 'taxonomy_term:geographic_region:57424b1e-7b1a-4e44-87ee-3e9169ef088d'
+    - 'taxonomy_term:geographic_region:68e14bbe-c82c-46bf-96b4-718964e2ae5c'
+    - 'taxonomy_term:geographic_region:d68a7ca7-73e9-4f52-bc62-029cfbc4fafa'
+    - 'taxonomy_term:geographic_region:e8bd0ea4-24cc-48e2-9640-033ab6e397f5'
+    - 'taxonomy_term:geographic_region:f2594019-bcb4-4a83-9b6b-e3e7f9ac3bed'
   module:
     - datetime
-    - media
     - node
     - options
     - taxonomy
@@ -1163,6 +1184,7 @@ display:
           empty_table: false
           caption: ''
           description: ''
+          class: ''
       row:
         type: fields
         options:
@@ -1189,11 +1211,21 @@ display:
       contexts:
         - 'languages:language_content'
         - 'languages:language_interface'
-        - route
         - url
         - url.query_args
+        - 'user.node_grants:view'
         - user.permissions
-      tags: {  }
+      tags:
+        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_aeb_author'
+        - 'config:field.storage.node.field_aeb_date'
+        - 'config:field.storage.node.field_aeb_description'
+        - 'config:field.storage.node.field_aeb_pdf'
+        - 'config:field.storage.node.field_aeb_size'
+        - 'config:field.storage.node.field_aeb_units'
+        - 'config:field.storage.node.field_aeb_xls'
+        - 'config:field.storage.node.field_tax_commodity'
+        - 'config:field.storage.node.field_tax_region'
   page:
     id: page
     display_title: 'Oregon Agricultural Enterprise Budgets'
@@ -1211,8 +1243,18 @@ display:
       contexts:
         - 'languages:language_content'
         - 'languages:language_interface'
-        - route
         - url
         - url.query_args
+        - 'user.node_grants:view'
         - user.permissions
-      tags: {  }
+      tags:
+        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_aeb_author'
+        - 'config:field.storage.node.field_aeb_date'
+        - 'config:field.storage.node.field_aeb_description'
+        - 'config:field.storage.node.field_aeb_pdf'
+        - 'config:field.storage.node.field_aeb_size'
+        - 'config:field.storage.node.field_aeb_units'
+        - 'config:field.storage.node.field_aeb_xls'
+        - 'config:field.storage.node.field_tax_commodity'
+        - 'config:field.storage.node.field_tax_region'

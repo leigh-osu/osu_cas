@@ -300,6 +300,7 @@ display:
               empty_column: false
               responsive: priority-low
           empty_table: true
+          class: ''
       row:
         type: fields
       query:

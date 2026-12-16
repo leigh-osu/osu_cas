@@ -3,11 +3,14 @@ langcode: en
 status: true
 dependencies:
   config:
+    - field.storage.node.field_plant_common_name
+    - field.storage.node.field_plant_genus
+    - field.storage.node.field_plant_latin_name
+    - field.storage.node.field_plant_type
     - node.type.plant
   module:
     - node
     - options
-    - user
 id: quick_search
 label: 'Quick search'
 module: views
@@ -526,6 +529,7 @@ display:
           empty_table: false
           caption: ''
           description: ''
+          class: ''
       row:
         type: fields
         options:
@@ -548,10 +552,16 @@ display:
     cache_metadata:
       max-age: -1
       contexts:
+        - 'languages:language_content'
         - 'languages:language_interface'
         - url
         - url.query_args
-      tags: {  }
+        - 'user.node_grants:view'
+      tags:
+        - 'config:field.storage.node.field_plant_common_name'
+        - 'config:field.storage.node.field_plant_genus'
+        - 'config:field.storage.node.field_plant_latin_name'
+        - 'config:field.storage.node.field_plant_type'
   page_1:
     id: page_1
     display_title: Page
@@ -563,7 +573,13 @@ display:
     cache_metadata:
       max-age: -1
       contexts:
+        - 'languages:language_content'
         - 'languages:language_interface'
         - url
         - url.query_args
-      tags: {  }
+        - 'user.node_grants:view'
+      tags:
+        - 'config:field.storage.node.field_plant_common_name'
+        - 'config:field.storage.node.field_plant_genus'
+        - 'config:field.storage.node.field_plant_latin_name'
+        - 'config:field.storage.node.field_plant_type'

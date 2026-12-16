@@ -3,9 +3,11 @@ langcode: en
 status: true
 dependencies:
   config:
-    - system.action.node_delete_action
+    - user.role.administrator
+    - user.role.architect
   module:
     - node
+    - osu_cas_multisite_groups
     - user
   enforced:
     module:
@@ -310,6 +312,7 @@ display:
               empty_column: false
               responsive: priority-low
           empty_table: true
+          class: ''
       row:
         type: fields
       query:
@@ -344,9 +347,9 @@ display:
         - 'languages:language_interface'
         - url
         - url.query_args
+        - 'user.node_grants:view'
         - user.roles
-      tags:
-        - node_list
+      tags: {  }
   page_1:
     id: page_1
     display_title: Page
@@ -369,6 +372,6 @@ display:
         - 'languages:language_interface'
         - url
         - url.query_args
+        - 'user.node_grants:view'
         - user.roles
-      tags:
-        - node_list
+      tags: {  }

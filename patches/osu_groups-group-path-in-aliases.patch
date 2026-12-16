@@ -36,9 +36,11 @@ starts with the group path and stays three segments at any menu depth.
 
 Applies on top of osu_groups-profile-paths-not-group-scoped.patch.
 
+diff --git a/modules/osu_groups_basic_group/src/Hook/OsuGroupsBasicGroupPathautoHooks.php b/modules/osu_groups_basic_group/src/Hook/OsuGroupsBasicGroupPathautoHooks.php
+index 9f1d7a5..24a3a29 100644
 --- a/modules/osu_groups_basic_group/src/Hook/OsuGroupsBasicGroupPathautoHooks.php
 +++ b/modules/osu_groups_basic_group/src/Hook/OsuGroupsBasicGroupPathautoHooks.php
-@@ -25,11 +25,17 @@
+@@ -25,11 +25,17 @@ class OsuGroupsBasicGroupPathautoHooks {
     * Using Patch from https://www.drupal.org/project/group/issues/2774827
     *
     * Group content that is not in a menu or is a top-level menu item uses
@@ -58,7 +60,7 @@ Applies on top of osu_groups-profile-paths-not-group-scoped.patch.
        $node = $context['data']['node'];
        // Bundles that carry their own site-wide pattern. A person or a feed is
        // not owned by the group it happens to be placed in, and forcing a
-@@ -51,9 +57,53 @@
+@@ -51,8 +57,52 @@ class OsuGroupsBasicGroupPathautoHooks {
  
        $menu_link = reset($menu_links);
  
@@ -73,13 +75,13 @@ Applies on top of osu_groups-profile-paths-not-group-scoped.patch.
 +      // A node in several groups is filed under the first one listed on it,
 +      // i.e. the group it was placed in first. That is its canonical group;
 +      // later ones only share it into other listings.
-+      $relationships = \Drupal::entityTypeManager()->getStorage('group_content')->loadByEntity($node);
++      $relationships = \Drupal::entityTypeManager()->getStorage('group_relationship')->loadByEntity($node);
 +      ksort($relationships);
-+      $group = $relationships ? reset($relationships)->getGroup() : $group_content->getGroup();
++      $group = $relationships ? reset($relationships)->getGroup() : $group_relationship->getGroup();
 +      $group_path = '';
 +      if ($group && $group->hasField('field_group_path')) {
 +        $group_path = trim((string) $group->get('field_group_path')->value, " /");
-       }
++      }
 +      $has_group_path = $group_path !== '' && preg_match('/^[a-z0-9]+(-[a-z0-9]+)*$/', $group_path);
 +
 +      // What follows the group segment. A site can put a bundle's content in
@@ -110,7 +112,6 @@ Applies on top of osu_groups-profile-paths-not-group-scoped.patch.
 +        // levels down it filled pathauto's length limit and the page's own
 +        // title was cut off.)
 +        $pattern->setPattern('/' . $group_path . '/[node:menu-link:parent:title]/[node:title]');
-+      }
+       }
      }
    }
- 

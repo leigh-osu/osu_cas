@@ -545,10 +545,10 @@ display:
           id: gid
           table: group_relationship_field_data
           field: gid
-          relationship: group_content
+          relationship: group_relationship
           group_type: group
           admin_label: ''
-          entity_type: group_content
+          entity_type: group_relationship
           entity_field: gid
           plugin_id: numeric
           default_action: default
@@ -578,9 +578,9 @@ display:
           not: false
         field_membership_type_target_id:
           id: field_membership_type_target_id
-          table: group_content__field_membership_type
+          table: group_relationship__field_membership_type
           field: field_membership_type_target_id
-          relationship: group_content
+          relationship: group_relationship
           group_type: group
           admin_label: ''
           plugin_id: numeric
@@ -831,6 +831,7 @@ display:
           empty_table: false
           caption: ''
           description: ''
+          class: ''
       row:
         type: fields
         options: {  }
@@ -843,16 +844,16 @@ display:
           replica: false
           query_tags: {  }
       relationships:
-        group_content:
-          id: group_content
+        group_relationship:
+          id: group_relationship
           table: node_field_data
-          field: group_content
+          field: group_relationship
           relationship: none
           group_type: group
           admin_label: 'Group placement'
-          plugin_id: group_content_to_entity_reverse
+          plugin_id: group_relationship_to_entity_reverse
           required: true
-          group_content_plugins: {  }
+          group_relation_plugins: {  }
       css_class: cas-people-listing
       header: {  }
       footer: {  }

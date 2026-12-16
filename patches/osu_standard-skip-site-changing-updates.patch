@@ -1,0 +1,104 @@
+Updates 10031 to 10037 do not change an existing CAS platform site.
+
+Going from osu_standard 1.1.30 to 1.2.x queues seven updates written for the
+central OSU sites. Deploys run database updates automatically, so each would
+change live sites without anyone choosing it:
+
+  10031  writes linkpurpose settings (not installed here)
+  10032  turns CAS auto-registration off
+  10033  disables the frontpage view
+  10034  raises image quality from 75 to 90
+  10035  grants 'administer media display' to architects
+  10036  installs CKEditor 5 and UI Icons modules and converts text formats;
+         it installs ui_icons_backport, which has no Drupal 11 release, so the
+         update fails outright on Drupal 11
+  10037  grants block and file permissions to several roles
+
+Each returns early. The schema version still advances to 10037, so later
+upstream updates run normally. To take one of these changes, make it in the
+site's configuration.
+
+diff --git a/osu_standard.install b/osu_standard.install
+index 468484f..e6668ff 100644
+--- a/osu_standard.install
++++ b/osu_standard.install
+@@ -845,6 +845,11 @@ function osu_standard_update_10030(&$sandbox): TranslatableMarkup {
+  * Update Linkpurpose excludes.
+  */
+ function osu_standard_update_10031(&$sandbox): TranslatableMarkup {
++  // CAS platform: Linkpurpose is not a profile dependency here; writing its settings
++  // would create config for a module that is not installed.
++  // The upstream body is kept below for reference and does not run.
++  return t('Skipped on the CAS platform.');
++
+   $config_factory = Drupal::service('config.factory');
+   $new_identifiers = [
+     '.localist-widget a',
+@@ -867,6 +872,10 @@ function osu_standard_update_10031(&$sandbox): TranslatableMarkup {
+  * Remove auto create user on CAS accounts.
+  */
+ function osu_standard_update_10032(&$sandbox): TranslatableMarkup {
++  // CAS platform: CAS auto-registration is a per-site decision on this platform.
++  // The upstream body is kept below for reference and does not run.
++  return t('Skipped on the CAS platform.');
++
+   $config_factory = Drupal::service('config.factory');
+   $cas_settings = $config_factory->getEditable('cas.settings');
+   $user_account_settings = $cas_settings->get('user_accounts');
+@@ -881,6 +890,10 @@ function osu_standard_update_10032(&$sandbox): TranslatableMarkup {
+  * Remove the frontpage view by default.
+  */
+ function osu_standard_update_10033(&$sandbox): TranslatableMarkup {
++  // CAS platform: The frontpage view is left as each site has it.
++  // The upstream body is kept below for reference and does not run.
++  return t('Skipped on the CAS platform.');
++
+   $config_factory = Drupal::service('config.factory');
+   $frontpage_view = $config_factory->getEditable('views.view.frontpage');
+   $frontpage_view->set('status', FALSE);
+@@ -893,6 +906,10 @@ function osu_standard_update_10033(&$sandbox): TranslatableMarkup {
+  * Update Image Quality to be at 90.
+  */
+ function osu_standard_update_10034(&$sandbox): TranslatableMarkup {
++  // CAS platform: Image quality is left as each site has it.
++  // The upstream body is kept below for reference and does not run.
++  return t('Skipped on the CAS platform.');
++
+   $config_factory = Drupal::service('config.factory');
+   $imagemagick_settings = $config_factory->getEditable('imagemagick.settings');
+   $imagemagick_settings->set('quality', 90);
+@@ -909,6 +926,10 @@ function osu_standard_update_10034(&$sandbox): TranslatableMarkup {
+  * Add the permission 'administer media display' to Architects.
+  */
+ function osu_standard_update_10035(&$sandbox): TranslatableMarkup {
++  // CAS platform: Role permissions are managed in each site's own configuration.
++  // The upstream body is kept below for reference and does not run.
++  return t('Skipped on the CAS platform.');
++
+   osu_standard_grant_permissions(['architect'], ['administer media display']);
+ 
+   return t('Adding Madrone Administration theme permissions.');
+@@ -918,6 +939,12 @@ function osu_standard_update_10035(&$sandbox): TranslatableMarkup {
+  * Update Drupal to use CKEditor 5 and UI Icons.
+  */
+ function osu_standard_update_10036(&$sandbox): TranslatableMarkup {
++  // CAS platform: The text formats were converted to CKEditor 5 by the platform itself,
++  // and ui_icons_backport, which this update installs, does not exist for
++  // Drupal 11.
++  // The upstream body is kept below for reference and does not run.
++  return t('Skipped on the CAS platform.');
++
+   $cke5_modules = [
+     'ckeditor_link_styles',
+     'ckeditor5',
+@@ -1041,6 +1068,10 @@ function osu_standard_update_10036(&$sandbox): TranslatableMarkup {
+  * Update role Permissions.
+  */
+ function osu_standard_update_10037(&$sandbox): TranslatableMarkup {
++  // CAS platform: Role permissions are managed in each site's own configuration.
++  // The upstream body is kept below for reference and does not run.
++  return t('Skipped on the CAS platform.');
++
+   $block_permissions = [
+     'access block library',
+     'create basic block content',

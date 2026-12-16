@@ -545,10 +545,10 @@ display:
           id: label_1
           table: group_relationship_field_data
           field: label
-          relationship: group_content_id
+          relationship: group_relationship_id
           group_type: group
           admin_label: ''
-          entity_type: group_content
+          entity_type: group_relationship
           entity_field: label
           plugin_id: field
           label: User
@@ -954,6 +954,7 @@ display:
         type: mini
         options:
           offset: 0
+          pagination_heading_level: h4
           items_per_page: 50
           total_pages: null
           id: 0
@@ -968,7 +969,6 @@ display:
             items_per_page_options_all_label: '- All -'
             offset: false
             offset_label: Offset
-          pagination_heading_level: h4
       exposed_form:
         type: basic
         options:
@@ -1045,12 +1045,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              client: '0'
-              accounting: '0'
-              lab_tech: '0'
-              lab_admin: '0'
-              site_admin: '0'
             placeholder: ''
           is_grouped: false
           group_info:
@@ -1191,6 +1185,7 @@ display:
           empty_table: false
           caption: ''
           description: ''
+          class: ''
       row:
         type: fields
       query:
@@ -1202,17 +1197,17 @@ display:
           replica: false
           query_tags: {  }
       relationships:
-        group_content_id:
-          id: group_content_id
+        group_relationship_id:
+          id: group_relationship_id
           table: groups_field_data
-          field: group_content_id
+          field: group_relationship_id
           relationship: none
           group_type: group
           admin_label: 'Group content'
           entity_type: group
-          plugin_id: group_to_group_content
+          plugin_id: group_to_group_relationship
           required: false
-          group_content_plugins:
+          group_relation_plugins:
             group_membership: group_membership
             'group_node:page': '0'
             'group_node:sample': '0'
@@ -1220,13 +1215,13 @@ display:
           id: gc__user
           table: group_relationship_field_data
           field: gc__user
-          relationship: group_content_id
+          relationship: group_relationship_id
           group_type: group
           admin_label: 'Group content User'
-          entity_type: group_content
-          plugin_id: group_content_to_entity
+          entity_type: group_relationship
+          plugin_id: group_relationship_to_entity
           required: false
-          group_content_plugins:
+          group_relation_plugins:
             group_membership: '0'
       header:
         area:

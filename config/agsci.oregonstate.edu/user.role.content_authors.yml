@@ -109,6 +109,7 @@ permissions:
   - 'manage layout builder component attributes'
   - 'mark as hidden in editoria11y'
   - 'mark as ok in editoria11y'
+  - 'rebuild node access permissions'
   - 'revert all revisions'
   - 'revert any basic block content revisions'
   - 'revert any osu_accordion block content revisions'

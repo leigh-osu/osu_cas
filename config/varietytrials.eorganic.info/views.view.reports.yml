@@ -3,6 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
+    - core.entity_view_mode.node.rss
     - field.storage.node.field_location
     - field.storage.node.field_report
     - node.type.trial_report
@@ -289,7 +290,7 @@ display:
         type: node_rss
         options:
           relationship: none
-          view_mode: default
+          view_mode: rss
       defaults:
         sorts: false
       display_extenders: {  }

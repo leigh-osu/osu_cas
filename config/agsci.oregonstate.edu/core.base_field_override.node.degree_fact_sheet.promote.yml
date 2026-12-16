@@ -1,0 +1,22 @@
+uuid: 39ee39d5-2f6b-4d91-bb58-31c9a4216a2a
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.degree_fact_sheet
+id: node.degree_fact_sheet.promote
+field_name: promote
+entity_type: node
+bundle: degree_fact_sheet
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

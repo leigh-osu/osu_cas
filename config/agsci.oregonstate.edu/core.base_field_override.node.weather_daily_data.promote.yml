@@ -1,0 +1,22 @@
+uuid: 5790d91e-1b5a-4876-b829-3ba4cc183484
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.weather_daily_data
+id: node.weather_daily_data.promote
+field_name: promote
+entity_type: node
+bundle: weather_daily_data
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

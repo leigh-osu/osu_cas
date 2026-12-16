@@ -281,6 +281,7 @@ permissions:
   - 'mark as ok in editoria11y'
   - 'override xmlsitemap link settings'
   - 'readonlymode access forms'
+  - 'rebuild node access permissions'
   - 'revert all revisions'
   - 'revert all sitewide alert revisions'
   - 'revert page revisions'

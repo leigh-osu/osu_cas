@@ -3,12 +3,12 @@ langcode: en
 status: true
 dependencies:
   config:
+    - field.storage.node.field_plant_common_name
+    - field.storage.node.field_plant_formatted_name
     - node.type.plant
-    - taxonomy.vocabulary.term_genus
   module:
     - node
-    - taxonomy
-    - user
+    - text
 id: sibling_species
 label: 'Sibling Species'
 module: views
@@ -345,6 +345,7 @@ display:
           empty_table: false
           caption: ''
           description: ''
+          class: ''
       row:
         type: fields
         options:
@@ -367,9 +368,13 @@ display:
     cache_metadata:
       max-age: -1
       contexts:
+        - 'languages:language_content'
         - 'languages:language_interface'
         - url
-      tags: {  }
+        - 'user.node_grants:view'
+      tags:
+        - 'config:field.storage.node.field_plant_common_name'
+        - 'config:field.storage.node.field_plant_formatted_name'
   block_1:
     id: block_1
     display_title: Block
@@ -381,6 +386,10 @@ display:
     cache_metadata:
       max-age: -1
       contexts:
+        - 'languages:language_content'
         - 'languages:language_interface'
         - url
-      tags: {  }
+        - 'user.node_grants:view'
+      tags:
+        - 'config:field.storage.node.field_plant_common_name'
+        - 'config:field.storage.node.field_plant_formatted_name'

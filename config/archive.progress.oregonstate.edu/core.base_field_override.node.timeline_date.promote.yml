@@ -1,0 +1,22 @@
+uuid: ef601ebe-434c-4f43-9305-743436d09c3e
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.timeline_date
+id: node.timeline_date.promote
+field_name: promote
+entity_type: node
+bundle: timeline_date
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "13c3e66f86e9ca1b3f361549e7011068",
+    "content-hash": "70ae3cc26f210678a73deececc3fee13",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -8234,17 +8234,17 @@
         },
         {
             "name": "drupal/group",
-            "version": "2.3.2",
+            "version": "3.3.6",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/group.git",
-                "reference": "2.3.2"
+                "reference": "3.3.6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/group-2.3.2.zip",
-                "reference": "2.3.2",
-                "shasum": "56e6cf3acbf776564ccb77b0924987ac807d3dbe"
+                "url": "https://ftp.drupal.org/files/projects/group-3.3.6.zip",
+                "reference": "3.3.6",
+                "shasum": "3934433d2cabae0700122fe1218a9c07b4cde337"
             },
             "require": {
                 "drupal/core": "^10.3 || ^11",
@@ -8253,13 +8253,13 @@
             },
             "require-dev": {
                 "drupal/variationcache": "^1.5",
-                "jangregor/phpstan-prophecy": "^1.0"
+                "jangregor/phpstan-prophecy": "^1.0 || ^2.0"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "2.3.2",
-                    "datestamp": "1746519483",
+                    "version": "3.3.6",
+                    "datestamp": "1797262765",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -8291,25 +8291,25 @@
                 "source": "https://git.drupalcode.org/project/group",
                 "issues": "https://drupal.org/project/issues/group"
             },
-            "published-time": "2025-05-06T08:17:57+00:00"
+            "published-time": "2026-12-14T15:38:34+00:00"
         },
         {
             "name": "drupal/group_content_menu",
-            "version": "2.0.8",
+            "version": "3.0.8",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/group_content_menu.git",
-                "reference": "2.0.8"
+                "reference": "3.0.8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/group_content_menu-2.0.8.zip",
-                "reference": "2.0.8",
-                "shasum": "a6d347525650a52f2a7f8a02f5f12ef863806354"
+                "url": "https://ftp.drupal.org/files/projects/group_content_menu-3.0.8.zip",
+                "reference": "3.0.8",
+                "shasum": "dd3574ccefaf0e8b20e7103a33fe4e20bdfeaea4"
             },
             "require": {
                 "drupal/core": "^10.3 || >=11.1.7 <11.2 || ^11.2",
-                "drupal/group": "^2"
+                "drupal/group": "^3.0@beta"
             },
             "require-dev": {
                 "drupal/tmgmt": "^1"
@@ -8317,8 +8317,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "2.0.8",
-                    "datestamp": "1767282134",
+                    "version": "3.0.8",
+                    "datestamp": "1767282481",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -8354,7 +8354,7 @@
                 "source": "https://git.drupalcode.org/project/group_content_menu",
                 "issues": "https://www.drupal.org/project/issues/group_content_menu"
             },
-            "published-time": "2026-01-01T15:42:08+00:00"
+            "published-time": "2026-01-01T15:47:56+00:00"
         },
         {
             "name": "drupal/honeypot",
@@ -15135,6 +15135,70 @@
             "published-time": "2024-10-07T20:15:06+00:00"
         },
         {
+            "name": "drupal/ui_icons",
+            "version": "1.1.3",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/ui_icons.git",
+                "reference": "1.1.3"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/ui_icons-1.1.3.zip",
+                "reference": "1.1.3",
+                "shasum": "0a7c1f148218fd7d35b3a54ed3d9fd80ed43d368"
+            },
+            "require": {
+                "drupal/core": "^11"
+            },
+            "require-dev": {
+                "drupal/link_attributes": "^2.0",
+                "drupal/linkit": "^7.0",
+                "drupal/linkit_attributes": "*",
+                "drupal/ui_icons_field": "*",
+                "drupal/ui_icons_field-ui_icons_field": "*",
+                "drupal/ui_icons_field_linkit": "*",
+                "drupal/ui_icons_picker": "*",
+                "drupal/ui_icons_text": "*",
+                "drupal/ui_patterns": "^2"
+            },
+            "type": "drupal-module",
+            "extra": {
+                "drupal": {
+                    "version": "1.1.3",
+                    "datestamp": "1792604177",
+                    "security-coverage": {
+                        "status": "covered",
+                        "message": "Covered by Drupal's security advisory policy"
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "mogtofu33",
+                    "homepage": "https://www.drupal.org/user/278510"
+                },
+                {
+                    "name": "pdureau",
+                    "homepage": "https://www.drupal.org/user/1903334"
+                }
+            ],
+            "description": "The UI Icons module is a generic icon manager for Drupal.",
+            "homepage": "https://www.drupal.org/project/ui_icons",
+            "keywords": [
+                "Actively maintained",
+                "Content display"
+            ],
+            "support": {
+                "source": "https://git.drupalcode.org/project/ui_icons"
+            },
+            "published-time": "2026-10-21T08:05:59+00:00"
+        },
+        {
             "name": "drupal/ui_patterns",
             "version": "2.0.23",
             "source": {
@@ -21453,16 +21517,16 @@
         },
         {
             "name": "osu-wams/madrone",
-            "version": "1.5.5",
+            "version": "1.5.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/osu-wams/madrone.git",
-                "reference": "661f328a64e2a6d5f6b81514a1f67fca5ca5a2a5"
+                "reference": "5946a6ff38cf73c43f1791854ae109bceba873d2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/osu-wams/madrone/zipball/661f328a64e2a6d5f6b81514a1f67fca5ca5a2a5",
-                "reference": "661f328a64e2a6d5f6b81514a1f67fca5ca5a2a5",
+                "url": "https://api.github.com/repos/osu-wams/madrone/zipball/5946a6ff38cf73c43f1791854ae109bceba873d2",
+                "reference": "5946a6ff38cf73c43f1791854ae109bceba873d2",
                 "shasum": ""
             },
             "require-dev": {
@@ -21530,10 +21594,10 @@
             ],
             "description": "Drupal Theme for OSU",
             "support": {
-                "source": "https://github.com/osu-wams/madrone/tree/1.5.5",
+                "source": "https://github.com/osu-wams/madrone/tree/1.5.6",
                 "issues": "https://github.com/osu-wams/madrone/issues"
             },
-            "time": "2026-11-16T23:32:55+00:00"
+            "time": "2026-11-19T00:05:08+00:00"
         },
         {
             "name": "osu-wams/osu_block_types",
@@ -21826,20 +21890,20 @@
         },
         {
             "name": "osu-wams/osu_groups",
-            "version": "2.2.4",
+            "version": "3.0.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/osu-wams/osu_groups.git",
-                "reference": "f50cf3b544147065104b6950a697839e54160f41"
+                "reference": "f99f11c7d007981d38b69f64f550ade7822f1731"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/osu-wams/osu_groups/zipball/f50cf3b544147065104b6950a697839e54160f41",
-                "reference": "f50cf3b544147065104b6950a697839e54160f41",
+                "url": "https://api.github.com/repos/osu-wams/osu_groups/zipball/f99f11c7d007981d38b69f64f550ade7822f1731",
+                "reference": "f99f11c7d007981d38b69f64f550ade7822f1731",
                 "shasum": ""
             },
             "require": {
-                "drupal/group": "^2.0"
+                "drupal/group": "^3.0 || ^4.0"
             },
             "require-dev": {
                 "dealerdirect/phpcodesniffer-composer-installer": "^1.2",
@@ -21859,6 +21923,12 @@
                 ],
                 "twigcs": [
                     "twigcs --twig-version=2"
+                ],
+                "php-cs-fixer": [
+                    "php-cs-fixer check"
+                ],
+                "php-cs-fixer-fix": [
+                    "php-cs-fixer fix"
                 ]
             },
             "license": [
@@ -21872,10 +21942,10 @@
             ],
             "description": "Drupal Module for OSU Groups",
             "support": {
-                "source": "https://github.com/osu-wams/osu_groups/tree/2.2.4",
+                "source": "https://github.com/osu-wams/osu_groups/tree/3.0.5",
                 "issues": "https://github.com/osu-wams/osu_groups/issues"
             },
-            "time": "2026-12-11T00:06:27+00:00"
+            "time": "2026-12-11T00:07:04+00:00"
         },
         {
             "name": "osu-wams/osu_icon_field",
@@ -22390,22 +22460,25 @@
         },
         {
             "name": "osu-wams/osu_standard",
-            "version": "1.1.30",
+            "version": "1.2.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/osu-wams/osu_standard.git",
-                "reference": "c5993ec2f9bbc7ae82e8cb0a458f5ea12f843750"
+                "reference": "130dfc1b65116eff51f798216894ad0fc04984a3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/osu-wams/osu_standard/zipball/c5993ec2f9bbc7ae82e8cb0a458f5ea12f843750",
-                "reference": "c5993ec2f9bbc7ae82e8cb0a458f5ea12f843750",
+                "url": "https://api.github.com/repos/osu-wams/osu_standard/zipball/130dfc1b65116eff51f798216894ad0fc04984a3",
+                "reference": "130dfc1b65116eff51f798216894ad0fc04984a3",
                 "shasum": ""
             },
             "require-dev": {
-                "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
-                "drupal/coder": "^8.3",
-                "squizlabs/php_codesniffer": "^3.13"
+                "dealerdirect/phpcodesniffer-composer-installer": "^1.2",
+                "drupal/coder": "^9.0",
+                "drupol/phpcsfixer-configs-drupal": "^2.2",
+                "friendsofphp/php-cs-fixer": "^3.95",
+                "friendsoftwig/twigcs": "^6.6",
+                "squizlabs/php_codesniffer": "^4.0"
             },
             "type": "drupal-custom-profile",
             "scripts": {
@@ -22430,10 +22503,10 @@
             ],
             "description": "Standard Drupal Installation Profile for OSU.",
             "support": {
-                "source": "https://github.com/osu-wams/osu_standard/tree/1.1.30",
+                "source": "https://github.com/osu-wams/osu_standard/tree/1.2.6",
                 "issues": "https://github.com/osu-wams/osu_standard/issues"
             },
-            "time": "2026-03-26T23:24:13+00:00"
+            "time": "2026-12-12T01:12:30+00:00"
         },
         {
             "name": "osu-wams/osu_story",

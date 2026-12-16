@@ -95,6 +95,7 @@ permissions:
   - 'manage editoria11y results'
   - 'mark as hidden in editoria11y'
   - 'mark as ok in editoria11y'
+  - 'rebuild node access permissions'
   - 'revert any basic block content revisions'
   - 'revert any osu_accordion block content revisions'
   - 'revert any osu_card block content revisions'

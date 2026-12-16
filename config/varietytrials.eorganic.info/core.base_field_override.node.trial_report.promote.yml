@@ -1,0 +1,22 @@
+uuid: c4433fa5-7938-4706-b603-bec4a5b5de48
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.trial_report
+id: node.trial_report.promote
+field_name: promote
+entity_type: node
+bundle: trial_report
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

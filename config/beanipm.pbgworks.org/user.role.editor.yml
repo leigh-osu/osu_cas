@@ -33,6 +33,7 @@ permissions:
   - 'delete own page content'
   - 'edit any page content'
   - 'edit own page content'
+  - 'rebuild node access permissions'
   - 'revert page revisions'
   - 'use text format filtered_html'
   - 'view own unpublished content'

@@ -10,7 +10,5 @@ allowed_types:
   - oap_magazine
   - oap_sections
   - timeline_date
-block:
-  navigation:
-    mode: 'book pages'
 child_type: article
+book_sort: weight

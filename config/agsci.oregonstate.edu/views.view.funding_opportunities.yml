@@ -2,6 +2,16 @@ uuid: a634d353-b16d-576b-a550-e7b9a5448e67
 langcode: en
 status: true
 dependencies:
+  config:
+    - field.storage.node.body
+    - field.storage.node.field_fundop_due_date_full
+    - field.storage.node.field_fundop_link
+    - field.storage.node.field_fundop_number
+    - field.storage.node.field_fundop_sponsor
+    - node.type.funding_opportunities
+    - taxonomy.vocabulary.type
+  content:
+    - 'taxonomy_term:type:e876fc55-53b1-4301-9218-bdc89f3d0c6e'
   module:
     - datetime
     - link
@@ -871,6 +881,7 @@ display:
           empty_table: false
           caption: ''
           description: ''
+          class: ''
       row:
         type: fields
         options:
@@ -897,11 +908,16 @@ display:
       contexts:
         - 'languages:language_content'
         - 'languages:language_interface'
-        - route
         - url
         - url.query_args
+        - 'user.node_grants:view'
         - user.permissions
-      tags: {  }
+      tags:
+        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_fundop_due_date_full'
+        - 'config:field.storage.node.field_fundop_link'
+        - 'config:field.storage.node.field_fundop_number'
+        - 'config:field.storage.node.field_fundop_sponsor'
   international:
     id: international
     display_title: 'Find Funding'
@@ -1734,6 +1750,7 @@ display:
           empty_table: false
           caption: ''
           description: ''
+          class: ''
       defaults:
         title: false
         style: false
@@ -1763,11 +1780,16 @@ display:
       contexts:
         - 'languages:language_content'
         - 'languages:language_interface'
-        - route
         - url
         - url.query_args
+        - 'user.node_grants:view'
         - user.permissions
-      tags: {  }
+      tags:
+        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_fundop_due_date_full'
+        - 'config:field.storage.node.field_fundop_link'
+        - 'config:field.storage.node.field_fundop_number'
+        - 'config:field.storage.node.field_fundop_sponsor'
   open_ended:
     id: open_ended
     display_title: 'Find Funding'
@@ -2434,6 +2456,7 @@ display:
           empty_table: false
           caption: ''
           description: ''
+          class: ''
       defaults:
         title: false
         style: false
@@ -2463,11 +2486,15 @@ display:
       contexts:
         - 'languages:language_content'
         - 'languages:language_interface'
-        - route
         - url
         - url.query_args
+        - 'user.node_grants:view'
         - user.permissions
-      tags: {  }
+      tags:
+        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_fundop_link'
+        - 'config:field.storage.node.field_fundop_number'
+        - 'config:field.storage.node.field_fundop_sponsor'
   research:
     id: research
     display_title: 'Find Funding'
@@ -3255,6 +3282,7 @@ display:
           empty_table: false
           caption: ''
           description: ''
+          class: ''
       defaults:
         title: false
         style: false
@@ -3284,8 +3312,13 @@ display:
       contexts:
         - 'languages:language_content'
         - 'languages:language_interface'
-        - route
         - url
         - url.query_args
+        - 'user.node_grants:view'
         - user.permissions
-      tags: {  }
+      tags:
+        - 'config:field.storage.node.body'
+        - 'config:field.storage.node.field_fundop_due_date_full'
+        - 'config:field.storage.node.field_fundop_link'
+        - 'config:field.storage.node.field_fundop_number'
+        - 'config:field.storage.node.field_fundop_sponsor'

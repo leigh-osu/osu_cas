@@ -5,71 +5,19 @@ permission too, or a fresh site:install fails with "Configuration objects
 provided by osu_standard have unmet dependencies: user.role.architect
 (linkpurpose)".
 
-diff --git a/osu_standard.info.yml b/osu_standard.info.yml
---- a/osu_standard.info.yml
-+++ b/osu_standard.info.yml
-@@ -105,7 +105,6 @@
-   - layout_builder_restrictions_by_region
-   - libraries
-   - linkit
--  - linkpurpose
-   - media_bulk_upload
-   - media_bulk_upload_dropzonejs
-   - memcache
-diff --git a/config/install/user.role.architect.yml b/config/install/user.role.architect.yml
---- a/config/install/user.role.architect.yml
-+++ b/config/install/user.role.architect.yml
-@@ -48,5 +48,4 @@
-     - layout_builder_restrictions
-     - linkit
--    - linkpurpose
-     - media
-     - media_bulk_upload
-@@ -131,5 +130,4 @@
-   - 'administer layout builder component attributes'
-   - 'administer linkit profiles'
--  - 'administer linkpurpose'
-   - 'administer media'
-   - 'administer media display'
-diff --git a/config/install/user.role.dx_administrator.yml b/config/install/user.role.dx_administrator.yml
---- a/config/install/user.role.dx_administrator.yml
-+++ b/config/install/user.role.dx_administrator.yml
-@@ -52,5 +52,4 @@
-     - layout_builder_restrictions
-     - linkit
--    - linkpurpose
-     - media
-     - media_bulk_upload
-@@ -148,5 +147,4 @@
-   - 'administer layout builder component attributes'
-   - 'administer linkit profiles'
--  - 'administer linkpurpose'
-   - 'administer madrone theme'
-   - 'administer media'
-diff --git a/config/install/user.role.manage_site_configuration.yml b/config/install/user.role.manage_site_configuration.yml
---- a/config/install/user.role.manage_site_configuration.yml
-+++ b/config/install/user.role.manage_site_configuration.yml
-@@ -14,5 +14,4 @@
-     - honeypot
-     - linkit
--    - linkpurpose
-     - node_revision_delete
-     - path
-@@ -43,5 +42,4 @@
-   - 'administer honeypot'
-   - 'administer linkit profiles'
--  - 'administer linkpurpose'
-   - 'administer madrone theme'
-   - 'administer menu'
+
+Re-rolled for osu_standard 1.2.6.
+
 diff --git a/config/install/linkpurpose.settings.yml b/config/install/linkpurpose.settings.yml
 deleted file mode 100644
+index 584e90e..0000000
 --- a/config/install/linkpurpose.settings.yml
 +++ /dev/null
 @@ -1,69 +0,0 @@
 -domain: ''
 -roots: ''
 -shadowComponents: ''
--ignore: '#toolbar-administration a,#block-madrone-sitebranding a,#madrone-primary-menu-container a,.block-superfish a,.block-menu a,.block-group-content-menu a'
+-ignore: '#toolbar-administration a,#block-madrone-sitebranding a,#madrone-primary-menu-container a,.block-superfish a,.block-menu a,.block-group-content-menu a,.localist-widget a,#lclst_widget_footer a'
 -hideIcon: ''
 -noRunIfPresent: ''
 -noRunIfAbsent: ''
@@ -135,3 +83,75 @@ deleted file mode 100644
 -purposeNewWindowIconType: html
 -purposeNewWindowIconPosition: beforeend
 -purposeNewWindowIconClasses: ''
+diff --git a/config/install/user.role.architect.yml b/config/install/user.role.architect.yml
+index 9aa336f..25620a1 100644
+--- a/config/install/user.role.architect.yml
++++ b/config/install/user.role.architect.yml
+@@ -47,7 +47,6 @@ dependencies:
+     - layout_builder_component_attributes
+     - layout_builder_restrictions
+     - linkit
+-    - linkpurpose
+     - media
+     - media_bulk_upload
+     - metatag
+@@ -129,7 +128,6 @@ permissions:
+   - 'administer image styles'
+   - 'administer layout builder component attributes'
+   - 'administer linkit profiles'
+-  - 'administer linkpurpose'
+   - 'administer madrone theme'
+   - 'administer media'
+   - 'administer media display'
+diff --git a/config/install/user.role.dx_administrator.yml b/config/install/user.role.dx_administrator.yml
+index db1b1a5..87f7246 100644
+--- a/config/install/user.role.dx_administrator.yml
++++ b/config/install/user.role.dx_administrator.yml
+@@ -51,7 +51,6 @@ dependencies:
+     - layout_builder_component_attributes
+     - layout_builder_restrictions
+     - linkit
+-    - linkpurpose
+     - media
+     - media_bulk_upload
+     - metatag
+@@ -145,7 +144,6 @@ permissions:
+   - 'administer image styles'
+   - 'administer layout builder component attributes'
+   - 'administer linkit profiles'
+-  - 'administer linkpurpose'
+   - 'administer madrone theme'
+   - 'administer media'
+   - 'administer media display'
+diff --git a/config/install/user.role.manage_site_configuration.yml b/config/install/user.role.manage_site_configuration.yml
+index 12451bd..0db0291 100644
+--- a/config/install/user.role.manage_site_configuration.yml
++++ b/config/install/user.role.manage_site_configuration.yml
+@@ -11,7 +11,6 @@ dependencies:
+     - google_tag
+     - honeypot
+     - linkit
+-    - linkpurpose
+     - node_revision_delete
+     - osu_roles
+     - path
+@@ -40,7 +39,6 @@ permissions:
+   - 'administer google_tag_container'
+   - 'administer honeypot'
+   - 'administer linkit profiles'
+-  - 'administer linkpurpose'
+   - 'administer madrone theme'
+   - 'administer menu'
+   - 'administer node_revision_delete'
+diff --git a/osu_standard.info.yml b/osu_standard.info.yml
+index b8e341a..558e774 100644
+--- a/osu_standard.info.yml
++++ b/osu_standard.info.yml
+@@ -109,7 +109,6 @@ dependencies:
+   - layout_builder_restrictions_by_region
+   - libraries
+   - linkit
+-  - linkpurpose
+   - media_bulk_upload
+   - media_bulk_upload_dropzonejs
+   - memcache

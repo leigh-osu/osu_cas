@@ -6,79 +6,87 @@ deleted by osu_google_tag's own update hook. The shipped role configs
 must drop their google_tag dependency and permission too, or a fresh
 site:install fails on unmet dependencies.
 
-diff --git a/osu_standard.info.yml b/osu_standard.info.yml
---- a/osu_standard.info.yml
-+++ b/osu_standard.info.yml
-@@ -95,7 +95,6 @@
-   - fontawesome
-   - google_analytics
-   - google_cse
--  - google_tag
-   - honeypot
-   - image_effects
-   - imagemagick
-@@ -159,7 +158,6 @@
-   # Custom Modules
-   - osu_bootstrap_layout_builder
-   - osu_ckeditor_plugins
--  - osu_google_tag
-   - osu_simple_popup_blocks
-   - osu_default_content
-   - osu_media
+
+Re-rolled for osu_standard 1.2.6 (the permission is now
+'administer google_tag_container').
+
 diff --git a/config/install/user.role.architect.yml b/config/install/user.role.architect.yml
+index 25620a1..712f2a4 100644
 --- a/config/install/user.role.architect.yml
 +++ b/config/install/user.role.architect.yml
-@@ -39,7 +39,6 @@
+@@ -39,7 +39,6 @@ dependencies:
      - file
+     - file_delete
      - filter
-     - google_analytics
 -    - google_tag
      - help
      - honeypot
      - image
-@@ -124,7 +123,6 @@
+@@ -123,7 +122,6 @@ permissions:
+   - 'administer feeds'
    - 'administer feeds_tamper'
    - 'administer filters'
-   - 'administer google analytics'
--  - 'administer google tag manager'
+-  - 'administer google_tag_container'
    - 'administer honeypot'
    - 'administer image styles'
    - 'administer layout builder component attributes'
 diff --git a/config/install/user.role.dx_administrator.yml b/config/install/user.role.dx_administrator.yml
+index 87f7246..97fc562 100644
 --- a/config/install/user.role.dx_administrator.yml
 +++ b/config/install/user.role.dx_administrator.yml
-@@ -43,7 +43,6 @@
+@@ -43,7 +43,6 @@ dependencies:
+     - filter
      - fontawesome
-     - google_analytics
      - google_cse
 -    - google_tag
      - help
      - honeypot
      - image
-@@ -141,7 +140,6 @@
+@@ -139,7 +138,6 @@ permissions:
+   - 'administer feeds_feed_type labels'
    - 'administer feeds_tamper'
    - 'administer filters'
-   - 'administer google analytics'
--  - 'administer google tag manager'
+-  - 'administer google_tag_container'
    - 'administer honeypot'
    - 'administer image styles'
    - 'administer layout builder component attributes'
 diff --git a/config/install/user.role.manage_site_configuration.yml b/config/install/user.role.manage_site_configuration.yml
+index 0db0291..7bc7713 100644
 --- a/config/install/user.role.manage_site_configuration.yml
 +++ b/config/install/user.role.manage_site_configuration.yml
-@@ -10,7 +10,6 @@
+@@ -8,7 +8,6 @@ dependencies:
+     - crop
      - date_ap_style
      - easy_breadcrumb
-     - google_analytics
 -    - google_tag
      - honeypot
      - linkit
      - node_revision_delete
-@@ -38,7 +37,6 @@
+@@ -36,7 +35,6 @@ permissions:
+   - 'administer ap style settings'
    - 'administer crop types'
    - 'administer easy breadcrumb'
-   - 'administer google analytics'
--  - 'administer google tag manager'
+-  - 'administer google_tag_container'
    - 'administer honeypot'
    - 'administer linkit profiles'
    - 'administer madrone theme'
+diff --git a/osu_standard.info.yml b/osu_standard.info.yml
+index 558e774..0fafe4a 100644
+--- a/osu_standard.info.yml
++++ b/osu_standard.info.yml
+@@ -98,7 +98,6 @@ dependencies:
+   - focal_point
+   - fontawesome
+   - google_cse
+-  - google_tag
+   - honeypot
+   - image_effects
+   - imagemagick
+@@ -169,7 +168,6 @@ dependencies:
+   - osu_block_types
+   - osu_bootstrap_layout_builder
+   - osu_default_content
+-  - osu_google_tag
+   - osu_media
+   - osu_roles
+   - osu_seckit
