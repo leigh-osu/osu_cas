@@ -54,8 +54,7 @@ additional_fqdns:
   - ddev.landscapeplants.oregonstate.edu
   - ddev.letitiacarson.oregonstate.edu
   - ddev.marineresearch.oregonstate.edu
-  # MMI migration (branch mmi-migration): domain record created by
-  # scripts-dev/mmi_domain_record.php, also in the config export.
+  # Marine Mammal Institute, live on prod since 2026-12-19.
   - ddev.mmi.oregonstate.edu
   - ddev.nichemeatprocessing.org
   - ddev.open-sensing.org
