@@ -19457,16 +19457,16 @@
         },
         {
             "name": "leigh-osu/manzanita",
-            "version": "v1.4.1",
+            "version": "v1.4.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/leigh-osu/manzanita.git",
-                "reference": "7c3ed969c78412f8fbc3538f85705fe463816d83"
+                "reference": "9830a31bf9b3ac8f2b4936b7145904a445c95ebc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/leigh-osu/manzanita/zipball/7c3ed969c78412f8fbc3538f85705fe463816d83",
-                "reference": "7c3ed969c78412f8fbc3538f85705fe463816d83",
+                "url": "https://api.github.com/repos/leigh-osu/manzanita/zipball/9830a31bf9b3ac8f2b4936b7145904a445c95ebc",
+                "reference": "9830a31bf9b3ac8f2b4936b7145904a445c95ebc",
                 "shasum": ""
             },
             "type": "drupal-custom-theme",
@@ -19481,10 +19481,10 @@
             ],
             "description": "Drupal Theme for OSU College of Agricultural Sciences",
             "support": {
-                "source": "https://github.com/leigh-osu/manzanita/tree/v1.4.1",
+                "source": "https://github.com/leigh-osu/manzanita/tree/v1.4.2",
                 "issues": "https://github.com/leigh-osu/manzanita/issues"
             },
-            "time": "2026-12-21T01:16:24+00:00"
+            "time": "2026-12-21T17:33:04+00:00"
         },
         {
             "name": "leigh-osu/osu_beanipm",
@@ -19544,16 +19544,16 @@
         },
         {
             "name": "leigh-osu/osu_cas_multisite",
-            "version": "v1.43.2",
+            "version": "v1.43.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/leigh-osu/osu_cas_multisite.git",
-                "reference": "41d6ccbe7e6d907405af05089e2308508c03f357"
+                "reference": "7a8ea557d00d7b870cced865dd383c26b6e49e53"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/leigh-osu/osu_cas_multisite/zipball/41d6ccbe7e6d907405af05089e2308508c03f357",
-                "reference": "41d6ccbe7e6d907405af05089e2308508c03f357",
+                "url": "https://api.github.com/repos/leigh-osu/osu_cas_multisite/zipball/7a8ea557d00d7b870cced865dd383c26b6e49e53",
+                "reference": "7a8ea557d00d7b870cced865dd383c26b6e49e53",
                 "shasum": ""
             },
             "require": {
@@ -19562,10 +19562,10 @@
             "type": "drupal-custom-module",
             "description": "Shared helpers and theming for the OSU CAS multisite platform; the osu_cas_multisite_degrees submodule carries the degree fact sheet rendering.",
             "support": {
-                "source": "https://github.com/leigh-osu/osu_cas_multisite/tree/v1.43.2",
+                "source": "https://github.com/leigh-osu/osu_cas_multisite/tree/v1.43.3",
                 "issues": "https://github.com/leigh-osu/osu_cas_multisite/issues"
             },
-            "time": "2026-12-21T00:52:02+00:00"
+            "time": "2026-12-21T17:33:08+00:00"
         },
         {
             "name": "leigh-osu/osu_cas_site_sync",
