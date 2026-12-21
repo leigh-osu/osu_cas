@@ -40,8 +40,8 @@ $sites['marineresearch.oregonstate.edu'] = 'agsci.oregonstate.edu';
 $sites['ichthyology.oregonstate.edu'] = 'agsci.oregonstate.edu';
 $sites['infews.org'] = 'agsci.oregonstate.edu';
 $sites['letitiacarson.oregonstate.edu'] = 'agsci.oregonstate.edu';
-// MMI migration (branch mmi-migration). Also serves ddev.mmi.oregonstate.edu
-// locally via core's leading-fragment fallback.
+// Marine Mammal Institute, live on prod since 2026-12-19. Also serves
+// ddev.mmi.oregonstate.edu locally via core's leading-fragment fallback.
 $sites['mmi.oregonstate.edu'] = 'agsci.oregonstate.edu';
 $sites['nichemeatprocessing.org'] = 'agsci.oregonstate.edu';
 $sites['open-sensing.org'] = 'agsci.oregonstate.edu';
@@ -191,9 +191,6 @@ $sites['marineresearch.prod.oregonstate.edu'] = 'agsci.oregonstate.edu';
 $sites['osuseafoodlab.prod.oregonstate.edu'] = 'agsci.oregonstate.edu';
 $sites['ourwillamette.prod.oregonstate.edu'] = 'agsci.oregonstate.edu';
 $sites['owri.prod.oregonstate.edu'] = 'agsci.oregonstate.edu';
-// MMI is tested here until mmi.oregonstate.edu is cut over; see
-// settings.acquia-domains.php.
-$sites['mmi.prod.oregonstate.edu'] = 'agsci.oregonstate.edu';
 $sites['plantbreeding.prod.oregonstate.edu'] = 'agsci.oregonstate.edu';
 $sites['prod.infews.org'] = 'agsci.oregonstate.edu';
 $sites['prod.nichemeatprocessing.org'] = 'agsci.oregonstate.edu';

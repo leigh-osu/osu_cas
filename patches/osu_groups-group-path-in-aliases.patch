@@ -58,7 +58,7 @@ Applies on top of osu_groups-profile-paths-not-group-scoped.patch.
        $node = $context['data']['node'];
        // Bundles that carry their own site-wide pattern. A person or a feed is
        // not owned by the group it happens to be placed in, and forcing a
-@@ -51,9 +57,53 @@
+@@ -51,9 +57,52 @@
  
        $menu_link = reset($menu_links);
  
@@ -71,10 +71,9 @@ Applies on top of osu_groups-profile-paths-not-group-scoped.patch.
 +      // hyphens), so it goes into the pattern as literal text.
 +      //
 +      // A node in several groups is filed under the first one listed on it,
-+      // i.e. the group it was placed in first. That is its canonical group;
++      // in the order the storage returns them. That is its canonical group;
 +      // later ones only share it into other listings.
 +      $relationships = \Drupal::entityTypeManager()->getStorage('group_content')->loadByEntity($node);
-+      ksort($relationships);
 +      $group = $relationships ? reset($relationships)->getGroup() : $group_content->getGroup();
 +      $group_path = '';
 +      if ($group && $group->hasField('field_group_path')) {

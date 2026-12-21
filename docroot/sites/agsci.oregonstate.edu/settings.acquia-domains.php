@@ -44,8 +44,7 @@ if (in_array($ah_env, ['dev', 'stage'], TRUE)) {
   'ichthyology_oregonstate_edu' => 'ichthyology.oregonstate.edu',
   'infews_org' => 'infews.org',
   'letitiacarson_oregonstate_edu' => 'letitiacarson.oregonstate.edu',
-  // MMI migration (branch mmi-migration): record created in-site by
-  // scripts-dev/mmi_domain_record.php, also in the config export.
+  // Marine Mammal Institute, live on prod since 2026-12-19.
   'mmi_oregonstate_edu' => 'mmi.oregonstate.edu',
   'nichemeatprocessing_org' => 'nichemeatprocessing.org',
   'open_sensing_org' => 'open-sensing.org',
@@ -77,7 +76,8 @@ if (in_array($ah_env, ['dev', 'stage'], TRUE)) {
 // hostname, X.prod.oregonstate.edu, so they can be tested there while the
 // real hostname still points at the old site. At cutover, remove the domain
 // from this list (and deploy before moving the hostname).
-//   mmi_oregonstate_edu: cut over to mmi.oregonstate.edu 2026-12-19, removed.
+// The list is empty: mmi_oregonstate_edu, its last entry, was cut over to
+// mmi.oregonstate.edu on 2026-12-19.
 if ($ah_env === 'prod') {
   $osu_cas_prelaunch_records = [];
   foreach ($osu_cas_prelaunch_records as $osu_cas_record_id => $osu_cas_hostname) {
