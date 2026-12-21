@@ -1543,7 +1543,7 @@ display:
         type: data_export
         options:
           formats:
-            csv: csv
+            xlsx: xlsx
           csv_settings:
             delimiter: ','
             enclosure: '"'
@@ -1586,11 +1586,11 @@ display:
               raw_output: false
       display_description: ''
       display_extenders: {  }
-      path: client-samples-archive/%/csv
+      path: client-samples-archive/%/xlsx
       displays:
         page_1: page_1
         default: '0'
-      filename: samples-archive.csv
+      filename: samples-archive.xlsx
       automatic_download: false
       export_filesystem: private
       custom_redirect_path: false

@@ -19626,16 +19626,16 @@
         },
         {
             "name": "leigh-osu/osu_endophyte",
-            "version": "v2.3.0",
+            "version": "v2.3.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/leigh-osu/osu_endophyte.git",
-                "reference": "a73dfb04054ffdbd1c5e375e51768406269defa9"
+                "reference": "a2154432342a4159aa5e67c200f6c14143ac35d5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/leigh-osu/osu_endophyte/zipball/a73dfb04054ffdbd1c5e375e51768406269defa9",
-                "reference": "a73dfb04054ffdbd1c5e375e51768406269defa9",
+                "url": "https://api.github.com/repos/leigh-osu/osu_endophyte/zipball/a2154432342a4159aa5e67c200f6c14143ac35d5",
+                "reference": "a2154432342a4159aa5e67c200f6c14143ac35d5",
                 "shasum": ""
             },
             "require": {
@@ -19656,10 +19656,10 @@
             ],
             "description": "Sample workflow, test certificates and lab statistics for the OSU Endophyte Service Lab.",
             "support": {
-                "source": "https://github.com/leigh-osu/osu_endophyte/tree/v2.3.0",
+                "source": "https://github.com/leigh-osu/osu_endophyte/tree/v2.3.1",
                 "issues": "https://github.com/leigh-osu/osu_endophyte/issues"
             },
-            "time": "2026-12-11T22:08:47+00:00"
+            "time": "2026-12-21T02:18:41+00:00"
         },
         {
             "name": "leigh-osu/osu_landscapeplants",
