@@ -886,6 +886,7 @@ display:
         type: full
         options:
           offset: 0
+          pagination_heading_level: h4
           items_per_page: 100
           total_pages: null
           id: 0
@@ -903,7 +904,6 @@ display:
             offset: false
             offset_label: Offset
           quantity: 9
-          pagination_heading_level: h4
       exposed_form:
         type: basic
         options:
@@ -1521,7 +1521,7 @@ display:
         type: data_export
         options:
           formats:
-            csv: csv
+            xlsx: xlsx
           csv_settings:
             delimiter: ','
             enclosure: '"'
@@ -1532,18 +1532,18 @@ display:
             utf8_bom: '0'
             use_serializer_encode_only: false
       display_extenders: {  }
-      path: accounting-report/csv
+      path: accounting-report/xlsx
       auth:
         - cookie
       displays:
         page_1: page_1
         default: '0'
-      filename: 'ESL-accounting.[date:html_date]-[date:html_time].csv'
+      filename: 'ESL-accounting.[date:html_date]-[date:html_time].xlsx'
       automatic_download: true
+      export_filesystem: private
       custom_redirect_path: false
       redirect_to_display: page_1
       include_query_params: false
-      export_filesystem: private
     cache_metadata:
       max-age: -1
       contexts:
