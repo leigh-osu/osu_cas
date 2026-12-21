@@ -2027,17 +2027,17 @@
         },
         {
             "name": "drupal/asset_injector",
-            "version": "2.23.0",
+            "version": "2.24.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/asset_injector.git",
-                "reference": "8.x-2.23"
+                "reference": "8.x-2.24"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/asset_injector-8.x-2.23.zip",
-                "reference": "8.x-2.23",
-                "shasum": "7f7f6192b57db87831110dbd8020481856f3343a"
+                "url": "https://ftp.drupal.org/files/projects/asset_injector-8.x-2.24.zip",
+                "reference": "8.x-2.24",
+                "shasum": "d3cbfd10a53bc47750bf0e48ae5ad7c8b3d769b5"
             },
             "require": {
                 "drupal/core": "^10.3 || ^11"
@@ -2045,8 +2045,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "8.x-2.23",
-                    "datestamp": "1796761677",
+                    "version": "8.x-2.24",
+                    "datestamp": "1796927199",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -2077,7 +2077,7 @@
                 "source": "https://git.drupalcode.org/project/asset_injector",
                 "issues": "https://www.drupal.org/project/issues/asset_injector"
             },
-            "published-time": "2026-12-08T17:18:36+00:00"
+            "published-time": "2026-12-10T18:26:18+00:00"
         },
         {
             "name": "drupal/auto_entitylabel",
@@ -5593,17 +5593,17 @@
         },
         {
             "name": "drupal/domain",
-            "version": "3.0.2",
+            "version": "3.0.4",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/domain.git",
-                "reference": "3.0.2"
+                "reference": "3.0.4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/domain-3.0.2.zip",
-                "reference": "3.0.2",
-                "shasum": "560696ce81d8f4295bc5b2a8183cb34b7fd4a1fd"
+                "url": "https://ftp.drupal.org/files/projects/domain-3.0.4.zip",
+                "reference": "3.0.4",
+                "shasum": "3b79bdaad235617e355265751184bb9ba02cd39b"
             },
             "require": {
                 "drupal/core": "^10.2 || ^11"
@@ -5615,8 +5615,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "3.0.2",
-                    "datestamp": "1792605761",
+                    "version": "3.0.4",
+                    "datestamp": "1797408334",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -5658,21 +5658,21 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/domain"
             },
-            "published-time": "2026-10-21T10:48:07+00:00"
+            "published-time": "2026-12-16T08:05:13+00:00"
         },
         {
             "name": "drupal/domain_extras",
-            "version": "3.0.6",
+            "version": "3.0.7",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/domain_extras.git",
-                "reference": "3.0.6"
+                "reference": "3.0.7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/domain_extras-3.0.6.zip",
-                "reference": "3.0.6",
-                "shasum": "70a22bed3e0f7db13085dd8bac270077fa20b1a1"
+                "url": "https://ftp.drupal.org/files/projects/domain_extras-3.0.7.zip",
+                "reference": "3.0.7",
+                "shasum": "d008ae1a834b91f9e985e22a6235a26771177e30"
             },
             "require": {
                 "drupal/core": "^10.2 || ^11"
@@ -5692,8 +5692,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "3.0.6",
-                    "datestamp": "1792620074",
+                    "version": "3.0.7",
+                    "datestamp": "1797034472",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -5719,10 +5719,13 @@
                 }
             ],
             "homepage": "https://www.drupal.org/project/domain_extras",
+            "keywords": [
+                "Actively maintained"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/domain_extras"
             },
-            "published-time": "2026-10-21T21:43:21+00:00"
+            "published-time": "2026-12-12T00:10:10+00:00"
         },
         {
             "name": "drupal/dropzonejs",
@@ -5820,31 +5823,30 @@
         },
         {
             "name": "drupal/easy_breadcrumb",
-            "version": "2.0.11",
+            "version": "2.0.13",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/easy_breadcrumb.git",
-                "reference": "2.0.11"
+                "reference": "2.0.13"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/easy_breadcrumb-2.0.11.zip",
-                "reference": "2.0.11",
-                "shasum": "02ff0687f1d6d94238d3e47fdb6cb240fecf2626"
+                "url": "https://ftp.drupal.org/files/projects/easy_breadcrumb-2.0.13.zip",
+                "reference": "2.0.13",
+                "shasum": "4ffdc31c72e263dd6d43bc205decc07a13e17d12"
             },
             "require": {
-                "drupal/core": "^9.2 || ^10 || ^11"
+                "drupal/core": "^10.3 || ^11 || ^12"
             },
             "require-dev": {
-                "drupal/cva": "^1",
                 "drupal/mercury": "^1.0.5",
-                "drush/drush": "^13"
+                "drush/drush": "^13 || ^14"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "2.0.11",
-                    "datestamp": "1791390966",
+                    "version": "2.0.13",
+                    "datestamp": "1797024872",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -5921,7 +5923,7 @@
                 "source": "https://git.drupalcode.org/project/easy_breadcrumb",
                 "issues": "https://www.drupal.org/project/issues/easy_breadcrumb"
             },
-            "published-time": "2026-10-06T17:56:45+00:00"
+            "published-time": "2026-12-11T21:34:10+00:00"
         },
         {
             "name": "drupal/eck",
@@ -6277,17 +6279,17 @@
         },
         {
             "name": "drupal/entity_clone",
-            "version": "2.2.0-beta1",
+            "version": "2.2.0-beta2",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/entity_clone.git",
-                "reference": "2.2.0-beta1"
+                "reference": "2.2.0-beta2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/entity_clone-2.2.0-beta1.zip",
-                "reference": "2.2.0-beta1",
-                "shasum": "e8af61a662c8954d63317ed9ad44c6046b7859a1"
+                "url": "https://ftp.drupal.org/files/projects/entity_clone-2.2.0-beta2.zip",
+                "reference": "2.2.0-beta2",
+                "shasum": "efbde00fc216b8860dffe7cca8f25e21fd2a93b0"
             },
             "require": {
                 "drupal/core": "^10.3 || ^11"
@@ -6302,8 +6304,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "2.2.0-beta1",
-                    "datestamp": "1779357305",
+                    "version": "2.2.0-beta2",
+                    "datestamp": "1797269350",
                     "security-coverage": {
                         "status": "not-covered",
                         "message": "Beta releases are not covered by Drupal security advisories."
@@ -6342,10 +6344,14 @@
             ],
             "description": "Add a clone action for all entities.",
             "homepage": "https://drupal.org/project/entity_clone",
+            "keywords": [
+                "Actively maintained",
+                "Content editing experience"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/entity_clone"
             },
-            "published-time": "2026-05-21T09:54:45+00:00"
+            "published-time": "2026-12-14T17:28:48+00:00"
         },
         {
             "name": "drupal/entity_reference_revisions",
@@ -6551,17 +6557,17 @@
         },
         {
             "name": "drupal/entityreference_filter",
-            "version": "2.0.0-beta10",
+            "version": "2.0.0-beta12",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/entityreference_filter.git",
-                "reference": "2.0.0-beta10"
+                "reference": "2.0.0-beta12"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/entityreference_filter-2.0.0-beta10.zip",
-                "reference": "2.0.0-beta10",
-                "shasum": "f872c397e984746ce459ca340bfa719c5fc3972a"
+                "url": "https://ftp.drupal.org/files/projects/entityreference_filter-2.0.0-beta12.zip",
+                "reference": "2.0.0-beta12",
+                "shasum": "293a06a4f918512b510f57b0350c253fffaeccb0"
             },
             "require": {
                 "drupal/core": "^10.3 || ^11",
@@ -6578,8 +6584,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "2.0.0-beta10",
-                    "datestamp": "1796839874",
+                    "version": "2.0.0-beta12",
+                    "datestamp": "1797849949",
                     "security-coverage": {
                         "status": "not-covered",
                         "message": "Beta releases are not covered by Drupal security advisories."
@@ -6611,7 +6617,7 @@
                 "source": "https://git.drupalcode.org/project/entityreference_filter",
                 "issues": "https://www.drupal.org/project/issues/entityreference_filter"
             },
-            "published-time": "2026-12-09T18:10:54+00:00"
+            "published-time": "2026-12-21T10:45:28+00:00"
         },
         {
             "name": "drupal/eva",
@@ -9051,20 +9057,20 @@
         },
         {
             "name": "drupal/jsonapi_extras",
-            "version": "3.28.0",
+            "version": "3.30.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/jsonapi_extras.git",
-                "reference": "8.x-3.28"
+                "reference": "8.x-3.30"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/jsonapi_extras-8.x-3.28.zip",
-                "reference": "8.x-3.28",
-                "shasum": "e46e47c2b0ef268f2080aabf89df3f71f22fc902"
+                "url": "https://ftp.drupal.org/files/projects/jsonapi_extras-8.x-3.30.zip",
+                "reference": "8.x-3.30",
+                "shasum": "b3a6331872d0fa85aee631476f9eaeb748f403ee"
             },
             "require": {
-                "drupal/core": "^9.5 || ^10 || ^11",
+                "drupal/core": "^10.3 || ^11 || ^12",
                 "e0ipso/shaper": "^1",
                 "php": ">=8.1"
             },
@@ -9074,8 +9080,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "8.x-3.28",
-                    "datestamp": "1766134430",
+                    "version": "8.x-3.30",
+                    "datestamp": "1797692222",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -9106,11 +9112,15 @@
                 }
             ],
             "description": "JSON:API Extras provides a means to override and provide limited configurations to the default zero-configuration implementation provided by the JSON:API module.",
-            "homepage": "https://www.drupal.org/project/jsonapi_extras",
+            "homepage": "https://classic.drupal.org/project/jsonapi_extras",
+            "keywords": [
+                "Actively maintained",
+                "Decoupled"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/jsonapi_extras"
             },
-            "published-time": "2025-12-19T08:53:45+00:00"
+            "published-time": "2026-12-19T14:56:40+00:00"
         },
         {
             "name": "drupal/layout_builder_blocks",
@@ -9744,26 +9754,31 @@
         },
         {
             "name": "drupal/linkit",
-            "version": "7.0.19",
+            "version": "7.1.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/linkit.git",
-                "reference": "7.0.19"
+                "reference": "7.1.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/linkit-7.0.19.zip",
-                "reference": "7.0.19",
-                "shasum": "9fe84b73562a8d25f2a2f70bd75cbf9c848c9e4f"
+                "url": "https://ftp.drupal.org/files/projects/linkit-7.1.0.zip",
+                "reference": "7.1.0",
+                "shasum": "d83c56d11c327378d8eafc784698c864a24ddce9"
             },
             "require": {
-                "drupal/core": "^10.2 || ^11 || ^12"
+                "drupal/core": "^10.2 || ^11 || ^12",
+                "symfony/css-selector": "^6.4 || ^7 || ^8"
+            },
+            "require-dev": {
+                "drupal/pathologic": "^2.0",
+                "drupal/redirect": "^1.10"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "7.0.19",
-                    "datestamp": "1795209476",
+                    "version": "7.1.0",
+                    "datestamp": "1797631833",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -9808,7 +9823,7 @@
                 "source": "http://cgit.drupalcode.org/linkit",
                 "issues": "http://drupal.org/project/linkit"
             },
-            "published-time": "2026-11-20T21:17:35+00:00"
+            "published-time": "2026-12-18T22:10:11+00:00"
         },
         {
             "name": "drupal/linkit_media_library",
@@ -9973,26 +9988,26 @@
         },
         {
             "name": "drupal/mailsystem",
-            "version": "4.5.0",
+            "version": "4.6.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/mailsystem.git",
-                "reference": "8.x-4.5"
+                "reference": "8.x-4.6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/mailsystem-8.x-4.5.zip",
-                "reference": "8.x-4.5",
-                "shasum": "e52a814a87b343ab69f8d8ef462a9873c1d01158"
+                "url": "https://ftp.drupal.org/files/projects/mailsystem-8.x-4.6.zip",
+                "reference": "8.x-4.6",
+                "shasum": "40b3b8a3be1900e9fa91520c458c65589be87bfd"
             },
             "require": {
-                "drupal/core": "^9 || ^10.1 || ^11"
+                "drupal/core": "^10.3 || ^11 || ^12"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "8.x-4.5",
-                    "datestamp": "1723379369",
+                    "version": "8.x-4.6",
+                    "datestamp": "1797541911",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -10046,11 +10061,15 @@
                 }
             ],
             "description": "Mail System",
-            "homepage": "https://www.drupal.org/project/mailsystem",
+            "homepage": "https://classic.drupal.org/project/mailsystem",
+            "keywords": [
+                "Actively maintained",
+                "Developer tools"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/mailsystem"
             },
-            "published-time": "2024-08-11T12:29:20+00:00"
+            "published-time": "2026-12-17T21:11:31+00:00"
         },
         {
             "name": "drupal/masquerade",
@@ -10126,26 +10145,26 @@
         },
         {
             "name": "drupal/mathjax",
-            "version": "4.1.2",
+            "version": "4.2.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/mathjax.git",
-                "reference": "4.1.2"
+                "reference": "4.2.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/mathjax-4.1.2.zip",
-                "reference": "4.1.2",
-                "shasum": "12f0957a1c01f2e6659d99d40a8e4791b8739eb5"
+                "url": "https://ftp.drupal.org/files/projects/mathjax-4.2.0.zip",
+                "reference": "4.2.0",
+                "shasum": "69a66534bb920f24b97dd7c0ae667cb62f3ff6f0"
             },
             "require": {
-                "drupal/core": "^9.1 || ^10 || ^11"
+                "drupal/core": "^10.1.3 || ^11 || ^12"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "4.1.2",
-                    "datestamp": "1791422596",
+                    "version": "4.2.0",
+                    "datestamp": "1796850188",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -10171,7 +10190,7 @@
                 }
             ],
             "description": "Javascript-based LaTeX rendering solution for your Drupal website.",
-            "homepage": "https://www.drupal.org/project/mathjax",
+            "homepage": "https://classic.drupal.org/project/mathjax",
             "keywords": [
                 "Actively maintained",
                 "Content display"
@@ -10179,7 +10198,7 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/mathjax"
             },
-            "published-time": "2026-10-06T20:34:52+00:00"
+            "published-time": "2026-12-09T21:02:45+00:00"
         },
         {
             "name": "drupal/media_bulk_upload",
@@ -12334,26 +12353,29 @@
         },
         {
             "name": "drupal/redirect",
-            "version": "1.13.0",
+            "version": "1.14.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/redirect.git",
-                "reference": "8.x-1.13"
+                "reference": "8.x-1.14"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/redirect-8.x-1.13.zip",
-                "reference": "8.x-1.13",
-                "shasum": "57185d3b9d9e2a549584b903eab838aeaa72a218"
+                "url": "https://ftp.drupal.org/files/projects/redirect-8.x-1.14.zip",
+                "reference": "8.x-1.14",
+                "shasum": "608c6d154d925dd36fb7bbff88b7d7636da32338"
             },
             "require": {
-                "drupal/core": "^10 || ^11"
+                "drupal/core": "^10.3 || ^11 || ^12"
+            },
+            "require-dev": {
+                "drush/drush": "*"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "8.x-1.13",
-                    "datestamp": "1777006978",
+                    "version": "8.x-1.14",
+                    "datestamp": "1797529985",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -12391,36 +12413,40 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/redirect"
             },
-            "published-time": "2026-04-24T05:02:35+00:00"
+            "published-time": "2026-12-17T17:52:44+00:00"
         },
         {
             "name": "drupal/reroute_email",
-            "version": "2.3.0-rc2",
+            "version": "2.3.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/reroute_email.git",
-                "reference": "2.3.0-rc2"
+                "reference": "2.3.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/reroute_email-2.3.0-rc2.zip",
-                "reference": "2.3.0-rc2",
-                "shasum": "ba990ebfcc62395c818775519ac4080a6eb2f544"
+                "url": "https://ftp.drupal.org/files/projects/reroute_email-2.3.0.zip",
+                "reference": "2.3.0",
+                "shasum": "929dc2dd6a739c251f15e0c42ea12fdb6552baa3"
             },
             "require": {
-                "drupal/core": "^10.2 || ^11"
+                "drupal/core": "^10.3 || ^11"
             },
             "require-dev": {
-                "drupal/symfony_mailer": "^1.4"
+                "drupal/mailer_policy": "*",
+                "drupal/symfony_mailer": "^2.0"
+            },
+            "suggest": {
+                "drupal/symfony_mailer": "Required to reroute the emails sent with Mailer Plus, with the \"Reroute Email (Symfony Mailer support)\" submodule (^2.0)."
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "2.3.0-rc2",
-                    "datestamp": "1730150435",
+                    "version": "2.3.0",
+                    "datestamp": "1797845260",
                     "security-coverage": {
-                        "status": "not-covered",
-                        "message": "RC releases are not covered by Drupal security advisories."
+                        "status": "covered",
+                        "message": "Covered by Drupal's security advisory policy"
                     }
                 }
             },
@@ -12450,8 +12476,9 @@
                     "homepage": "https://www.drupal.org/u/rajeshreeputra"
                 },
                 {
-                    "name": "rajeshreeputra",
-                    "homepage": "https://www.drupal.org/user/3418561"
+                    "name": "David Suissa",
+                    "homepage": "https://www.drupal.org/u/dydave",
+                    "role": "Maintainer"
                 },
                 {
                     "name": "rfay",
@@ -12471,7 +12498,7 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/reroute_email"
             },
-            "published-time": "2024-10-28T21:18:25+00:00"
+            "published-time": "2026-12-21T09:27:19+00:00"
         },
         {
             "name": "drupal/responsive_preview",
@@ -14172,27 +14199,27 @@
         },
         {
             "name": "drupal/superfish",
-            "version": "1.17.0",
+            "version": "1.19.0",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/superfish.git",
-                "reference": "8.x-1.17"
+                "reference": "8.x-1.19"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/superfish-8.x-1.17.zip",
-                "reference": "8.x-1.17",
-                "shasum": "7ed041f3ec0d0f99a465df99a3053f3d9ff0827e"
+                "url": "https://ftp.drupal.org/files/projects/superfish-8.x-1.19.zip",
+                "reference": "8.x-1.19",
+                "shasum": "4584ccd254f5729871595eda1b70cb9ebdd539e1"
             },
             "require": {
-                "drupal/core": "^9 || ^10 || ^11",
+                "drupal/core": "^10.3 || ^11.2 || ^12",
                 "lobsterr/drupal-superfish": "2.3.11"
             },
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "8.x-1.17",
-                    "datestamp": "1792187358",
+                    "version": "8.x-1.19",
+                    "datestamp": "1797261656",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -14227,11 +14254,15 @@
             ],
             "description": "Adds jQuery Superfish plugin to menu blocks.",
             "homepage": "https://www.drupal.org/project/superfish",
+            "keywords": [
+                "Actively maintained",
+                "Administration tools"
+            ],
             "support": {
                 "source": "https://cgit.drupalcode.org/superfish",
                 "issues": "https://www.drupal.org/project/superfish"
             },
-            "published-time": "2026-10-16T21:47:57+00:00"
+            "published-time": "2026-12-14T15:20:36+00:00"
         },
         {
             "name": "drupal/svg_image",
@@ -15055,17 +15086,17 @@
         },
         {
             "name": "drupal/ui_patterns",
-            "version": "2.0.23",
+            "version": "2.0.24",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/ui_patterns.git",
-                "reference": "2.0.23"
+                "reference": "2.0.24"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/ui_patterns-2.0.23.zip",
-                "reference": "2.0.23",
-                "shasum": "e1b2f4774f03239ebb3bcd3b8a3bf31dc7efcd65"
+                "url": "https://ftp.drupal.org/files/projects/ui_patterns-2.0.24.zip",
+                "reference": "2.0.24",
+                "shasum": "4e95568238b0c4936a83a07c468a4b9ea6e32304"
             },
             "require": {
                 "drupal/core": "^10.6 || ^11.3 || ^12",
@@ -15079,8 +15110,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "2.0.23",
-                    "datestamp": "1791918588",
+                    "version": "2.0.24",
+                    "datestamp": "1797262542",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -15135,10 +15166,14 @@
             ],
             "description": "Define and expose self-contained UI components and use them seamlessly in development and site-building.",
             "homepage": "https://www.drupal.org/project/ui_patterns",
+            "keywords": [
+                "Actively maintained",
+                "Content display"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/ui_patterns"
             },
-            "published-time": "2026-10-13T19:09:27+00:00"
+            "published-time": "2026-12-14T15:35:22+00:00"
         },
         {
             "name": "drupal/upgrade_status",
@@ -15530,17 +15565,17 @@
         },
         {
             "name": "drupal/views_bulk_operations",
-            "version": "4.4.9",
+            "version": "4.4.11",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/views_bulk_operations.git",
-                "reference": "4.4.9"
+                "reference": "4.4.11"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/views_bulk_operations-4.4.9.zip",
-                "reference": "4.4.9",
-                "shasum": "462c9401ed32f77d5f38d0a5304782737c3d2ab3"
+                "url": "https://ftp.drupal.org/files/projects/views_bulk_operations-4.4.11.zip",
+                "reference": "4.4.11",
+                "shasum": "acd93b861d09a0480af6dbc1ff4579ca86810f54"
             },
             "require": {
                 "drupal/core": "^10.3 || ^11"
@@ -15560,8 +15595,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "4.4.9",
-                    "datestamp": "1790863781",
+                    "version": "4.4.11",
+                    "datestamp": "1797412418",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -15597,7 +15632,7 @@
                 "issues": "https://www.drupal.org/project/issues/views_bulk_operations?version=any_4.",
                 "docs": "https://www.drupal.org/docs/contributed-modules/views-bulk-operations-vbo"
             },
-            "published-time": "2026-10-01T14:09:19+00:00"
+            "published-time": "2026-12-16T09:13:18+00:00"
         },
         {
             "name": "drupal/views_conditional",
@@ -17786,16 +17821,16 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "7.19.0",
+            "version": "7.19.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "03a172fa651c5c99bddd36c9c75e9fc0bcd75324"
+                "reference": "b63861354193ae6b39c8fba17338076742d3d38e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/03a172fa651c5c99bddd36c9c75e9fc0bcd75324",
-                "reference": "03a172fa651c5c99bddd36c9c75e9fc0bcd75324",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/b63861354193ae6b39c8fba17338076742d3d38e",
+                "reference": "b63861354193ae6b39c8fba17338076742d3d38e",
                 "shasum": ""
             },
             "require": {
@@ -17894,7 +17929,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/7.19.0"
+                "source": "https://github.com/guzzle/guzzle/tree/7.19.1"
             },
             "funding": [
                 {
@@ -17910,8 +17945,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T23:25:19+00:00",
-            "published-time": "2026-12-15T23:25:55+00:00"
+            "time": "2026-12-17T00:46:39+00:00",
+            "published-time": "2026-12-17T00:47:48+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -19457,16 +19492,16 @@
         },
         {
             "name": "leigh-osu/manzanita",
-            "version": "v1.4.1",
+            "version": "v1.4.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/leigh-osu/manzanita.git",
-                "reference": "7c3ed969c78412f8fbc3538f85705fe463816d83"
+                "reference": "9830a31bf9b3ac8f2b4936b7145904a445c95ebc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/leigh-osu/manzanita/zipball/7c3ed969c78412f8fbc3538f85705fe463816d83",
-                "reference": "7c3ed969c78412f8fbc3538f85705fe463816d83",
+                "url": "https://api.github.com/repos/leigh-osu/manzanita/zipball/9830a31bf9b3ac8f2b4936b7145904a445c95ebc",
+                "reference": "9830a31bf9b3ac8f2b4936b7145904a445c95ebc",
                 "shasum": ""
             },
             "type": "drupal-custom-theme",
@@ -19481,10 +19516,10 @@
             ],
             "description": "Drupal Theme for OSU College of Agricultural Sciences",
             "support": {
-                "source": "https://github.com/leigh-osu/manzanita/tree/v1.4.1",
+                "source": "https://github.com/leigh-osu/manzanita/tree/v1.4.2",
                 "issues": "https://github.com/leigh-osu/manzanita/issues"
             },
-            "time": "2026-12-21T01:16:24+00:00"
+            "time": "2026-12-21T17:33:04+00:00"
         },
         {
             "name": "leigh-osu/osu_beanipm",
@@ -19544,16 +19579,16 @@
         },
         {
             "name": "leigh-osu/osu_cas_multisite",
-            "version": "v1.43.2",
+            "version": "v1.43.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/leigh-osu/osu_cas_multisite.git",
-                "reference": "41d6ccbe7e6d907405af05089e2308508c03f357"
+                "reference": "7a8ea557d00d7b870cced865dd383c26b6e49e53"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/leigh-osu/osu_cas_multisite/zipball/41d6ccbe7e6d907405af05089e2308508c03f357",
-                "reference": "41d6ccbe7e6d907405af05089e2308508c03f357",
+                "url": "https://api.github.com/repos/leigh-osu/osu_cas_multisite/zipball/7a8ea557d00d7b870cced865dd383c26b6e49e53",
+                "reference": "7a8ea557d00d7b870cced865dd383c26b6e49e53",
                 "shasum": ""
             },
             "require": {
@@ -19562,10 +19597,10 @@
             "type": "drupal-custom-module",
             "description": "Shared helpers and theming for the OSU CAS multisite platform; the osu_cas_multisite_degrees submodule carries the degree fact sheet rendering.",
             "support": {
-                "source": "https://github.com/leigh-osu/osu_cas_multisite/tree/v1.43.2",
+                "source": "https://github.com/leigh-osu/osu_cas_multisite/tree/v1.43.3",
                 "issues": "https://github.com/leigh-osu/osu_cas_multisite/issues"
             },
-            "time": "2026-12-21T00:52:02+00:00"
+            "time": "2026-12-21T17:33:08+00:00"
         },
         {
             "name": "leigh-osu/osu_cas_site_sync",
@@ -24285,6 +24320,76 @@
             "published-time": "2026-11-25T09:20:03+00:00"
         },
         {
+            "name": "symfony/css-selector",
+            "version": "v6.4.53",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/symfony/css-selector.git",
+                "reference": "aa69de9ed4036484bde40a6e88b59a4a7f8d4d9a"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/symfony/css-selector/zipball/aa69de9ed4036484bde40a6e88b59a4a7f8d4d9a",
+                "reference": "aa69de9ed4036484bde40a6e88b59a4a7f8d4d9a",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.1"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Component\\CssSelector\\": ""
+                },
+                "exclude-from-classmap": [
+                    "/Tests/"
+                ]
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Fabien Potencier",
+                    "email": "fabien@symfony.com"
+                },
+                {
+                    "name": "Jean-François Simon",
+                    "email": "jeanfrancois.simon@sensiolabs.com"
+                },
+                {
+                    "name": "Symfony Community",
+                    "homepage": "https://symfony.com/contributors"
+                }
+            ],
+            "description": "Converts CSS selectors to XPath expressions",
+            "homepage": "https://symfony.com",
+            "support": {
+                "source": "https://github.com/symfony/css-selector/tree/v6.4.53"
+            },
+            "funding": [
+                {
+                    "url": "https://symfony.com/sponsor",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/fabpot",
+                    "type": "github"
+                },
+                {
+                    "url": "https://github.com/nicolas-grekas",
+                    "type": "github"
+                },
+                {
+                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
+                    "type": "tidelift"
+                }
+            ],
+            "time": "2026-12-09T22:28:20+00:00",
+            "published-time": "2026-12-16T08:18:35+00:00"
+        },
+        {
             "name": "symfony/dependency-injection",
             "version": "v6.4.53",
             "source": {
@@ -27247,16 +27352,16 @@
         },
         {
             "name": "twig/twig",
-            "version": "v3.31.1",
+            "version": "v3.32.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/twigphp/Twig.git",
-                "reference": "6f6ec372231b53d1d564567a78beb8844cafa132"
+                "reference": "8e37d923b298a6a82023b741ec49db46bf443689"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/twigphp/Twig/zipball/6f6ec372231b53d1d564567a78beb8844cafa132",
-                "reference": "6f6ec372231b53d1d564567a78beb8844cafa132",
+                "url": "https://api.github.com/repos/twigphp/Twig/zipball/8e37d923b298a6a82023b741ec49db46bf443689",
+                "reference": "8e37d923b298a6a82023b741ec49db46bf443689",
                 "shasum": ""
             },
             "require": {
@@ -27311,7 +27416,7 @@
             ],
             "support": {
                 "issues": "https://github.com/twigphp/Twig/issues",
-                "source": "https://github.com/twigphp/Twig/tree/v3.31.1"
+                "source": "https://github.com/twigphp/Twig/tree/v3.32.1"
             },
             "funding": [
                 {
@@ -27323,8 +27428,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-24T12:48:40+00:00",
-            "published-time": "2026-11-24T12:48:53+00:00"
+            "time": "2026-12-21T07:59:46+00:00",
+            "published-time": "2026-12-21T08:00:16+00:00"
         },
         {
             "name": "webflo/drupal-finder",
@@ -32810,76 +32915,6 @@
             ],
             "time": "2026-12-15T18:37:09+00:00",
             "published-time": "2026-12-16T08:19:13+00:00"
-        },
-        {
-            "name": "symfony/css-selector",
-            "version": "v6.4.53",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/symfony/css-selector.git",
-                "reference": "aa69de9ed4036484bde40a6e88b59a4a7f8d4d9a"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/symfony/css-selector/zipball/aa69de9ed4036484bde40a6e88b59a4a7f8d4d9a",
-                "reference": "aa69de9ed4036484bde40a6e88b59a4a7f8d4d9a",
-                "shasum": ""
-            },
-            "require": {
-                "php": ">=8.1"
-            },
-            "type": "library",
-            "autoload": {
-                "psr-4": {
-                    "Symfony\\Component\\CssSelector\\": ""
-                },
-                "exclude-from-classmap": [
-                    "/Tests/"
-                ]
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Fabien Potencier",
-                    "email": "fabien@symfony.com"
-                },
-                {
-                    "name": "Jean-François Simon",
-                    "email": "jeanfrancois.simon@sensiolabs.com"
-                },
-                {
-                    "name": "Symfony Community",
-                    "homepage": "https://symfony.com/contributors"
-                }
-            ],
-            "description": "Converts CSS selectors to XPath expressions",
-            "homepage": "https://symfony.com",
-            "support": {
-                "source": "https://github.com/symfony/css-selector/tree/v6.4.53"
-            },
-            "funding": [
-                {
-                    "url": "https://symfony.com/sponsor",
-                    "type": "custom"
-                },
-                {
-                    "url": "https://github.com/fabpot",
-                    "type": "github"
-                },
-                {
-                    "url": "https://github.com/nicolas-grekas",
-                    "type": "github"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
-                    "type": "tidelift"
-                }
-            ],
-            "time": "2026-12-09T22:28:20+00:00",
-            "published-time": "2026-12-16T08:18:35+00:00"
         },
         {
             "name": "symfony/dom-crawler",
