@@ -19579,16 +19579,16 @@
         },
         {
             "name": "leigh-osu/osu_cas_multisite",
-            "version": "v1.43.3",
+            "version": "v1.43.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/leigh-osu/osu_cas_multisite.git",
-                "reference": "7a8ea557d00d7b870cced865dd383c26b6e49e53"
+                "reference": "2699e8ca073c6155fbe60cd3de84a9c59959674a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/leigh-osu/osu_cas_multisite/zipball/7a8ea557d00d7b870cced865dd383c26b6e49e53",
-                "reference": "7a8ea557d00d7b870cced865dd383c26b6e49e53",
+                "url": "https://api.github.com/repos/leigh-osu/osu_cas_multisite/zipball/2699e8ca073c6155fbe60cd3de84a9c59959674a",
+                "reference": "2699e8ca073c6155fbe60cd3de84a9c59959674a",
                 "shasum": ""
             },
             "require": {
@@ -19597,10 +19597,10 @@
             "type": "drupal-custom-module",
             "description": "Shared helpers and theming for the OSU CAS multisite platform; the osu_cas_multisite_degrees submodule carries the degree fact sheet rendering.",
             "support": {
-                "source": "https://github.com/leigh-osu/osu_cas_multisite/tree/v1.43.3",
+                "source": "https://github.com/leigh-osu/osu_cas_multisite/tree/v1.43.4",
                 "issues": "https://github.com/leigh-osu/osu_cas_multisite/issues"
             },
-            "time": "2026-12-21T17:33:08+00:00"
+            "time": "2026-12-23T19:56:16+00:00"
         },
         {
             "name": "leigh-osu/osu_cas_site_sync",
