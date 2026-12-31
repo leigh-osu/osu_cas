@@ -1,0 +1,12 @@
+uuid: 3bf8b866-4d99-4ad7-80a4-dacb43dddeae
+langcode: en
+status: true
+dependencies: {  }
+id: bionaz_anrs_oregonstate_edu
+domain_id: 9243523
+hostname: bionaz.anrs.oregonstate.edu
+name: 'Bionaz Lab'
+scheme: https
+weight: 47
+is_default: false
+path_prefix: ''

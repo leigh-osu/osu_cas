@@ -60,7 +60,7 @@ index 9f1d7a5..24a3a29 100644
        $node = $context['data']['node'];
        // Bundles that carry their own site-wide pattern. A person or a feed is
        // not owned by the group it happens to be placed in, and forcing a
-@@ -51,8 +57,52 @@ class OsuGroupsBasicGroupPathautoHooks {
+@@ -51,8 +57,51 @@ class OsuGroupsBasicGroupPathautoHooks {
  
        $menu_link = reset($menu_links);
  
@@ -73,10 +73,9 @@ index 9f1d7a5..24a3a29 100644
 +      // hyphens), so it goes into the pattern as literal text.
 +      //
 +      // A node in several groups is filed under the first one listed on it,
-+      // i.e. the group it was placed in first. That is its canonical group;
++      // in the order the storage returns them. That is its canonical group;
 +      // later ones only share it into other listings.
 +      $relationships = \Drupal::entityTypeManager()->getStorage('group_relationship')->loadByEntity($node);
-+      ksort($relationships);
 +      $group = $relationships ? reset($relationships)->getGroup() : $group_relationship->getGroup();
 +      $group_path = '';
 +      if ($group && $group->hasField('field_group_path')) {

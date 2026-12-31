@@ -410,7 +410,7 @@ display:
         type: data_export
         options:
           formats:
-            csv: csv
+            xlsx: xlsx
           csv_settings:
             delimiter: ','
             enclosure: '"'
@@ -421,13 +421,13 @@ display:
             utf8_bom: '0'
             use_serializer_encode_only: false
       display_extenders: {  }
-      path: samples-export/csv
-      filename: 'ESL samples.csv'
+      path: samples-export/xlsx
+      filename: 'ESL samples.xlsx'
       automatic_download: false
+      export_filesystem: private
       custom_redirect_path: false
       redirect_to_display: none
       include_query_params: false
-      export_filesystem: private
     cache_metadata:
       max-age: -1
       contexts:

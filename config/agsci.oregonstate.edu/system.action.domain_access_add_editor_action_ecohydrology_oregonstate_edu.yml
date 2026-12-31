@@ -1,0 +1,15 @@
+uuid: 8aec14e4-c123-4855-b687-a6c370e2b656
+langcode: en
+status: true
+dependencies:
+  config:
+    - domain.record.ecohydrology_oregonstate_edu
+  module:
+    - domain_access
+id: domain_access_add_editor_action_ecohydrology_oregonstate_edu
+label: 'Add editors to the Ecohydrology domain'
+type: user
+plugin: domain_access_add_editor_action
+configuration:
+  domain_id:
+    - ecohydrology_oregonstate_edu

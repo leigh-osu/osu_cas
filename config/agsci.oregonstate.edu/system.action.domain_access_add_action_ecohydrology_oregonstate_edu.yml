@@ -1,0 +1,15 @@
+uuid: c049a49a-3574-4a85-985e-9084d149260c
+langcode: en
+status: true
+dependencies:
+  config:
+    - domain.record.ecohydrology_oregonstate_edu
+  module:
+    - domain_access
+id: domain_access_add_action_ecohydrology_oregonstate_edu
+label: 'Add selected content to the Ecohydrology domain'
+type: node
+plugin: domain_access_add_action
+configuration:
+  domain_id:
+    - ecohydrology_oregonstate_edu

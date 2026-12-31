@@ -1,0 +1,15 @@
+uuid: 511a6f17-e5a6-4463-a131-e1b4cf20b5c7
+langcode: en
+status: true
+dependencies:
+  config:
+    - domain.record.bionaz_anrs_oregonstate_edu
+  module:
+    - domain_access
+id: domain_access_remove_editor_action_bionaz_anrs_oregonstate_edu
+label: 'Remove editors from the Bionaz Lab domain'
+type: user
+plugin: domain_access_remove_editor_action
+configuration:
+  domain_id:
+    - bionaz_anrs_oregonstate_edu

@@ -28,15 +28,18 @@ if (in_array($ah_env, ['dev', 'stage'], TRUE)) {
   'appliedecon_oregonstate_edu_' => 'appliedecon.oregonstate.edu',
   'bee_oregonstate_edu' => 'bee.oregonstate.edu',
   'beecampus_oregonstate_edu' => 'beecampus.oregonstate.edu',
+  'bionaz_anrs_oregonstate_edu' => 'bionaz.anrs.oregonstate.edu',
   'bpp_oregonstate_edu' => 'bpp.oregonstate.edu',
   'campusarb_oregonstate_edu' => 'campusarb.oregonstate.edu',
   'centerforsmallfarms_oregonstate_edu' => 'crafs.oregonstate.edu',
   'cropandsoil_oregonstate_edu' => 'cropandsoil.oregonstate.edu',
+  'ecohydrology_oregonstate_edu' => 'ecohydrology.oregonstate.edu',
   'emt_oregonstate_edu' => 'emt.oregonstate.edu',
   'entomology_oregonstate_edu' => 'entomology.oregonstate.edu',
   'fic_oregonstate_edu' => 'fic.oregonstate.edu',
   'foodsci_oregonstate_edu' => 'foodsci.oregonstate.edu',
   'fw_oregonstate_edu' => 'fwcs.oregonstate.edu',
+  'garcia_fw_oregonstate_edu' => 'garcia.fw.oregonstate.edu',
   'gardenecology_oregonstate_edu' => 'gardenecology.oregonstate.edu',
   'honeybeelab_oregonstate_edu_' => 'honeybeelab.oregonstate.edu',
   'horticulture_oregonstate_edu' => 'horticulture.oregonstate.edu',
@@ -44,8 +47,7 @@ if (in_array($ah_env, ['dev', 'stage'], TRUE)) {
   'ichthyology_oregonstate_edu' => 'ichthyology.oregonstate.edu',
   'infews_org' => 'infews.org',
   'letitiacarson_oregonstate_edu' => 'letitiacarson.oregonstate.edu',
-  // MMI migration (branch mmi-migration): record created in-site by
-  // scripts-dev/mmi_domain_record.php, also in the config export.
+  // Marine Mammal Institute, live on prod since 2026-12-19.
   'mmi_oregonstate_edu' => 'mmi.oregonstate.edu',
   'nichemeatprocessing_org' => 'nichemeatprocessing.org',
   'open_sensing_org' => 'open-sensing.org',
@@ -62,8 +64,18 @@ if (in_array($ah_env, ['dev', 'stage'], TRUE)) {
   'support_roots_oregonstate_edu' => 'support.roots.oregonstate.edu',
   'tradeoffs_oregonstate_edu' => 'tradeoffs.oregonstate.edu',
   ];
+  // The two lab domains with a fourth-level live hostname use a flat name on
+  // dev and stage (bionaz.dev.oregonstate.edu), like every other domain, so
+  // the existing DNS and certificates for X.<env>.oregonstate.edu cover them.
+  $osu_cas_flat_env_names = [
+    'bionaz_anrs_oregonstate_edu' => 'bionaz',
+    'garcia_fw_oregonstate_edu' => 'garcia',
+  ];
   foreach ($osu_cas_domain_records as $osu_cas_record_id => $osu_cas_hostname) {
-    if (str_ends_with($osu_cas_hostname, '.oregonstate.edu')) {
+    if (isset($osu_cas_flat_env_names[$osu_cas_record_id])) {
+      $osu_cas_env_hostname = $osu_cas_flat_env_names[$osu_cas_record_id] . ".$ah_env.oregonstate.edu";
+    }
+    elseif (str_ends_with($osu_cas_hostname, '.oregonstate.edu')) {
       $osu_cas_env_hostname = substr($osu_cas_hostname, 0, -strlen('.oregonstate.edu')) . ".$ah_env.oregonstate.edu";
     }
     else {
@@ -77,11 +89,13 @@ if (in_array($ah_env, ['dev', 'stage'], TRUE)) {
 // hostname, X.prod.oregonstate.edu, so they can be tested there while the
 // real hostname still points at the old site. At cutover, remove the domain
 // from this list (and deploy before moving the hostname).
-//   mmi_oregonstate_edu: MMI migration, uploaded 2026-12; mmi.oregonstate.edu
-//   still serves the D7 site.
+// mmi_oregonstate_edu was cut over to mmi.oregonstate.edu on 2026-12-19.
+// The three lab domains (D7 Labs site) wait here until each is cut over.
 if ($ah_env === 'prod') {
   $osu_cas_prelaunch_records = [
-    'mmi_oregonstate_edu' => 'mmi.prod.oregonstate.edu',
+    'bionaz_anrs_oregonstate_edu' => 'bionaz.prod.oregonstate.edu',
+    'ecohydrology_oregonstate_edu' => 'ecohydrology.prod.oregonstate.edu',
+    'garcia_fw_oregonstate_edu' => 'garcia.prod.oregonstate.edu',
   ];
   foreach ($osu_cas_prelaunch_records as $osu_cas_record_id => $osu_cas_hostname) {
     $config["domain.record.$osu_cas_record_id"]['hostname'] = $osu_cas_hostname;

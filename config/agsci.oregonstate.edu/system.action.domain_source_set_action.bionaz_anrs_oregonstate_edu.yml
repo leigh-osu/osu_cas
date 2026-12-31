@@ -1,0 +1,14 @@
+uuid: 315f88ae-fac5-449f-a0be-5205996613fe
+langcode: en
+status: true
+dependencies:
+  config:
+    - domain.record.bionaz_anrs_oregonstate_edu
+  module:
+    - domain_source
+id: domain_source_set_action.bionaz_anrs_oregonstate_edu
+label: 'Set content domain source value to the Bionaz Lab domain'
+type: node
+plugin: domain_source_set_action
+configuration:
+  domain_id: bionaz_anrs_oregonstate_edu
