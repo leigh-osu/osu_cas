@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "0284c97f58764ec816a63b01980d560a",
+    "content-hash": "e1e207443a42e715f8ec1c1b9685edb5",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -14117,6 +14117,52 @@
                 "source": "https://git.drupalcode.org/project/sophron"
             },
             "published-time": "2026-12-31T17:03:45+00:00"
+        },
+        {
+            "name": "drupal/stable9",
+            "version": "1.0.2",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/stable9.git",
+                "reference": "1.0.2"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/stable9-1.0.2.zip",
+                "reference": "1.0.2",
+                "shasum": "f1cb796be3d1e0ddd65d2eff25d1a50529d8237c"
+            },
+            "require": {
+                "drupal/core": "^11.3 || ^12"
+            },
+            "type": "drupal-theme",
+            "extra": {
+                "drupal": {
+                    "version": "1.0.2",
+                    "datestamp": "1792162549",
+                    "security-coverage": {
+                        "status": "covered",
+                        "message": "Covered by Drupal's security advisory policy"
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "smustgrave",
+                    "homepage": "https://www.drupal.org/user/3252890"
+                }
+            ],
+            "description": "A base theme using Drupal 9.0.0's core markup and CSS.",
+            "homepage": "https://drupal.org/project/stable9",
+            "support": {
+                "source": "https://git.drupalcode.org/project/stable9",
+                "issues": "https://drupal.org/project/issues/stable9"
+            },
+            "published-time": "2026-10-16T14:55:28+00:00"
         },
         {
             "name": "drupal/state_machine",

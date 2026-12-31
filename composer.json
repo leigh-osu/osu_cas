@@ -762,6 +762,7 @@
         "drupal/slick_views": "^3.0",
         "drupal/smart_date": "^4.0",
         "drupal/smart_trim": "^2.0",
+        "drupal/stable9": "^1.0",
         "drupal/state_machine": "^1.14",
         "drupal/styleguide": "^2.2",
         "drupal/superfish": "^1.7",
