@@ -250,6 +250,12 @@ $plain = function (?string $text, int $length = 255): string {
   $text = trim(preg_replace('/\s+/', ' ', Html::decodeEntities(strip_tags((string) $text))));
   return Unicode::truncate($text, $length, TRUE, TRUE);
 };
+// D7 printed a node's Summary under its header image. Here it leads the
+// body, in a paragraph size the editor keeps (settled 2026-12-30).
+$lead = function (array $d7_node) use ($fv, $plain) {
+  $summary = $plain($fv($d7_node, 'field_summary'), 5000);
+  return $summary !== '' ? '<p class="fs-5">' . Html::escape($summary) . "</p>\n" : '';
+};
 $media_of = function ($fid) use ($map_id) {
   return $fid ? $map_id('file', $fid, 'media') : NULL;
 };
@@ -739,7 +745,7 @@ if (in_array('projects', $steps, TRUE)) {
     $stamp = $project['changed'];
     $row = $map_get('node', $project['nid'], 'node');
     $force = $row && $map_id('members', $project['nid'], 'state') !== crc32($member_state) % 100000000;
-    [$node, $state] = $upsert('node', $project['nid'], $stamp, 'project', function () use ($project, $fv, $html, $plain, $media_of, $map_id, $files, $role_labels) {
+    [$node, $state] = $upsert('node', $project['nid'], $stamp, 'project', function () use ($project, $fv, $html, $plain, $lead, $media_of, $map_id, $files, $role_labels) {
       $body = $html($fv($project, 'field_description'));
       // Decision C: the map is dropped; the location becomes a line of text.
       foreach ($project['fields']['field_location'] ?? [] as $item) {
@@ -805,7 +811,7 @@ if (in_array('projects', $steps, TRUE)) {
         'title' => Unicode::truncate($project['title'], 255),
         'status' => 1,
         'created' => $project['created'],
-        'body' => ['value' => $body, 'summary' => $plain($fv($project, 'field_summary'), 600), 'format' => 'full_html'],
+        'body' => ['value' => $lead($project) . $body, 'summary' => $plain($fv($project, 'field_summary'), 600), 'format' => 'full_html'],
         'field_project_funding_source' => $funding !== '' ? ['value' => $funding, 'format' => 'full_html'] : [],
         'field_project_image' => $image ? [$image] : [],
         'field_project_thumbnail' => $image ? [$image] : [],
@@ -831,7 +837,7 @@ if (in_array('stories', $steps, TRUE)) {
     if ($news['type'] !== 'news') {
       continue;
     }
-    [$node, $state] = $upsert('node', $news['nid'], $news['changed'], 'story', function () use ($news, $fv, $html, $plain, $media_of) {
+    [$node, $state] = $upsert('node', $news['nid'], $news['changed'], 'story', function () use ($news, $fv, $html, $plain, $lead, $media_of) {
       $image = $media_of($fv($news, 'field_header_image', 'fid'));
       // D7 "Add to features" put the post in the home-page slideshow. On D10
       // the group's rotating banner shows promoted feature stories.
@@ -842,7 +848,7 @@ if (in_array('stories', $steps, TRUE)) {
         'created' => $news['created'],
         'promote' => $featured ? 1 : 0,
         'field_story_category' => $featured ? ['feature_story'] : [],
-        'body' => ['value' => $html($fv($news, 'body')), 'summary' => $plain($fv($news, 'field_summary') ?: $fv($news, 'body', 'summary'), 600), 'format' => 'full_html'],
+        'body' => ['value' => $lead($news) . $html($fv($news, 'body')), 'summary' => $plain($fv($news, 'field_summary') ?: $fv($news, 'body', 'summary'), 600), 'format' => 'full_html'],
         'field_osu_story_cover_image' => $image ? [$image] : [],
         'field_story_publish_date' => gmdate('Y-m-d', $news['created']),
       ];
@@ -910,14 +916,14 @@ if (in_array('pages', $steps, TRUE)) {
         $sections[] = $block_section('news (context)', $blocks);
       }
     }
-    [$node, $state] = $upsert('node', $page['nid'], $page['changed'], 'page', function () use ($page, $type, $fv, $html, $plain, $media_of, $extra_html) {
+    [$node, $state] = $upsert('node', $page['nid'], $page['changed'], 'page', function () use ($page, $type, $fv, $html, $plain, $lead, $media_of, $extra_html) {
       $image = $media_of($fv($page, 'field_header_image', 'fid'));
       return [
         'title' => Unicode::truncate($page['title'], 255),
         // The People landing pages come over published (settled 2026-12-29).
         'status' => 1,
         'created' => $page['created'],
-        'body' => ['value' => $html($fv($page, 'body')) . $extra_html, 'summary' => $plain($fv($page, 'field_summary') ?: $fv($page, 'body', 'summary'), 600), 'format' => 'full_html'],
+        'body' => ['value' => $lead($page) . $html($fv($page, 'body')) . $extra_html, 'summary' => $plain($fv($page, 'field_summary') ?: $fv($page, 'body', 'summary'), 600), 'format' => 'full_html'],
         'field_page_banner_image' => $image ? [$image] : [],
       ];
     });
@@ -928,6 +934,12 @@ if (in_array('pages', $steps, TRUE)) {
         $set_layout($node, $sections);
         $node->save();
       }
+      $add_to_group($node);
+    }
+    // Work on the stored node from here on, not the object from before it
+    // joined the group.
+    if ($apply && $node) {
+      $node = $etm->getStorage('node')->loadUnchanged($node->id());
       $add_to_group($node);
     }
     // The rotating banner of featured news goes at the top of the home page
@@ -952,6 +964,9 @@ if (in_array('pages', $steps, TRUE)) {
           }
           $list->insertSection(0, $block_section('featured news banner (context)', [$banner]));
           $node->save();
+          // Saving a node object loaded before it joined the group drops the
+          // relationship: put it back.
+          $add_to_group($node);
         }
       }
     }
@@ -992,6 +1007,7 @@ if (in_array('pages', $steps, TRUE)) {
           $section->setLayoutSettings(['container' => 'w-100', 'remove_gutters' => '1', 'regions_classes' => ['blb_region_col_1' => '']] + $section->getLayoutSettings());
           $list->insertSection(0, $section);
           $node->save();
+          $add_to_group($node);
         }
       }
     }
