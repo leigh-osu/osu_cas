@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e5a28e3b14794a272c855248aa78a644",
+    "content-hash": "7ba770eca62c57b3d13ad2c936cdf1e1",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -19638,16 +19638,16 @@
         },
         {
             "name": "leigh-osu/manzanita",
-            "version": "dev-drupal-11-upgrade",
+            "version": "v2.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/leigh-osu/manzanita.git",
-                "reference": "a0a713c1af48a791629cf1f5c635fc3558447495"
+                "reference": "431e4c06f0f5c911337312763ab607107e005a1d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/leigh-osu/manzanita/zipball/a0a713c1af48a791629cf1f5c635fc3558447495",
-                "reference": "a0a713c1af48a791629cf1f5c635fc3558447495",
+                "url": "https://api.github.com/repos/leigh-osu/manzanita/zipball/431e4c06f0f5c911337312763ab607107e005a1d",
+                "reference": "431e4c06f0f5c911337312763ab607107e005a1d",
                 "shasum": ""
             },
             "type": "drupal-custom-theme",
@@ -19662,10 +19662,10 @@
             ],
             "description": "Drupal Theme for OSU College of Agricultural Sciences",
             "support": {
-                "source": "https://github.com/leigh-osu/manzanita/tree/drupal-11-upgrade",
+                "source": "https://github.com/leigh-osu/manzanita/tree/v2.0.0",
                 "issues": "https://github.com/leigh-osu/manzanita/issues"
             },
-            "time": "2026-12-16T22:21:11+00:00"
+            "time": "2026-12-31T06:27:42+00:00"
         },
         {
             "name": "leigh-osu/osu_beanipm",
@@ -19725,16 +19725,16 @@
         },
         {
             "name": "leigh-osu/osu_cas_multisite",
-            "version": "dev-drupal-11-upgrade",
+            "version": "v2.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/leigh-osu/osu_cas_multisite.git",
-                "reference": "fc1cd7b923dbd427b5eb54d773f6dd017bf09b66"
+                "reference": "3ad732876ce4012eec25761c8154a37c02844860"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/leigh-osu/osu_cas_multisite/zipball/fc1cd7b923dbd427b5eb54d773f6dd017bf09b66",
-                "reference": "fc1cd7b923dbd427b5eb54d773f6dd017bf09b66",
+                "url": "https://api.github.com/repos/leigh-osu/osu_cas_multisite/zipball/3ad732876ce4012eec25761c8154a37c02844860",
+                "reference": "3ad732876ce4012eec25761c8154a37c02844860",
                 "shasum": ""
             },
             "require": {
@@ -19743,10 +19743,10 @@
             "type": "drupal-custom-module",
             "description": "Shared helpers and theming for the OSU CAS multisite platform; the osu_cas_multisite_degrees submodule carries the degree fact sheet rendering.",
             "support": {
-                "source": "https://github.com/leigh-osu/osu_cas_multisite/tree/drupal-11-upgrade",
+                "source": "https://github.com/leigh-osu/osu_cas_multisite/tree/v2.0.1",
                 "issues": "https://github.com/leigh-osu/osu_cas_multisite/issues"
             },
-            "time": "2026-12-16T22:21:11+00:00"
+            "time": "2026-12-31T06:48:18+00:00"
         },
         {
             "name": "leigh-osu/osu_cas_site_sync",
@@ -34080,20 +34080,7 @@
             "published-time": "2026-12-09T11:00:28+00:00"
         }
     ],
-    "aliases": [
-        {
-            "package": "leigh-osu/manzanita",
-            "version": "dev-drupal-11-upgrade",
-            "alias": "1.4.1",
-            "alias_normalized": "1.4.1.0"
-        },
-        {
-            "package": "leigh-osu/osu_cas_multisite",
-            "version": "dev-drupal-11-upgrade",
-            "alias": "1.42.2",
-            "alias_normalized": "1.42.2.0"
-        }
-    ],
+    "aliases": [],
     "minimum-stability": "stable",
     "stability-flags": {
         "drupal/cas_attributes": 10,
@@ -34122,9 +34109,7 @@
         "drupal/views_ical": 15,
         "drupal/views_selective_filters": 15,
         "drupal/virtual_tour": 10,
-        "drupal/webform_migrate": 15,
-        "leigh-osu/manzanita": 20,
-        "leigh-osu/osu_cas_multisite": 20
+        "drupal/webform_migrate": 15
     },
     "prefer-stable": true,
     "prefer-lowest": false,

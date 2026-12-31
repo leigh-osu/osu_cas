@@ -15,7 +15,6 @@ dependencies:
     - user.role.lab_admin
     - user.role.site_admin
   module:
-    - csv_serialization
     - datetime
     - group
     - node
@@ -25,6 +24,7 @@ dependencies:
     - state_machine
     - user
     - views_data_export
+    - xls_serialization
 id: accounting_report
 label: 'Accounting report'
 module: views

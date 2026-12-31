@@ -19,7 +19,6 @@ dependencies:
     - user.role.site_admin
   module:
     - computed_field
-    - csv_serialization
     - datetime
     - group
     - node

@@ -159,7 +159,7 @@ index 0000000000000000000000000000000000000000..fdad2e6ae818e73a51da5ea0c061a424
 +  /**
 +   * {@inheritdoc}
 +   */
-+  public function buildForm(array $form, FormStateInterface $form_state, DefaultsSectionStorageInterface $section_storage = NULL) {
++  public function buildForm(array $form, FormStateInterface $form_state, ?DefaultsSectionStorageInterface $section_storage = NULL) {
 +    $this->sectionStorage = $section_storage;
 +    $this->entity = $this->sectionStorage->getContextValue('display');
 +

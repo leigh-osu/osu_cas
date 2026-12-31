@@ -493,6 +493,7 @@ display:
         - 'user.node_grants:view'
         - user.roles
       tags:
+        - 'config:domain_list'
         - 'config:field.storage.node.field_domain_access'
         - 'config:field.storage.node.field_domain_source'
   page_1:
@@ -526,5 +527,6 @@ display:
         - 'user.node_grants:view'
         - user.roles
       tags:
+        - 'config:domain_list'
         - 'config:field.storage.node.field_domain_access'
         - 'config:field.storage.node.field_domain_source'
