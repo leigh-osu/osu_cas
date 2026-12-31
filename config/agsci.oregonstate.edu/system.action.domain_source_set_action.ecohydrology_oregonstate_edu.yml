@@ -1,0 +1,14 @@
+uuid: a91f2ecb-b097-4968-9dbe-9c2422e1a104
+langcode: en
+status: true
+dependencies:
+  config:
+    - domain.record.ecohydrology_oregonstate_edu
+  module:
+    - domain_source
+id: domain_source_set_action.ecohydrology_oregonstate_edu
+label: 'Set content domain source value to the Ecohydrology domain'
+type: node
+plugin: domain_source_set_action
+configuration:
+  domain_id: ecohydrology_oregonstate_edu

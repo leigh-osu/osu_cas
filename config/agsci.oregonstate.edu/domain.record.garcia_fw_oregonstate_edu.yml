@@ -1,0 +1,12 @@
+uuid: 0f13c6b3-8076-48b2-bf9f-4104ad848ced
+langcode: en
+status: true
+dependencies: {  }
+id: garcia_fw_oregonstate_edu
+domain_id: 5019394
+hostname: garcia.fw.oregonstate.edu
+name: 'Garcia Lab'
+scheme: https
+weight: 48
+is_default: false
+path_prefix: ''

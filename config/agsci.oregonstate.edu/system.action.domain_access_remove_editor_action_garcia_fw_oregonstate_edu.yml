@@ -1,0 +1,15 @@
+uuid: a79df396-75c9-4cd9-9fce-40ce53c687f0
+langcode: en
+status: true
+dependencies:
+  config:
+    - domain.record.garcia_fw_oregonstate_edu
+  module:
+    - domain_access
+id: domain_access_remove_editor_action_garcia_fw_oregonstate_edu
+label: 'Remove editors from the Garcia Lab domain'
+type: user
+plugin: domain_access_remove_editor_action
+configuration:
+  domain_id:
+    - garcia_fw_oregonstate_edu

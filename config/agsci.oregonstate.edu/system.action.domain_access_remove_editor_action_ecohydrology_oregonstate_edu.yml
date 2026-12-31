@@ -1,0 +1,15 @@
+uuid: 629b557e-2b3d-445e-bbce-b36c021ac63f
+langcode: en
+status: true
+dependencies:
+  config:
+    - domain.record.ecohydrology_oregonstate_edu
+  module:
+    - domain_access
+id: domain_access_remove_editor_action_ecohydrology_oregonstate_edu
+label: 'Remove editors from the Ecohydrology domain'
+type: user
+plugin: domain_access_remove_editor_action
+configuration:
+  domain_id:
+    - ecohydrology_oregonstate_edu

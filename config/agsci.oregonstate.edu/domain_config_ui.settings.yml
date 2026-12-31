@@ -40,4 +40,7 @@ overridable_configurations:
       - tradeoffs_oregonstate_edu
       - 100percentfish_oregonstate_edu
       - mmi_oregonstate_edu
+      - ecohydrology_oregonstate_edu
+      - bionaz_anrs_oregonstate_edu
+      - garcia_fw_oregonstate_edu
 disallowed_configurations: {  }
