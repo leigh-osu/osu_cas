@@ -1,14 +1,17 @@
 _core:
   default_config_hash: KVMIMoZy-PZpNewHTv9CUX8WNLWe1kHXaQPoSQEVoFE
 content_root: ''
+assertiveness: smart
 no_load: ''
+exclude_paths: {  }
 ignore_all_if_absent: ''
 ignore_elements: '.filter-guidelines-item *,#toolbar-administration *,nav *,.block-local-tasks-block *,.block-group-operations *,.live-feeds *,.live-feeds-news *'
 embedded_content_warning: ''
-assertiveness: smart
 download_links: ''
-ignore_link_strings: ''
+bad_link_sources: ''
+subheading_max_words: 300
 link_strings_new_windows: ''
+ignore_link_strings: ''
 link_ignore_selector: 'svg.ext, svg.mailto, .link-purpose-text'
 hidden_handlers: ''
 ed11y_theme: sleekTheme
@@ -18,3 +21,4 @@ preserve_params: 'search,keys,page,language,language_content_entity'
 redundant_prefix: ''
 custom_tests: 1
 ck5_table_headers: row
+tests_off: 'CONTRAST_WARNING_GRAPHIC,LINK_CLICK_HERE,LINK_IMAGE_ALT,HREF_UNALIASED,QA_NO_SUBHEADINGS'
