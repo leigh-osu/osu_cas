@@ -1,0 +1,12 @@
+uuid: 8c688f2d-f006-4db2-89ca-d3cd0c7efa80
+langcode: en
+status: true
+dependencies: {  }
+id: ecohydrology_oregonstate_edu
+domain_id: 2338302
+hostname: ecohydrology.oregonstate.edu
+name: Ecohydrology
+scheme: https
+weight: 46
+is_default: false
+path_prefix: ''

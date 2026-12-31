@@ -19604,16 +19604,16 @@
         },
         {
             "name": "leigh-osu/osu_cas_site_sync",
-            "version": "1.8.0",
+            "version": "v1.9.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/leigh-osu/osu_cas_site_sync.git",
-                "reference": "e08c8a75e612f13456d3db89497f3a52408b98ed"
+                "reference": "26345f44089531e6e8205df376e863c1918e47ef"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/leigh-osu/osu_cas_site_sync/zipball/e08c8a75e612f13456d3db89497f3a52408b98ed",
-                "reference": "e08c8a75e612f13456d3db89497f3a52408b98ed",
+                "url": "https://api.github.com/repos/leigh-osu/osu_cas_site_sync/zipball/26345f44089531e6e8205df376e863c1918e47ef",
+                "reference": "26345f44089531e6e8205df376e863c1918e47ef",
                 "shasum": ""
             },
             "require": {
@@ -19625,10 +19625,10 @@
             ],
             "description": "OSU CAS prod site sync module",
             "support": {
-                "source": "https://github.com/leigh-osu/osu_cas_site_sync/tree/1.8.0",
+                "source": "https://github.com/leigh-osu/osu_cas_site_sync/tree/v1.9.0",
                 "issues": "https://github.com/leigh-osu/osu_cas_site_sync/issues"
             },
-            "time": "2026-08-30T23:14:46+00:00"
+            "time": "2026-12-31T04:01:14+00:00"
         },
         {
             "name": "leigh-osu/osu_digital_measures",

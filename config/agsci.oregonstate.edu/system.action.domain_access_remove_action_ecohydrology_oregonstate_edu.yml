@@ -1,0 +1,15 @@
+uuid: 2661b2d4-17ff-4641-b060-9e9345d7f22e
+langcode: en
+status: true
+dependencies:
+  config:
+    - domain.record.ecohydrology_oregonstate_edu
+  module:
+    - domain_access
+id: domain_access_remove_action_ecohydrology_oregonstate_edu
+label: 'Remove selected content from the Ecohydrology domain'
+type: node
+plugin: domain_access_remove_action
+configuration:
+  domain_id:
+    - ecohydrology_oregonstate_edu

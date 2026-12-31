@@ -1,0 +1,15 @@
+uuid: 91b8fb3f-9c3a-41ab-9d69-acdf472141c4
+langcode: en
+status: true
+dependencies:
+  config:
+    - domain.record.bionaz_anrs_oregonstate_edu
+  module:
+    - domain_access
+id: domain_access_remove_action_bionaz_anrs_oregonstate_edu
+label: 'Remove selected content from the Bionaz Lab domain'
+type: node
+plugin: domain_access_remove_action
+configuration:
+  domain_id:
+    - bionaz_anrs_oregonstate_edu

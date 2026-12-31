@@ -1,0 +1,14 @@
+uuid: 12d052b1-e3a8-435e-b138-bad17c7a1b12
+langcode: en
+status: true
+dependencies:
+  config:
+    - domain.record.garcia_fw_oregonstate_edu
+  module:
+    - domain_source
+id: domain_source_set_action.garcia_fw_oregonstate_edu
+label: 'Set content domain source value to the Garcia Lab domain'
+type: node
+plugin: domain_source_set_action
+configuration:
+  domain_id: garcia_fw_oregonstate_edu
